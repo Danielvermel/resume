@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Daniel Leite · Senior Frontend Engineer, FX and payments</title>
 <meta name="description" content="Daniel Leite, senior frontend engineer: four years in FX and international payments, a trading platform and its first mobile app, seven Teialoom clients, engineering run through AI agents inside test gates. CV presented as a trading terminal.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://danielvermel.github.io/resume/">
+<meta property="og:title" content="The Leite Ledger · Daniel Leite, Senior Frontend Engineer">
+<meta property="og:description" content="I build trading products people use. Four years in FX and payments, a trading platform and its first mobile app, seven Teialoom clients.">
+<meta property="og:image" content="https://danielvermel.github.io/resume/assets/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#fbe3cf">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="favicon.ico">
@@ -845,6 +852,64 @@ input,select,textarea{background:#fff6ec!important}
   .wtabs button{padding:11px 4px;font-size:12px;letter-spacing:.08em;justify-content:center;text-align:center;white-space:nowrap}
   .wtabs button:nth-child(n+4){border-top:1px dotted var(--line2)}
 }
+
+/* ================= Inside pages match the front page ================= */
+.blot-intro{font:400 clamp(18px,2vw,21px)/1.5 var(--serif)!important;color:var(--tx);max-width:36em;padding:0!important;margin:0 0 18px!important}
+.blot-intro b{font-weight:400;font-style:italic}
+/* career */
+.p-chart .ph{flex-wrap:wrap;gap:8px 16px}
+.tf button{font:500 13px var(--sans);border:0;border-radius:0;background:none!important;color:var(--dim);padding:2px 6px}
+.tf button[aria-pressed="true"]{color:var(--hot);box-shadow:inset 0 -2px 0 var(--hot)}
+.quote{display:none}
+.chart{padding:0;border-top:1px dotted var(--line2);border-bottom:1px dotted var(--line2);margin-bottom:10px}
+.chart .line{stroke:var(--ink)} .flag circle{stroke:var(--ink)} .flag.on circle{fill:var(--hot);stroke:var(--hot)}
+.eras-link{font:italic 400 15px var(--serif);padding:0!important;margin:0 0 22px!important}
+.blot thead{display:none}
+.blot,.blot tbody,.blot tr,.blot td{display:block;padding:0;border:0}
+.blot tbody tr{display:grid;grid-template-columns:110px 1fr;gap:0 24px;padding:16px 0;border-top:1px solid var(--line2);box-shadow:none!important;cursor:pointer}
+.blot tbody tr:first-child{border-top:2px solid var(--ink)}
+.blot td.t{font:400 30px/1 var(--serif);color:var(--dim)} .blot td.ref{display:none}
+.blot td.d{font:400 16.5px/1.55 var(--serif);color:var(--tx);max-width:40em}
+.blot td.d b{display:block;font:700 21px/1.2 var(--serif);margin-bottom:4px}
+.blot tr.sel{background:none!important} .blot tr.sel td.t{color:var(--hot)}
+.blot tr.sel td.d b{color:var(--hot)}
+/* how I work */
+.how{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;border-top:2px solid var(--ink)}
+.how li{display:grid;grid-template-columns:44px 1fr;gap:0 8px;padding:20px 0;border:0;border-bottom:1px solid var(--line2)}
+.how li .n{font:400 30px/1 var(--serif);color:var(--hot);grid-row:1/span 2}
+.how h3{font:700 21px/1.2 var(--serif);margin:0 0 6px}
+.how p{font:400 16.5px/1.55 var(--serif);color:var(--tx);grid-column:2}
+.pill.w{background:none;border:1px solid var(--line2);color:var(--dim);font:500 11px var(--sans);letter-spacing:.08em;vertical-align:3px}
+/* experience */
+.exp thead th{font:600 11.5px var(--sans);letter-spacing:.12em;border-bottom:2px solid var(--ink)}
+.exp td{padding:16px 16px 16px 0;vertical-align:top}
+.exp .co{font:700 20px/1.2 var(--serif);display:block} .exp .rl{font:italic 400 15px var(--serif);color:var(--dim);display:block}
+.exp .when{font:500 13px var(--mono);color:var(--dim);white-space:nowrap}
+.exp li{font:400 16px/1.5 var(--serif);color:var(--tx)}
+.exp summary{font:600 13.5px var(--sans);color:var(--link)}
+.ref3{gap:32px}
+.chips{display:block;font:400 16.5px/1.7 var(--serif)}
+.chips li{display:inline;border:0;background:none;padding:0;font:inherit}
+.chips li+li::before{content:" · ";color:var(--hot)}
+.inst p,.edu p,.off p{font:400 15.5px/1.5 var(--serif);color:var(--mu)}
+.inst{padding:0} .edu li,.off li{padding-left:0;padding-right:0}
+.edu h3,.off h3{font:700 18px/1.25 var(--serif)} .edu .y{font:500 12.5px var(--mono);color:var(--dim)}
+.off b{font:400 26px/1 var(--serif);color:var(--hot)}
+/* second game */
+.p-game .g-intro{font:400 18px/1.5 var(--serif);max-width:40em}
+.pr{background:none;border:0;border-top:2px solid var(--ink);border-radius:0;padding:14px 0 0}
+.pr h3{font:400 clamp(22px,2.6vw,28px)/1.2 var(--serif)}
+.pr pre,.pr code,.diff{background:#fff6ec;border:1px solid var(--line2);border-radius:2px;color:var(--tx)}
+@media (max-width:720px){
+  .how{grid-template-columns:1fr}
+  .blot tbody tr{grid-template-columns:64px 1fr;gap:0 12px} .blot td.t{font-size:22px}
+  .exp,.exp tbody,.exp tr,.exp td{display:block} .exp thead{display:none}
+  .exp tr{padding:14px 0;border-bottom:1px solid var(--line2)} .exp td{padding:2px 0;border:0}
+}
+.how li{border-left:0!important;border-right:0!important;border-top:0!important}
+.more-game summary{color:var(--link)}
+.p-game .btn{width:auto!important;flex:none}
+.p-game .pb{max-width:none!important}
 </style>
 </head>
 <body>
@@ -960,7 +1025,7 @@ input,select,textarea{background:#fff6ec!important}
     </div>
     <p class="blot-intro">Tools change every year now. <b>What carries over is the habit of picking up the next one, using it on real work within weeks, and keeping the standard where it was.</b></p>
     <div class="quote">
-      <span class="big" data-count>7</span><span class="chg up">▲ eras since 2015</span><span class="lbl">pick a year on the chart or a row below</span>
+      <span class="big" data-count>7</span><span class="chg up">▲ eras since 2015</span>
     </div>
     <div class="chart" id="chartbox">
       <svg viewBox="0 0 720 250" role="img" aria-label="Career line from 2015 to 2026, one flag per era: electronics in 2015, the web in 2017, an MSc in 2019, payments in 2020, React and TypeScript in 2022, no-code to code in 2024, agents and mobile in 2026, then backend and AI features next.">
@@ -1015,14 +1080,15 @@ input,select,textarea{background:#fff6ec!important}
   </section>
   <!-- How I work -->
   <section class="panel p-how" id="how" data-tab="how" aria-labelledby="how-h">
-    <h2 id="how-h" class="sr">How I work</h2>
+    <div class="ph"><h2 id="how-h">Opinion · How I work</h2></div>
+    <p class="blot-intro">Six habits that have outlasted every framework I have used.</p>
     <ol class="how">
       <li><span class="n">01</span><h3>Start with the people who will use it</h3><p>At Teialoom I run the first conversation with each owner and scope the site before building. At Currency Solutions the demo mode came from sales needing to pitch without exposing client data.</p></li>
       <li><span class="n">02</span><h3>Write the unknowns down</h3><p>When backend and frontend teams were blocked on unclear API behaviour, a shared log of open questions and an agreed OpenAPI contract with typed clients unblocked delivery.</p></li>
       <li><span class="n">03</span><h3>Direct agents inside written rules</h3><p>An instructions file, a decision log and enforced conventions steer the agent. I introduced the same workflow for the Currency Solutions frontend team.</p></li>
       <li><span class="n">04</span><h3>Gate the output, don't trust it</h3><p>Test gates hold agent-written code to the same review bar as mine. On Teialoom, fourteen build checks fail the deploy before a client finds the error.</p></li>
       <li><span class="n">05</span><h3>Hand it over so it keeps working</h3><p>Clients edit their own sites. HealGuid's onboarding and billing were automated to cut manual operations work, and I mentored a junior engineer through that rebuild.</p></li>
-      <li class="w"><span class="n">06</span><h3>Measure it <span class="pill w">Working</span></h3><p>Learning now: LLM features with eval sets that run in CI, in a public project.</p></li>
+      <li class="w"><span class="n">06</span><h3>Measure it <span class="pill w">in progress</span></h3><p>Learning now: LLM features with eval sets that run in CI, in a public project.</p></li>
     </ol>
   </section>
   <div class="ref" data-tab="experience">
@@ -1059,8 +1125,8 @@ input,select,textarea{background:#fff6ec!important}
   <section class="panel p-inst" id="instruments" aria-labelledby="inst-h">
     <div class="ph"><h2 id="inst-h">Tools</h2></div>
     <div class="inst">
-      <ul class="chips"><li>React</li><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Next.js</li><li>Astro</li><li>Vue.js</li><li>Jest</li><li>Cypress</li><li>GitLab CI</li><li>OpenAPI</li><li>Cloudflare Workers</li><li>PostgreSQL</li><li>Stripe</li><li>Claude Code</li><li>MCP</li></ul>
-      <p>Earlier: PHP, Java Spring Boot, Python on Google Cloud. This list will be different next year; the way of working above is what carries over.</p>
+      <ul class="chips"><li>React</li><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Next.js</li><li>Astro</li><li>Jest</li><li>Cypress</li><li>GitLab CI</li><li>OpenAPI</li><li>Cloudflare Workers</li><li>PostgreSQL</li><li>Stripe</li><li>Claude Code</li><li>MCP</li></ul>
+      <p>Earlier: Vue.js and Nuxt, PHP, Java Spring Boot, Python on Google Cloud. This list will be different next year; the way of working above is what carries over.</p>
     </div>
   </section>
     <section class="panel p-edu" aria-labelledby="edu-h">
@@ -1136,7 +1202,7 @@ input,select,textarea{background:#fff6ec!important}
   </section>
   <details class="more-game"><summary>Second game · Ship or hold: review eight changes an AI agent wrote</summary>
   <section class="panel p-game" aria-labelledby="game-h">
-    <div class="ph"><h2 id="game-h">Play · Ship or hold</h2></div>
+    <div class="ph"><h2 id="game-h">Games · Ship or hold</h2></div>
     <div class="pb">
       <p class="g-intro">Most of my day is reviewing code an AI agent wrote. Here are eight of its changes. <b>Ship</b> the good ones, <b>hold</b> the ones that would hurt a customer.</p>
       <div class="g-live">
