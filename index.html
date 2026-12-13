@@ -2,266 +2,896 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daniel Leite · Senior Frontend Engineer</title>
 <meta name="description" content="Daniel Leite, senior frontend engineer in Liverpool: React, React Native and TypeScript, four years in FX and international payments, founder of Teialoom.">
-<link rel="canonical" href="https://danielvermel.github.io/resume/">
-<meta property="og:title" content="Daniel Leite · Senior Frontend Engineer">
-<meta property="og:description" content="React, React Native and TypeScript. Fintech. AI-native. Liverpool, UK.">
-<meta property="og:image" content="https://danielvermel.github.io/resume/assets/profile.jpg">
-<meta property="og:type" content="profile">
-<meta name="theme-color" content="#0b3d35">
-<link rel="icon" href="favicon.ico">
 <!--
-  One static page, no build step, no script, no tracking. Rebuilt 13 Dec 2026 to replace
-  the 2022 Vue app (still in git history). Content mirrors the CV in
-  ~/Desktop/Dev/websites/cv/cv.html; when one changes, change the other.
-  Deliberately absent: phone number and date of birth (public page, scraped by bots).
+  danielvermel.github.io/resume, rebuilt 13 Dec 2026. One HTML file.
+  Layer 1: the CV in plain HTML (what bots and recruiters read). Layer 2: the era dial,
+  the same page as I would have built it in 2015, 2017, 2020, 2022, 2025 and now.
+  Layer 3: Bundle diet, a 30-second game of my real job. Script is optional; without it
+  the dial and game are hidden and the page is complete. Motion respects reduced-motion.
+  Source of the facts: ~/Desktop/Dev/websites/cv/cv.html. Keep them in step.
 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Daniel Leite",
+  "jobTitle": "Senior Frontend Engineer",
+  "worksFor": { "@type": "Organization", "name": "Currency Solutions" },
+  "homeLocation": { "@type": "Place", "name": "Liverpool, United Kingdom" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Cardiff University" },
+    { "@type": "CollegeOrUniversity", "name": "Instituto Superior de Engenharia do Porto" }
+  ],
+  "knowsAbout": ["React", "React Native", "TypeScript", "Next.js", "Expo", "Design systems",
+    "Frontend architecture", "FX and international payments", "Claude Code", "AI-assisted development"],
+  "knowsLanguage": ["en", "pt", "es"],
+  "email": "mailto:daniel.f.m.leite@gmail.com",
+  "url": "https://danielvermel.github.io/resume/",
+  "sameAs": ["https://www.linkedin.com/in/daniel-mota-leite", "https://github.com/Danielvermel", "https://teialoom.com"]
+}
+</script>
 <style>
   :root {
-    --ink: #17202a; --muted: #5d6b78; --accent: #0e6b58; --deep: #0b3d35;
-    --mint: #9fe0cf; --soft: #e7f2ef; --rule: #d5dde3; --bg: #f7f9f8;
+    --ink:#13201d; --muted:#5b6b67; --deep:#0b3d35; --deeper:#072a24; --accent:#0e6b58;
+    --mint:#9fe0cf; --soft:#e7f2ef; --bg:#f6f8f7; --rule:#d7e0dd; --up:#7ee0b8;
+    --mono: "SF Mono", Menlo, Consolas, monospace;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  body {
-    margin: 0; background: var(--bg); color: var(--ink);
-    font: 17px/1.6 "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
-    -webkit-font-smoothing: antialiased;
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:17px/1.6 "Avenir Next","Segoe UI",system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+  a { color:var(--accent); text-underline-offset:.18em; }
+  :focus-visible { outline:3px solid var(--mint); outline-offset:2px; border-radius:4px; }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+
+  /* ---------- Hero ---------- */
+  .hero { background:radial-gradient(1200px 500px at 80% -10%, #12554a 0%, var(--deep) 45%, var(--deeper) 100%);
+          color:#fff; padding:64px 0 72px; }
+  .hero .wrap { display:grid; grid-template-columns:1.1fr .9fr; gap:48px; align-items:center; }
+  .who { display:flex; gap:18px; align-items:center; margin-bottom:20px; }
+  .who img { width:72px; height:72px; border-radius:50%; border:3px solid rgba(159,224,207,.4); }
+  .who p { margin:0; color:#cfe5df; font-size:15px; }
+  .hero h1 { margin:0; font-size:clamp(40px,6vw,64px); line-height:1; letter-spacing:-.03em; }
+  .hero .role { margin:14px 0 28px; font-size:clamp(19px,2.2vw,23px); color:var(--mint); font-weight:600; line-height:1.35; }
+  .links { display:flex; flex-wrap:wrap; gap:10px; }
+  .btn { display:inline-flex; padding:10px 18px; border-radius:999px; font-size:15px; font-weight:600;
+         text-decoration:none; color:#fff; border:1.5px solid rgba(255,255,255,.35); }
+  .btn:hover { background:rgba(255,255,255,.1); }
+  .btn.primary { background:var(--mint); color:var(--deeper); border-color:var(--mint); }
+
+  /* The trade confirmation */
+  .ticket { background:#fff; color:var(--ink); border-radius:16px; padding:22px 24px 18px;
+            box-shadow:0 24px 60px rgba(0,0,0,.35); font-family:var(--mono); font-size:13.5px; position:relative; }
+  .ticket::before, .ticket::after { content:""; position:absolute; left:-9px; top:96px; width:18px; height:18px;
+            border-radius:50%; background:var(--deep); }
+  .ticket::after { left:auto; right:-9px; }
+  .ticket header { display:flex; justify-content:space-between; align-items:center; padding-bottom:14px;
+            border-bottom:1.5px dashed var(--rule); margin-bottom:12px; }
+  .ticket header b { font-size:12px; letter-spacing:.16em; color:var(--muted); font-weight:600; }
+  .status { display:inline-flex; align-items:center; gap:7px; font-size:12px; color:var(--accent); font-weight:700; }
+  .status i { width:8px; height:8px; border-radius:50%; background:#1fbf8f; box-shadow:0 0 0 4px rgba(31,191,143,.18); }
+  .ticket dl { display:grid; grid-template-columns:auto 1fr; gap:9px 18px; margin:0; }
+  .ticket dt { color:var(--muted); text-transform:uppercase; font-size:11.5px; letter-spacing:.08em; padding-top:1px; }
+  .ticket dd { margin:0; font-weight:600; }
+  .ticket footer { margin-top:14px; padding-top:12px; border-top:1.5px dashed var(--rule);
+            display:flex; justify-content:space-between; color:var(--muted); font-size:11.5px; }
+
+  /* ---------- Ticker ---------- */
+  .ticker { background:var(--deeper); color:#d9efe8; border-top:1px solid rgba(255,255,255,.08);
+            overflow:hidden; font-family:var(--mono); font-size:14px; }
+  .ticker ul { display:flex; gap:44px; margin:0; padding:12px 24px; list-style:none; white-space:nowrap;
+            width:max-content; }
+  .ticker li b { color:#fff; margin-right:8px; }
+  .ticker .up { color:var(--up); }
+  @media (prefers-reduced-motion: no-preference) {
+    .ticker ul { animation:tick 38s linear infinite; }
+    .ticker:hover ul { animation-play-state:paused; }
   }
-  a { color: var(--accent); text-underline-offset: 0.18em; }
-  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--mint); outline-offset: 2px; border-radius: 4px; }
-  .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+  @keyframes tick { to { transform:translateX(-50%); } }
 
-  /* Header card */
-  .hero { background: var(--deep); color: #fff; padding: 56px 0 48px; }
-  .hero .wrap { display: grid; grid-template-columns: auto 1fr; gap: 36px; align-items: center; }
-  .hero img { width: 148px; height: 148px; border-radius: 50%; border: 4px solid rgba(159,224,207,.35); object-fit: cover; }
-  .hero h1 { margin: 0; font-size: clamp(34px, 5vw, 52px); line-height: 1.05; letter-spacing: -0.02em; }
-  .hero .role { margin: 8px 0 6px; font-size: 20px; font-weight: 600; color: var(--mint); }
-  .hero .where { margin: 0 0 22px; color: #cfe5df; }
-  .links { display: flex; flex-wrap: wrap; gap: 10px; }
-  .btn {
-    display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px;
-    font-size: 15px; font-weight: 600; text-decoration: none; color: #fff;
-    border: 1.5px solid rgba(255,255,255,.35);
+  /* ---------- Sections ---------- */
+  main section { padding:64px 0 0; }
+  .kicker { font-size:13px; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); font-weight:700; margin:0 0 8px; }
+  h2 { margin:0 0 28px; font-size:clamp(28px,3.4vw,38px); letter-spacing:-.02em; line-height:1.15; }
+  .lead { font-size:20px; max-width:44em; margin:0; color:#24332f; }
+
+  /* Case studies */
+  .cases { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .case { background:#fff; border:1px solid #e3ebe8; border-radius:18px; padding:26px 24px; display:flex; flex-direction:column; }
+  .case .big { font-family:var(--mono); font-size:30px; font-weight:700; color:var(--accent); letter-spacing:-.02em; line-height:1.1; }
+  .case .big small { display:block; font-family:inherit; font-size:12.5px; color:var(--muted); font-weight:500; letter-spacing:0; margin-top:6px; }
+  .case h3 { margin:18px 0 10px; font-size:19px; line-height:1.3; }
+  .case p { margin:0 0 10px; font-size:15.5px; color:#33433f; }
+  .case .tags { margin-top:auto; padding-top:10px; display:flex; flex-wrap:wrap; gap:6px; }
+  .tag { background:var(--soft); color:var(--deep); border-radius:999px; padding:3px 11px; font-size:13px; }
+
+  /* Timeline */
+  .timeline { list-style:none; margin:0; padding:0; border-left:2px solid var(--rule); }
+  .timeline > li { position:relative; padding:0 0 28px 28px; }
+  .timeline > li::before { content:""; position:absolute; left:-8px; top:6px; width:14px; height:14px; border-radius:50%;
+            background:var(--bg); border:2px solid var(--accent); }
+  .timeline > li.now::before { background:var(--accent); }
+  .t-head { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; align-items:baseline; }
+  .t-head h3 { margin:0; font-size:19px; }
+  .t-head h3 span { font-weight:500; color:var(--muted); font-size:16px; }
+  .when { font-family:var(--mono); font-size:13px; color:var(--muted); white-space:nowrap; }
+  .timeline ul { margin:8px 0 0; padding-left:18px; color:#33433f; font-size:15.5px; }
+  .timeline ul li { margin-bottom:5px; }
+  .timeline details { margin-top:8px; font-size:15.5px; color:#33433f; }
+  .timeline summary { cursor:pointer; color:var(--accent); font-weight:600; }
+
+  /* Skills */
+  .skillgrid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; }
+  .skill { background:#fff; border:1px solid #e3ebe8; border-radius:16px; padding:18px 20px; }
+  .skill h3 { margin:0 0 10px; font-size:15px; }
+  .skill ul { display:flex; flex-wrap:wrap; gap:6px; list-style:none; margin:0; padding:0; }
+
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  .card { background:#fff; border:1px solid #e3ebe8; border-radius:16px; padding:22px 24px; }
+  .card h3 { margin:0 0 4px; font-size:17px; }
+  .card p { margin:0 0 14px; color:#33433f; font-size:15.5px; }
+
+  /* Footer: how it is built */
+  .built { margin-top:72px; background:var(--deeper); color:#cfe5df; padding:40px 0 48px; font-size:15px; }
+  .built .wrap { display:grid; grid-template-columns:1fr auto; gap:24px; align-items:end; }
+  .built h2 { color:#fff; font-size:22px; margin:0 0 10px; }
+  .built ul { display:flex; flex-wrap:wrap; gap:8px; list-style:none; padding:0; margin:0; font-family:var(--mono); font-size:13px; }
+  .built ul li { border:1px solid rgba(255,255,255,.18); border-radius:999px; padding:4px 12px; }
+  .built a { color:var(--mint); }
+
+  /* Scroll reveal: modern CSS only where supported, static elsewhere */
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal { animation:rise linear both; animation-timeline:view(); animation-range:entry 0% cover 22%; }
+      @keyframes rise { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:none; } }
+    }
   }
-  .btn:hover { background: rgba(255,255,255,.1); }
-  .btn.primary { background: var(--mint); color: var(--deep); border-color: var(--mint); }
-  .btn.primary:hover { background: #fff; }
 
-  /* Numbers */
-  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: -28px 0 0; position: relative; }
-  .stat { background: #fff; border-radius: 14px; padding: 18px 20px; box-shadow: 0 6px 20px rgba(11,61,53,.08); }
-  .stat b { display: block; font-size: 34px; line-height: 1.05; color: var(--accent); }
-  .stat span { display: block; margin-top: 6px; font-size: 14px; line-height: 1.35; color: var(--muted); }
 
-  main section { padding: 44px 0 4px; }
-  h2 {
-    display: flex; align-items: center; gap: 14px; margin: 0 0 20px;
-    font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
+  .changes { list-style:none; margin:0; padding:0; }
+  .changes li { display:grid; grid-template-columns:120px 1fr; gap:24px; padding:18px 0; border-top:1px solid var(--rule); }
+  .changes .v { font-family:var(--mono); font-size:14px; color:var(--accent); font-weight:700; padding-top:3px; }
+  .changes h3 { margin:0 0 4px; font-size:19px; }
+  .changes h3 em { font-style:normal; font-family:var(--mono); font-size:12px; font-weight:600; color:#8a5a00;
+         background:#fdf1d8; border-radius:999px; padding:2px 9px; margin-left:8px; vertical-align:2px; }
+  .changes p { margin:0; color:#33433f; font-size:16px; max-width:46em; }
+  .changes .next .v { color:#8a5a00; }
+  .nowtools { font-family:var(--mono); font-size:15px; line-height:1.9; margin:0; color:var(--deep); }
+  .note { color:var(--muted); font-size:15px; margin:8px 0 0; }
+  .ticket footer a { color:var(--accent); text-decoration:none; }
+  @media (max-width:820px) { .changes li { grid-template-columns:1fr; gap:4px; } }
+  @media (max-width:820px) {
+    .hero .wrap { grid-template-columns:1fr; gap:36px; }
+    .cases { grid-template-columns:1fr; }
+    .two { grid-template-columns:1fr; }
+    .built .wrap { grid-template-columns:1fr; }
   }
-  h2::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
-  .lead { font-size: 19px; max-width: 46em; margin: 0; }
 
-  .job { background: #fff; border-radius: 14px; padding: 24px 26px; margin-bottom: 16px; border: 1px solid #e6ecea; }
-  .job-head { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: baseline; }
-  .job h3 { margin: 0; font-size: 20px; }
-  .job h3 small { font-size: 16px; font-weight: 500; color: var(--muted); }
-  .when { color: var(--muted); font-size: 15px; white-space: nowrap; }
-  .job h4 { margin: 16px 0 4px; font-size: 16px; color: var(--deep); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-  .job h4 .when { font-weight: 500; }
-  .job ul { margin: 8px 0 0; padding-left: 20px; }
-  .job li { margin-bottom: 6px; }
-  .job li::marker { color: var(--accent); }
-  strong.m { color: var(--accent); }
-  .earlier p { margin: 6px 0; }
 
-  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px; }
-  .skill { background: #fff; border: 1px solid #e6ecea; border-radius: 14px; padding: 18px 20px; }
-  .skill h3 { margin: 0 0 10px; font-size: 16px; }
-  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
-  .chips li { background: var(--soft); color: var(--deep); border-radius: 999px; padding: 3px 11px; font-size: 14px; }
 
-  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  footer { padding: 48px 0 56px; color: var(--muted); font-size: 15px; }
+  .edu { list-style:none; margin:0; padding:0; }
+  .edu li { display:grid; grid-template-columns:120px 1fr; gap:24px; padding:16px 0; border-top:1px solid var(--rule); }
+  .edu .v { font-family:var(--mono); font-size:14px; color:var(--accent); font-weight:700; padding-top:3px; }
+  .edu h3 { margin:0 0 4px; font-size:19px; }
+  .edu h3 em { font-style:normal; color:var(--accent); }
+  .edu p { margin:0; color:#33433f; font-size:16px; }
+  .beyond { margin-top:72px; padding:64px 0 72px; background:var(--soft);
+            background-image:radial-gradient(circle at 1px 1px, rgba(14,107,88,.12) 1px, transparent 0); background-size:22px 22px; }
+  .beyond h2 { margin-bottom:28px; }
+  .bgrid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .bcard { background:#fff; border-radius:18px; padding:26px 24px; border:1px solid #d6ebe4; position:relative; overflow:hidden; }
+  .bcard::before { content:""; position:absolute; left:0; top:0; right:0; height:4px; background:linear-gradient(90deg,var(--accent),var(--mint)); }
+  .bcard .big { font-family:var(--mono); font-size:30px; font-weight:700; color:var(--accent); line-height:1.1; }
+  .bcard h3 { margin:14px 0 8px; font-size:18px; }
+  .bcard p { margin:0; color:#33433f; font-size:15.5px; }
+  .beyond + .built { margin-top:0; }
+  @media (max-width:820px) { .bgrid { grid-template-columns:1fr; } .edu li { grid-template-columns:1fr; gap:4px; } }
+  /* ---------- Motion (all CSS; off under prefers-reduced-motion) ---------- */
+  .hero { position:relative; overflow:hidden; }
+  .hero .wrap { position:relative; z-index:1; }
+  .aurora { position:absolute; inset:0; pointer-events:none; }
+  .aurora i { position:absolute; width:520px; height:520px; border-radius:50%; filter:blur(70px); opacity:.45; }
+  .aurora i:nth-child(1) { background:#1f8a72; left:-120px; top:-160px; }
+  .aurora i:nth-child(2) { background:#0f5f80; right:-140px; top:40px; opacity:.3; }
+  .aurora i:nth-child(3) { background:#7ad3b8; left:40%; bottom:-320px; opacity:.18; }
+  .hero::after { content:""; position:absolute; inset:0; pointer-events:none;
+     background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+     background-size:44px 44px; mask-image:radial-gradient(ellipse at 70% 40%,#000 10%,transparent 70%); }
+  .ring { display:inline-grid; place-items:center; width:80px; height:80px; border-radius:50%; position:relative; flex:none; }
+  .ring::before { content:""; position:absolute; inset:0; border-radius:50%;
+     background:conic-gradient(from 0deg,var(--mint),transparent 40%,var(--mint) 70%,transparent); }
+  .ring img { position:relative; border:3px solid var(--deep) !important; }
+  .progress { position:fixed; top:0; left:0; right:0; height:3px; background:var(--mint); transform-origin:0 50%;
+     transform:scaleX(0); z-index:10; display:none; }
+  .case { transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+  .case:hover { transform:translateY(-4px); box-shadow:0 16px 40px rgba(11,61,53,.12); border-color:#bfe3d7; }
+  .changes { position:relative; }
 
-  @media (max-width: 760px) {
-    body { font-size: 16px; }
-    .hero { padding: 40px 0 44px; }
-    .hero .wrap { grid-template-columns: 1fr; gap: 20px; }
-    .hero img { width: 112px; height: 112px; }
-    .stats { grid-template-columns: 1fr 1fr; }
-    .two { grid-template-columns: 1fr; }
-    .job { padding: 20px; }
+  @media (prefers-reduced-motion: no-preference) {
+    .in { animation:inup .8s cubic-bezier(.2,.7,.2,1) both; animation-delay:var(--d,0s); }
+    @keyframes inup { from { opacity:0; transform:translateY(18px); filter:blur(4px); } to { opacity:1; transform:none; filter:none; } }
+    .ticket dl > * { animation:print .45s ease-out both; }
+    .ticket dl > :nth-child(1), .ticket dl > :nth-child(2) { animation-delay:0.90s; }
+    .ticket dl > :nth-child(3), .ticket dl > :nth-child(4) { animation-delay:1.02s; }
+    .ticket dl > :nth-child(5), .ticket dl > :nth-child(6) { animation-delay:1.14s; }
+    .ticket dl > :nth-child(7), .ticket dl > :nth-child(8) { animation-delay:1.26s; }
+    .ticket dl > :nth-child(9), .ticket dl > :nth-child(10) { animation-delay:1.38s; }
+    .ticket dl > :nth-child(11), .ticket dl > :nth-child(12) { animation-delay:1.50s; }
+    @keyframes print { from { opacity:0; transform:translateX(-8px); } to { opacity:1; transform:none; } }
+    .status i { animation:pulse 2s ease-in-out infinite; }
+    @keyframes pulse { 50% { box-shadow:0 0 0 8px rgba(31,191,143,0); } }
+    .aurora i { animation:drift 18s ease-in-out infinite alternate; }
+    .aurora i:nth-child(2) { animation-duration:23s; animation-direction:alternate-reverse; }
+    .aurora i:nth-child(3) { animation-duration:27s; }
+    @keyframes drift { to { transform:translate(120px,60px) scale(1.15); } }
+    .ring::before { animation:spin 9s linear infinite; }
+    @keyframes spin { to { transform:rotate(1turn); } }
+    .timeline > li.now::before { animation:pulse2 2.4s ease-in-out infinite; }
+    @keyframes pulse2 { 0%,100% { box-shadow:0 0 0 0 rgba(14,107,88,.35); } 50% { box-shadow:0 0 0 7px rgba(14,107,88,0); } }
   }
+
+  @supports (animation-timeline: scroll()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .progress { display:block; animation:grow linear both; animation-timeline:scroll(root); }
+      @keyframes grow { to { transform:scaleX(1); } }
+      /* the changelog draws its own spine as you scroll through it */
+      .changes::before { content:""; position:absolute; left:-18px; top:0; bottom:0; width:2px; background:var(--accent);
+         transform-origin:top; animation:grow-y linear both; animation-timeline:view(); animation-range:entry 40% exit 60%; }
+      @keyframes grow-y { from { transform:scaleY(0); } to { transform:scaleY(1); } }
+      .changes .v { animation:light linear both; animation-timeline:view(); animation-range:entry 30% cover 45%; }
+      @keyframes light { from { opacity:.25; letter-spacing:.2em; } to { opacity:1; letter-spacing:0; } }
+      .hero h1 { animation:inup .8s cubic-bezier(.2,.7,.2,1) .15s both, recede linear both;
+         animation-timeline:auto, scroll(root); animation-range:normal, 0 420px; }
+      @keyframes recede { to { opacity:.35; transform:translateY(40px) scale(.97); } }
+    }
+  }
+
+  /* numbers count up when the card scrolls in */
+  @property --n { syntax:'<integer>'; inherits:false; initial-value:0; }
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .count { font-size:0; }
+      .count::after { font-size:30px; counter-reset:n var(--n); content:counter(n);
+         animation:count linear both; animation-timeline:view(); animation-range:entry 20% cover 40%; }
+      @keyframes count { from { --n:0; } to { --n:var(--to); } }
+    }
+  }
+  @media (max-width:820px) { .changes::before { display:none; } }
+  /* ====================================================================
+     ERA DIAL. The same page, rebuilt the way I would have built it then.
+     html[data-era] is set by the script; without JS the dial is hidden
+     and the page is v7 (now).
+     ==================================================================== */
+  .eras, #play { display:none; }
+  .js .eras { display:flex; }
+  .js #play { display:block; }
+  .eras { position:fixed; z-index:20; left:50%; bottom:18px; transform:translateX(-50%);
+    align-items:center; gap:6px; flex-wrap:wrap; justify-content:center; max-width:calc(100vw - 24px);
+    background:rgba(7,42,36,.92); color:#cfe5df; border:1px solid rgba(159,224,207,.25);
+    border-radius:999px; padding:6px 8px 6px 16px; box-shadow:0 12px 40px rgba(0,0,0,.3);
+    backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+    font:600 13px/1 "SF Mono",Menlo,Consolas,monospace; text-shadow:none; }
+  .eras .lbl { margin-right:4px; letter-spacing:.04em; }
+  .eras button { font:inherit; color:#cfe5df; background:transparent; border:0; border-radius:999px;
+    padding:8px 11px; cursor:pointer; }
+  .eras button:hover { background:rgba(255,255,255,.1); }
+  .eras button[aria-pressed="true"] { background:#9fe0cf; color:#072a24; }
+  .eras .note { flex-basis:100%; margin:0; padding:2px 8px 4px; font-weight:500; font-size:12px;
+    color:#9fe0cf; text-align:center; }
+  .eras .note:empty { display:none; }
+  .eras.open { border-radius:24px; }
+  @media (max-width:560px) { .eras .lbl { display:none; } .eras button { padding:8px 8px; } }
+  body { padding-bottom:84px; }
+  .tabbar { display:none; }
+
+  /* ---- v1 · 2015 · electronics: an oscilloscope ---- */
+  html[data-era="v1"] body { background:#02140c; color:#62f5a5; font-family:var(--mono); font-size:15px;
+    background-image:linear-gradient(rgba(98,245,165,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(98,245,165,.07) 1px,transparent 1px);
+    background-size:40px 40px; }
+  html[data-era="v1"] body::after { content:""; position:fixed; inset:0; pointer-events:none; z-index:15;
+    background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px); }
+  html[data-era="v1"] body :not(.eras):not(.eras *):not(img) { color:#62f5a5; background-color:transparent;
+    background-image:none; border-color:rgba(98,245,165,.35); box-shadow:none; font-family:var(--mono);
+    text-shadow:0 0 6px rgba(98,245,165,.45); }
+  html[data-era="v1"] .aurora, html[data-era="v1"] .hero::after, html[data-era="v1"] .ring::before,
+  html[data-era="v1"] .bcard::before, html[data-era="v1"] .ticket::before, html[data-era="v1"] .ticket::after { display:none; }
+  html[data-era="v1"] .hero { background:none; border-bottom:1px dashed rgba(98,245,165,.4); }
+  html[data-era="v1"] .ticket, html[data-era="v1"] .case, html[data-era="v1"] .bcard, html[data-era="v1"] .game { border:1px solid rgba(98,245,165,.5); border-radius:0; }
+  html[data-era="v1"] .ring img { filter:grayscale(1) sepia(1) hue-rotate(80deg) saturate(3) brightness(.85); border-color:#62f5a5 !important; }
+  html[data-era="v1"] .btn, html[data-era="v1"] .tag { border:1px solid #62f5a5; border-radius:0; }
+  html[data-era="v1"] h1::before { content:"> "; }
+  html[data-era="v1"] .h1, html[data-era="v1"] h1 { animation:none; }
+  html[data-era="v1"] .timeline { border-left-color:rgba(98,245,165,.5); }
+  html[data-era="v1"] .timeline > li::before { border-radius:0; border-color:#62f5a5; background:#02140c; }
+  html[data-era="v1"] .gblock { background:rgba(98,245,165,.08) !important; }
+
+  /* ---- v2 · 2017 · into the web: Bootstrap 3, the way everyone built it ---- */
+  html[data-era="v2"] body { background:#fff; color:#333; font:14px/1.42857 "Helvetica Neue",Helvetica,Arial,sans-serif; }
+  html[data-era="v2"] .aurora, html[data-era="v2"] .hero::after, html[data-era="v2"] .ring::before,
+  html[data-era="v2"] .bcard::before, html[data-era="v2"] .ticket::before, html[data-era="v2"] .ticket::after { display:none; }
+  html[data-era="v2"] .hero { background:#222; border-bottom:1px solid #080808; padding:40px 0; }
+  html[data-era="v2"] .hero h1 { font-weight:500; font-size:36px; letter-spacing:0; }
+  html[data-era="v2"] .hero .role { color:#9d9d9d; font-weight:400; font-size:16px; }
+  html[data-era="v2"] .who p { color:#9d9d9d; }
+  html[data-era="v2"] .ring img { border-radius:4px; border:4px solid #fff !important; }
+  html[data-era="v2"] .btn { border-radius:4px; font-size:14px; font-weight:400; padding:6px 12px; color:#333; border:1px solid #ccc;
+    background-image:linear-gradient(#fff,#e0e0e0); text-shadow:0 1px 0 #fff; }
+  html[data-era="v2"] .btn.primary { color:#fff; border-color:#245580; background-image:linear-gradient(#337ab7,#265a88); text-shadow:0 -1px 0 rgba(0,0,0,.2); }
+  html[data-era="v2"] a { color:#337ab7; }
+  html[data-era="v2"] .ticket { font-family:inherit; border-radius:4px; box-shadow:0 1px 1px rgba(0,0,0,.05); border:1px solid #ddd; padding:0; overflow:hidden; }
+  html[data-era="v2"] .ticket header { background:#f5f5f5; padding:10px 15px; margin:0; border-bottom:1px solid #ddd; }
+  html[data-era="v2"] .ticket dl, html[data-era="v2"] .ticket footer { padding:10px 15px; margin:0; }
+  html[data-era="v2"] .ticker { background:#f5f5f5; color:#333; border-bottom:1px solid #ddd; font-family:inherit; }
+  html[data-era="v2"] .ticker li b { color:#333; }
+  html[data-era="v2"] .ticker .up { color:#3c763d; }
+  html[data-era="v2"] h2 { font-weight:500; font-size:30px; letter-spacing:0; padding-bottom:9px; border-bottom:1px solid #eee; }
+  html[data-era="v2"] .kicker { color:#777; letter-spacing:0; text-transform:none; font-weight:400; font-size:13px; }
+  html[data-era="v2"] .kicker::before { content:"Home / "; color:#337ab7; }
+  html[data-era="v2"] .lead { font-size:18px; font-weight:300; }
+  html[data-era="v2"] .case, html[data-era="v2"] .bcard, html[data-era="v2"] .game { border-radius:4px; border:1px solid #ddd; box-shadow:0 1px 1px rgba(0,0,0,.05); background:#fff; }
+  html[data-era="v2"] .case .big, html[data-era="v2"] .bcard .big { font-family:inherit; color:#337ab7; font-weight:500; }
+  html[data-era="v2"] .tag { background:#5bc0de; color:#fff; border-radius:.25em; font-weight:700; font-size:11px; padding:3px 7px; }
+  html[data-era="v2"] .changes .v, html[data-era="v2"] .edu .v, html[data-era="v2"] .when, html[data-era="v2"] .nowtools { font-family:inherit; color:#777; }
+  html[data-era="v2"] .timeline { border-left:0; }
+  html[data-era="v2"] .timeline > li::before { border-radius:0; width:8px; height:8px; left:6px; top:9px; background:#337ab7; border:0; }
+  html[data-era="v2"] .beyond { background:#eee; background-image:none; }
+  html[data-era="v2"] .built { background:#f5f5f5; color:#777; border-top:1px solid #ddd; }
+  html[data-era="v2"] .built h2 { color:#333; border:0; }
+  html[data-era="v2"] .built ul { font-family:inherit; }
+  html[data-era="v2"] .built ul li { border-color:#ddd; border-radius:4px; }
+  html[data-era="v2"] .built a { color:#337ab7; }
+  html[data-era="v2"] .gblock { border-radius:4px !important; }
+
+  /* ---- v4 · 2020 · Vue: every block is a component ---- */
+  html[data-era="v4"] body { font-family:Avenir,Helvetica,Arial,sans-serif; color:#2c3e50; background:#fff; }
+  html[data-era="v4"] .aurora, html[data-era="v4"] .hero::after { display:none; }
+  html[data-era="v4"] .hero { background:#35495e; }
+  html[data-era="v4"] .hero .role, html[data-era="v4"] .ring::before { color:#42b883; }
+  html[data-era="v4"] .ring::before { background:conic-gradient(#42b883,#35495e,#42b883); }
+  html[data-era="v4"] .btn.primary { background:#42b883; border-color:#42b883; color:#fff; }
+  html[data-era="v4"] .kicker, html[data-era="v4"] .changes .v, html[data-era="v4"] .edu .v, html[data-era="v4"] .case .big,
+  html[data-era="v4"] .bcard .big, html[data-era="v4"] strong.m, html[data-era="v4"] a { color:#42b883; }
+  html[data-era="v4"] .ticker { background:#2c3e50; }
+  html[data-era="v4"] .ticker .up { color:#42b883; }
+  html[data-era="v4"] .tag { background:#e9f7f1; color:#2c3e50; }
+  html[data-era="v4"] .bcard::before { background:#42b883; }
+  html[data-era="v4"] .beyond { background:#f3f8f6; }
+  html[data-era="v4"] .built { background:#2c3e50; }
+  html[data-era="v4"] [data-c] { position:relative; outline:1.5px dashed rgba(66,184,131,.55); outline-offset:6px; }
+  html[data-era="v4"] [data-c]::after { content:"<" attr(data-c) " />"; position:absolute; top:-17px; left:10px; z-index:2;
+    font:600 11px/1 "SF Mono",Menlo,monospace; color:#fff; background:#42b883; padding:3px 6px; border-radius:3px; }
+  html[data-era="v4"] .timeline > li::before { border-color:#42b883; }
+  html[data-era="v4"] .timeline > li.now::before { background:#42b883; }
+
+  /* ---- v5 · 2022 · React and TypeScript ---- */
+  html[data-era="v5"] body { background:#23272f; color:#f6f7f9; }
+  html[data-era="v5"] .aurora i { background:#58c4dc; opacity:.18; }
+  html[data-era="v5"] .hero { background:#16181d; }
+  html[data-era="v5"] .hero .role { color:#58c4dc; }
+  html[data-era="v5"] .ring::before { background:conic-gradient(#58c4dc,transparent 40%,#58c4dc 70%,transparent); }
+  html[data-era="v5"] .btn.primary { background:#58c4dc; border-color:#58c4dc; color:#16181d; }
+  html[data-era="v5"] .ticket, html[data-era="v5"] .case, html[data-era="v5"] .bcard, html[data-era="v5"] .game { background:#2b303a; color:#f6f7f9; border-color:#343a46; }
+  html[data-era="v5"] .ticket dt, html[data-era="v5"] .ticket footer, html[data-era="v5"] .ticket header b { color:#99a1b3; }
+  html[data-era="v5"] .ticket::before, html[data-era="v5"] .ticket::after { background:#16181d; }
+  html[data-era="v5"] .lead, html[data-era="v5"] .case p, html[data-era="v5"] .bcard p, html[data-era="v5"] .changes p,
+  html[data-era="v5"] .edu p, html[data-era="v5"] .timeline ul, html[data-era="v5"] .timeline details { color:#c8ccd4; }
+  html[data-era="v5"] .kicker, html[data-era="v5"] .changes .v, html[data-era="v5"] .edu .v, html[data-era="v5"] .case .big,
+  html[data-era="v5"] .bcard .big, html[data-era="v5"] strong.m, html[data-era="v5"] a, html[data-era="v5"] .nowtools { color:#58c4dc; }
+  html[data-era="v5"] .kicker::before { content:"// "; opacity:.6; }
+  html[data-era="v5"] main h2::after, html[data-era="v5"] .beyond h2::after { content:": ReactNode"; font:500 15px "SF Mono",Menlo,monospace; color:#99a1b3; margin-left:10px; vertical-align:4px; }
+  html[data-era="v5"] .tag { background:#343a46; color:#d4f2f9; }
+  html[data-era="v5"] .changes li, html[data-era="v5"] .edu li { border-color:#343a46; }
+  html[data-era="v5"] .timeline { border-left-color:#343a46; }
+  html[data-era="v5"] .timeline > li::before { background:#23272f; border-color:#58c4dc; }
+  html[data-era="v5"] .timeline > li.now::before { background:#58c4dc; }
+  html[data-era="v5"] .beyond { background:#1b1e24; background-image:none; }
+  html[data-era="v5"] .bcard::before { background:#58c4dc; }
+  html[data-era="v5"] .built, html[data-era="v5"] .ticker { background:#16181d; }
+
+  /* ---- v6 · 2024 to 2026 · mobile: the page becomes the app ---- */
+  html[data-era="v6"] { background:#cfdad6; background-image:radial-gradient(circle at 1px 1px,rgba(11,61,53,.15) 1px,transparent 0); background-size:20px 20px; }
+  html[data-era="v6"] body { max-width:400px; margin:28px auto 120px; border:11px solid #0d1513; border-radius:48px;
+    overflow:clip; box-shadow:0 30px 80px rgba(11,61,53,.35); padding-bottom:70px; font-size:15px; }
+  html[data-era="v6"] .hero { padding:56px 0 36px; }
+  html[data-era="v6"] .hero::before { content:""; position:absolute; top:12px; left:50%; transform:translateX(-50%);
+    width:110px; height:30px; border-radius:20px; background:#0d1513; z-index:3; }
+  html[data-era="v6"] .hero .wrap, html[data-era="v6"] .cases, html[data-era="v6"] .bgrid,
+  html[data-era="v6"] .built .wrap { grid-template-columns:1fr; }
+  html[data-era="v6"] .changes li, html[data-era="v6"] .edu li { grid-template-columns:1fr; gap:4px; }
+  html[data-era="v6"] .changes::before { display:none; }
+  html[data-era="v6"] .wrap { padding:0 18px; }
+  html[data-era="v6"] h1 { font-size:40px; }
+  html[data-era="v6"] h2 { font-size:27px; }
+  html[data-era="v6"] .lead { font-size:17px; }
+  html[data-era="v6"] .progress { display:none; }
+  html[data-era="v6"] .gmap .gblock { min-width:84px; }
+  html[data-era="v6"] .tabbar { display:flex; position:sticky; bottom:0; margin-top:-1px; z-index:5; justify-content:space-around;
+    background:rgba(255,255,255,.94); backdrop-filter:blur(8px); border-top:1px solid #dfe7e4; padding:10px 0 14px; }
+  html[data-era="v6"] .tabbar a { text-decoration:none; color:var(--muted); font-size:12px; font-weight:600; display:grid; justify-items:center; gap:3px; }
+  html[data-era="v6"] .tabbar a::before { content:""; width:22px; height:22px; border-radius:7px; background:var(--soft); border:2px solid var(--accent); }
+  html[data-era="v6"] .tabbar a:first-child { color:var(--accent); }
+  html[data-era="v6"] .tabbar a:first-child::before { background:var(--accent); }
+
+  /* ---- v7 · now: rebuilt by an agent, checked by tests ---- */
+  .agent-toast { position:fixed; z-index:21; right:20px; top:20px; max-width:340px; display:none;
+    background:#0d1513; color:#d9efe8; border:1px solid #1fbf8f; border-radius:12px; padding:12px 16px;
+    font:13px/1.5 "SF Mono",Menlo,monospace; box-shadow:0 16px 40px rgba(0,0,0,.35); }
+  .agent-toast b { color:#7ee0b8; }
+  .streaming .agent-toast { display:block; }
+  @media (prefers-reduced-motion: no-preference) {
+    .streaming main > section, .streaming .beyond, .streaming .hero .wrap > div:first-child {
+      animation:stream 1.1s steps(18,end) both; }
+    .streaming main > section:nth-child(2) { animation-delay:.15s; }
+    .streaming main > section:nth-child(3) { animation-delay:.3s; }
+    .streaming main > section:nth-child(4) { animation-delay:.45s; }
+    .streaming main > section:nth-child(n+5), .streaming .beyond { animation-delay:.6s; }
+    @keyframes stream { from { clip-path:inset(0 0 100% 0); } to { clip-path:inset(0 0 0 0); } }
+    .streaming main > section { box-shadow:-14px 0 0 -10px #1fbf8f; }
+    .streaming .agent-toast { animation:toast 3s ease both; }
+    @keyframes toast { 0% { opacity:0; transform:translateY(-10px); } 10%,85% { opacity:1; transform:none; } 100% { opacity:0; } }
+    ::view-transition-old(root), ::view-transition-new(root) { animation-duration:.45s; }
+  }
+
+  /* ====================================================================
+     BUNDLE DIET, the mini-game
+     ==================================================================== */
+  .game { background:#fff; border:1px solid #e3ebe8; border-radius:18px; padding:22px; }
+  .ghud { display:flex; flex-wrap:wrap; align-items:center; gap:14px 22px; margin-bottom:16px; }
+  .gsize { font:700 34px/1 var(--mono); color:var(--accent); min-width:6.2ch; }
+  .gsize small { font-size:14px; color:var(--muted); font-weight:600; margin-left:6px; }
+  .gbar { flex:1 1 200px; height:12px; border-radius:99px; background:var(--soft); position:relative; overflow:hidden; }
+  .gbar i { position:absolute; inset:0 auto 0 0; background:linear-gradient(90deg,var(--accent),var(--mint)); border-radius:99px; transition:width .4s ease; }
+  .gbar b { position:absolute; top:-3px; bottom:-3px; width:2px; background:#8a5a00; left:51.4%; }
+  .gtime { font:700 18px var(--mono); color:var(--ink); min-width:4ch; }
+  .gbtn { font:600 15px/1 inherit; font-family:inherit; padding:10px 18px; border-radius:999px; border:1.5px solid var(--accent);
+    background:var(--accent); color:#fff; cursor:pointer; }
+  .gbtn.ghost { background:transparent; color:var(--accent); }
+  .gmap { display:grid; gap:8px; } .grow { display:flex; gap:8px; }
+  @media (max-width:560px) { .grow { flex-wrap:wrap; } }
+  .gblock { flex:var(--s) 1 0; min-width:58px; height:110px; border-radius:12px; border:1.5px solid #cfe2dc;
+    background:var(--soft); color:var(--deep); text-align:left; padding:10px 12px; cursor:pointer; font:inherit;
+    display:flex; flex-direction:column; justify-content:space-between; transition:flex-grow .5s ease, background .3s, border-color .3s; }
+  .gblock b { font-size:14px; line-height:1.25; }
+  .gblock span { font:700 15px var(--mono); }
+  .gblock:hover:not(:disabled) { border-color:var(--accent); }
+  .gblock[aria-expanded="true"] { border-color:var(--accent); box-shadow:0 0 0 3px rgba(14,107,88,.2); }
+  .gblock.done { background:#e3f6ee; border-color:#7ccfb0; }
+  .gblock.done b::before { content:"✓ "; color:var(--accent); }
+  .gblock.fail { background:#fde7e4; border-color:#d9534f; }
+  .gblock:disabled { cursor:default; opacity:.75; }
+  .gopts { margin-top:14px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; min-height:44px; }
+  .gopts p { margin:0; font-weight:600; flex-basis:100%; }
+  .gopts button { font:inherit; font-size:15px; padding:10px 14px; border-radius:10px; border:1.5px solid var(--rule); background:#fff; cursor:pointer; color:var(--ink); }
+  .gopts button:hover { border-color:var(--accent); }
+  .glog { margin:12px 0 0; font:14px/1.6 var(--mono); color:var(--muted); min-height:1.6em; }
+  .glog.bad { color:#b03a2e; }
+  .glog.good { color:var(--accent); }
+  .gend { margin-top:14px; padding:16px 18px; border-radius:12px; background:var(--deep); color:#e8f5f1; }
+  .gend strong { color:var(--mint); }
+  .gnote { font-size:14px; color:var(--muted); margin:12px 0 0; }
+  @media (prefers-reduced-motion: reduce) { .gblock, .gbar i { transition:none; } }
+
   @media print {
-    .hero { background: none; color: var(--ink); }
-    .btn { display: none; }
+    @page { size: A4; margin: 0; }
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; font-size: 14px; }
+    *, *::before, *::after { animation: none !important; }
+    .aurora, .progress, .hero::after, .eras, #play, .agent-toast, .tabbar { display:none !important; }
+    .count { font-size:inherit !important; } .count::after { content:none !important; }
+    .ticker ul { flex-wrap: wrap; width: auto; gap: 8px 28px; }
+    .ticker li[aria-hidden] { display: none; }
+    .hero { padding: 36px 0 40px; }
+    main section { padding-top: 32px; }
+    .case, .timeline > li, .card, .skill, .bcard, .edu li { break-inside: avoid; }
+    .built { margin-top: 32px; }
   }
 </style>
 </head>
 <body>
 
+<div class="progress" aria-hidden="true"></div>
 <header class="hero">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="wrap">
-    <img src="assets/profile.jpg" alt="Daniel Leite" width="148" height="148">
     <div>
-      <h1>Daniel Leite</h1>
-      <p class="role">Senior Frontend Engineer · React, React Native, TypeScript</p>
-      <p class="where">Liverpool, UK · Fintech · AI-native engineering</p>
-      <nav class="links" aria-label="Contact and links">
-        <a class="btn primary" href="assets/Daniel-Leite-CV.pdf" download>Download CV (PDF)</a>
+      <div class="who in" style="--d:.05s">
+        <span class="ring"><img src="assets/profile.jpg" alt="Daniel Leite" width="72" height="72"></span>
+        <p>Liverpool, UK<br>British and Portuguese</p>
+      </div>
+      <h1 class="in" style="--d:.15s">Daniel Leite</h1>
+      <p class="role in" style="--d:.3s">Senior frontend engineer. I have changed how I work four times in ten years, from electronics to the web, from Vue to React, from web to mobile, and now to AI agents. What stays the same is shipping products people use.</p>
+      <nav class="links in" style="--d:.45s" aria-label="Contact and links">
+        <a class="btn primary" href="assets/Daniel-Leite-CV.pdf" download>Download CV</a>
         <a class="btn" href="mailto:daniel.f.m.leite@gmail.com">Email</a>
         <a class="btn" href="https://www.linkedin.com/in/daniel-mota-leite">LinkedIn</a>
         <a class="btn" href="https://github.com/Danielvermel">GitHub</a>
-        <a class="btn" href="https://teialoom.com">Teialoom</a>
       </nav>
     </div>
+
+    <article data-c="BuildCard" class="ticket in" style="--d:.55s" aria-label="What I am working on now, styled as a release note">
+      <header><b>CURRENT BUILD · v7</b><span class="status"><i></i>DEC 2026</span></header>
+      <dl>
+        <dt>Shipping</dt><dd>A trading app at parity with web</dd>
+        <dt>Learning</dt><dd>Node.js APIs, LLM evals</dd>
+        <dt>Workflow</dt><dd>Claude Code agents, test gates</dd>
+        <dt>Building</dt><dd>Teialoom, 7 clients live</dd>
+        <dt>Domain</dt><dd>FX and payments, 4 years</dd>
+      </dl>
+      <footer><span><a href="#play">Play: halve the app ↓</a></span><span><a href="#changelog">Read the changelog ↓</a></span></footer>
+    </article>
   </div>
 </header>
 
+<div data-c="MetricsTicker" class="ticker" aria-label="Key numbers">
+  <ul>
+    <li><b>APP BUNDLE</b>14 MB → 7.2 MB <span class="up">▼ 49%</span></li>
+    <li><b>MONTHLY USERS</b>3,000+ <span class="up">▲</span></li>
+    <li><b>TEST COVERAGE</b>~90% critical flows</li>
+    <li><b>RELEASE CYCLE</b>2 weeks → 4 days</li>
+    <li><b>NEW MARKETS</b>BR · MX</li>
+    <li><b>LANGUAGES IN APP</b>6</li>
+    <li><b>TEIALOOM CLIENTS</b>7 in 4 months <span class="up">▲</span></li>
+    <li aria-hidden="true"><b>APP BUNDLE</b>14 MB → 7.2 MB <span class="up">▼ 49%</span></li>
+    <li aria-hidden="true"><b>MONTHLY USERS</b>3,000+ <span class="up">▲</span></li>
+    <li aria-hidden="true"><b>TEST COVERAGE</b>~90% critical flows</li>
+    <li aria-hidden="true"><b>RELEASE CYCLE</b>2 weeks → 4 days</li>
+    <li aria-hidden="true"><b>NEW MARKETS</b>BR · MX</li>
+    <li aria-hidden="true"><b>LANGUAGES IN APP</b>6</li>
+    <li aria-hidden="true"><b>TEIALOOM CLIENTS</b>7 in 4 months <span class="up">▲</span></li>
+  </ul>
+</div>
+
 <main class="wrap">
 
-  <div class="stats" aria-label="Key numbers">
-    <div class="stat"><b>3,000+</b><span>monthly users on the trading platform I built</span></div>
-    <div class="stat"><b>50%</b><span>smaller mobile app, 14&nbsp;MB to 7.2&nbsp;MB</span></div>
-    <div class="stat"><b>2</b><span>new payment markets shipped, Brazil and Mexico</span></div>
-    <div class="stat"><b>7</b><span>paying clients at Teialoom in four months</span></div>
-  </div>
+  <section id="about" class="reveal">
+    <p class="kicker">About</p>
+    <p class="lead">Seven years building web products, the last four in regulated FX and
+      international payments. I built Currency Solutions' client trading platform from the
+      ground up, then its first mobile app, and I now set the frontend architecture and the
+      API contract with the backend teams. Outside work I founded Teialoom, a web studio I
+      took from first commit to seven paying clients in four months.</p>
+  </section>
 
-  <section id="about">
-    <h2>About</h2>
-    <p class="lead">
-      Senior frontend engineer with seven years of building web products, the last four in
-      regulated FX and international payments. At Currency Solutions I built the client
-      trading platform from the ground up, then the company's <strong>first mobile app</strong>,
-      and I now set the frontend architecture and the API contract with the backend teams.
-      Outside work I founded <strong>Teialoom</strong>, a web studio I took from first commit
-      to seven paying clients in four months. I build with AI coding agents (Claude Code)
-      every day, inside written conventions, decision records and test gates that keep the
-      review bar where it was.
-    </p>
+  <section id="changelog">
+    <p class="kicker">Changelog</p>
+    <h2>Ten years of rewriting how I work</h2>
+    <p class="lead" style="margin-bottom:28px">Tools change every year now. What I bring is the habit of picking up the next one,
+      using it on real work within weeks, and keeping the standard where it was.</p>
+    <ol data-c="Changelog" class="changes">
+      <li class="reveal next"><span class="v">next</span><div><h3>Backend and AI features <em>in progress</em></h3>
+        <p>Node.js and TypeScript APIs on Postgres and AWS, and LLM features with proper evaluations, in a public project.</p></div></li>
+      <li class="reveal"><span class="v">v7 · 2026</span><div><h3>Agents and mobile</h3>
+        <p>Built Currency Solutions' first mobile app in React Native. Moved my engineering onto AI agents, with written conventions and test gates so the review bar held. Founded Teialoom and took it to seven clients. Courses on MCP and prompt engineering, used the same month.</p></div></li>
+      <li class="reveal"><span class="v">v6 · 2024</span><div><h3>From no-code to code, and teaching it</h3>
+        <p>Took HealGuid from a Softr prototype to a Next.js platform, automated its billing, and mentored a junior engineer through the rebuild.</p></div></li>
+      <li class="reveal"><span class="v">v5 · 2022</span><div><h3>React, TypeScript and a testing culture</h3>
+        <p>Built a trading platform from scratch for 3,000+ monthly users and brought in end-to-end tests to ~90% coverage on critical flows.</p></div></li>
+      <li class="reveal"><span class="v">v4 · 2020</span><div><h3>Payments, Python, Vue</h3>
+        <p>Chatbots in Python on Google Cloud, then Vue and Nuxt, then a payments portal redesign and its component library at BR-DGE.</p></div></li>
+      <li class="reveal"><span class="v">v3 · 2019</span><div><h3>A new country and a master's</h3>
+        <p>Moved to the UK for an MSc in Software Engineering at Cardiff, Distinction.</p></div></li>
+      <li class="reveal"><span class="v">v2 · 2017</span><div><h3>Into the web</h3>
+        <p>PHP and PostgreSQL internships, then React and Java Spring Boot as a consultant at Altran.</p></div></li>
+      <li class="reveal"><span class="v">v1 · 2015</span><div><h3>Electronics</h3>
+        <p>An engineering degree in Porto and an embedded-systems minor in The Hague. Where I learned to program.</p></div></li>
+    </ol>
+  </section>
+
+  <section id="work">
+    <p class="kicker">Selected work</p>
+    <h2>Three things I'd talk about in an interview</h2>
+    <div class="cases">
+      <article data-c="CaseStudy" class="case reveal">
+        <div class="big">Web → Mobile<small>first app, at parity, six languages</small></div>
+        <h3>A trading app that matches the web platform</h3>
+        <p>Currency Solutions had a web platform and no app. I built it in React Native and Expo: sign-in with 2FA, trade booking, payments, beneficiaries, KYC upload and push notifications.</p>
+        <p>Then hardened auth across both: step-up verification for sensitive actions, server sign-out, expiry-based refresh.</p>
+        <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">2FA</span><span class="tag">KYC</span></div>
+      </article>
+      <article data-c="CaseStudy" class="case reveal">
+        <div class="big">−<span class="count" style="--to:49">49</span>%<small>app bundle, 14 MB to 7.2 MB</small></div>
+        <h3>Halving the app without removing a feature</h3>
+        <p>Changing how the app imported its icon and font packages cut the bundle from 14&nbsp;MB to 7.2&nbsp;MB.</p>
+        <p>The same habit runs through the web work: ~90% test coverage on critical flows, and marketing releases cut from two weeks to four days.</p>
+        <div class="tags"><span class="tag">Performance</span><span class="tag">Bundling</span><span class="tag">Testing</span></div>
+      </article>
+      <article data-c="CaseStudy" class="case reveal">
+        <div class="big">0 → <span class="count" style="--to:7">7</span><small>paying clients in four months</small></div>
+        <h3>Teialoom: a studio built agent-first</h3>
+        <p>I founded a pay-monthly web studio in the UK and Portugal and built its site with Claude Code: three locales, ~450 pages on Cloudflare, an instructions file and decision log as guardrails.</p>
+        <p>Fourteen custom build checks fail the deploy on accessibility, structured-data, link and pricing errors.</p>
+        <div class="tags"><span class="tag">Claude Code</span><span class="tag">Astro</span><span class="tag">Cloudflare</span><a class="tag" href="https://teialoom.com">teialoom.com</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="play">
+    <p class="kicker">Play</p>
+    <h2>Halve the app in 30 seconds</h2>
+    <p class="lead" style="margin-bottom:24px">My actual job, as a game. A 14&nbsp;MB trading app: get it under 7.2&nbsp;MB without breaking a test. Pick a block, then pick what to do with it. Wrong calls fail a test and cost you time.</p>
+    <div class="game" id="game" data-c="BundleDiet">
+      <div class="ghud">
+        <span class="gsize" aria-label="Current app size">14.0<small>MB</small></span>
+        <span class="gbar" aria-hidden="true"><i style="width:100%"></i><b title="Target 7.2 MB"></b></span>
+        <span class="gtime" aria-label="Seconds left">30s</span>
+        <button type="button" class="gbtn" data-act="start">Start</button>
+      </div>
+      <div class="gmap" role="group" aria-label="The app bundle, block by block"></div>
+      <div class="gopts" aria-live="polite"></div>
+      <p class="glog" aria-live="polite"></p>
+      <div class="gend" aria-live="polite" hidden></div>
+    </div>
+    <p class="gnote">The breakdown is simplified for the game. The real fix was the two biggest blocks.</p>
   </section>
 
   <section id="experience">
-    <h2>Experience</h2>
-
-    <article class="job">
-      <div class="job-head">
-        <h3>Currency Solutions <small>· FX and international payments, London (hybrid)</small></h3>
-        <span class="when">Dec 2022 – present</span>
-      </div>
-      <h4><span>Senior Frontend Engineer</span><span class="when">Aug 2026 – present</span></h4>
-      <ul>
-        <li>Built the company's first mobile app in React Native and Expo, matching the web platform: sign-in with 2FA, trade booking, payments, beneficiaries, KYC document upload and push notifications, in <strong class="m">six languages</strong>.</li>
-        <li>Cut the app bundle by <strong class="m">~50%</strong>, from <strong class="m">14&nbsp;MB to 7.2&nbsp;MB</strong>, by changing how icon and font packages are imported.</li>
-        <li>Led an app-wide visual refresh and responsive redesign of the web platform on shared design-system components, so every screen updated at once across desktop, tablet and phone.</li>
-        <li>Shipped Pix and SPEI payment links for collecting payments in Brazil and Mexico, including a public checkout flow.</li>
-        <li>Hardened authentication: method-aware 2FA, step-up verification for sensitive actions, proper server sign-out and expiry-based token refresh.</li>
-        <li>Moved every account, balance and trade read onto the new ledger platform and removed the legacy accounting integration from web and mobile.</li>
-        <li>Set the API contract with the backend teams: typed clients generated from OpenAPI, and a shared log of open questions that unblocked delivery.</li>
-        <li>Built a customisable dashboard (drag-and-drop widgets, resize, undo/redo, saved to the server) and a guided demo mode with product tours for the sales team.</li>
-        <li>Introduced an AI-agent engineering workflow (agent instruction files, enforced conventions, test guardrails) that sped up delivery without lowering the review bar.</li>
-      </ul>
-      <h4><span>Frontend Developer</span><span class="when">Dec 2022 – Aug 2026</span></h4>
-      <ul>
-        <li>Built the client platform from the ground up in React, TypeScript and Vite, for <strong class="m">over 3,000 users a month</strong>.</li>
-        <li>Introduced unit and end-to-end testing in GitLab CI, reaching <strong class="m">~90% coverage</strong> on critical flows.</li>
-        <li>Cut marketing-site release cycles from <strong class="m">two weeks to four days</strong>, working with the marketing team.</li>
-        <li>Built <strong class="m">20+</strong> Bitrix24 CRM extensions for trading, KYC and payment operations.</li>
-      </ul>
-    </article>
-
-    <article class="job">
-      <div class="job-head">
-        <h3>Teialoom <small>· Founder, web studio for small businesses</small></h3>
-        <span class="when">Aug 2026 – present</span>
-      </div>
-      <ul>
-        <li>Founded and run a pay-monthly web studio: <strong class="m">seven client websites</strong> live on their own domains in the UK and Portugal, each sold, designed, built, hosted and maintained by me.</li>
-        <li>Built the studio's own site in Astro on Cloudflare: three locales (en-GB, pt-PT, en-US), about 450 statically generated pages, a Cloudflare Worker API and R2 storage.</li>
-        <li>Built it agent-first with Claude Code: a written instructions file and decision log as guardrails, and 14 custom build checks (accessibility, structured data, broken links, sitemap, design tokens, pricing arithmetic) that fail the deploy rather than ship an error nobody would see.</li>
-        <li>Run a customised, self-hosted fork of the open-source Pages CMS (Next.js, PostgreSQL) so clients can edit their own sites.</li>
-      </ul>
-    </article>
-
-    <article class="job">
-      <div class="job-head">
-        <h3>HealGuid <small>· Founding Technical Consultant, part-time, remote</small></h3>
-        <span class="when">Oct 2024 – Jan 2026</span>
-      </div>
-      <ul>
-        <li>Led the move from a no-code Softr prototype to a custom Next.js and TypeScript platform.</li>
-        <li>Automated practitioner onboarding and billing with Stripe, Airtable, Zapier and MailerLite, removing much of the manual operations work.</li>
-        <li>Launched the SEO-optimised public site, landing pages, blog and newsletter flows; improved performance with Cloudflare caching and image optimisation.</li>
-        <li>Mentored a junior engineer through the portal rebuild: implementation decisions, schema design and handover.</li>
-      </ul>
-    </article>
-
-    <article class="job">
-      <div class="job-head">
-        <h3>BR-DGE <small>· Frontend Developer, payments fintech, Edinburgh</small></h3>
-        <span class="when">Jan 2022 – Nov 2022</span>
-      </div>
-      <ul>
-        <li>Led the redesign of the customer portal in Vue.js, TypeScript and SCSS, and introduced a reusable component library adopted across the portal.</li>
-        <li>Built an enterprise e-commerce demo in Next.js, React, Cypress and Jest for sales and client pitches.</li>
-      </ul>
-    </article>
-
-    <article class="job earlier">
-      <div class="job-head"><h3>Earlier roles</h3><span class="when">2017 – 2022</span></div>
-      <p><strong>Nexus Point</strong>, Frontend Developer, Winsford, Sep 2021 – Jan 2022. Vue.js and Nuxt.js features, responsive builds from design, site speed.</p>
-      <p><strong>Envolve Tech</strong>, Junior Software Engineer, Newport, Oct 2020 – Sep 2021. Chatbot features in Python and Vue.js on Google Cloud.</p>
-      <p><strong>Altran</strong>, Junior IT Consultant, Porto, Jul 2018 – Sep 2019. React front end and Java Spring Boot services.</p>
-      <p><strong>IPBRICK</strong> and <strong>PARALAB</strong>, web development internships, Porto, 2017 – 2018.</p>
-    </article>
+    <p class="kicker">Experience</p>
+    <h2>Where I've worked</h2>
+    <ol data-c="JobTimeline" class="timeline">
+      <li class="now reveal">
+        <div class="t-head"><h3>Currency Solutions <span>· Senior Frontend Engineer, FX and payments</span></h3><span class="when">2022 – now</span></div>
+        <ul>
+          <li>Built the client trading platform from scratch in React, TypeScript and Vite, then the first mobile app.</li>
+          <li>Led the app-wide redesign on shared design-system components; shipped Pix and SPEI payment links for Brazil and Mexico.</li>
+          <li>Moved all account, balance and trade reads onto the new ledger; set the OpenAPI contract with backend teams.</li>
+        </ul>
+        <details><summary>More from this role</summary>
+          <ul>
+            <li>Customisable dashboard: drag-and-drop widgets, resize, undo/redo, saved to the server; guided demo mode for sales.</li>
+            <li>AI-agent engineering workflow: instruction files, enforced conventions, test guardrails.</li>
+            <li>20+ Bitrix24 CRM extensions for trading, KYC and payments.</li>
+          </ul>
+        </details>
+      </li>
+      <li class="now reveal">
+        <div class="t-head"><h3>Teialoom <span>· Founder, web studio</span></h3><span class="when">2026 – now</span></div>
+        <ul><li>Seven client sites live in the UK and Portugal; a self-hosted Next.js and PostgreSQL CMS so clients edit their own.</li></ul>
+      </li>
+      <li class="reveal">
+        <div class="t-head"><h3>HealGuid <span>· Founding Technical Consultant, part-time</span></h3><span class="when">2024 – 2026</span></div>
+        <ul><li>No-code prototype to a Next.js and TypeScript platform; Stripe billing automation; mentored a junior engineer.</li></ul>
+      </li>
+      <li class="reveal">
+        <div class="t-head"><h3>BR-DGE <span>· Frontend Developer, payments</span></h3><span class="when">2022</span></div>
+        <ul><li>Led the customer-portal redesign in Vue.js and TypeScript; introduced its component library.</li></ul>
+      </li>
+      <li class="reveal">
+        <div class="t-head"><h3>Earlier <span>· Nexus Point, Envolve Tech, Altran, internships</span></h3><span class="when">2017 – 2022</span></div>
+        <ul><li>Vue and Nuxt, Python and Google Cloud, React and Java Spring Boot.</li></ul>
+      </li>
+    </ol>
   </section>
 
-  <section id="skills">
-    <h2>Skills</h2>
-    <div class="skills">
-      <div class="skill"><h3>Frontend</h3><ul class="chips"><li>React</li><li>TypeScript</li><li>Next.js</li><li>Vue.js</li><li>Vite</li><li>Astro</li><li>Design systems</li><li>Accessibility</li></ul></div>
-      <div class="skill"><h3>Mobile</h3><ul class="chips"><li>React Native</li><li>Expo</li><li>Push notifications</li><li>Bundle optimisation</li></ul></div>
-      <div class="skill"><h3>Quality</h3><ul class="chips"><li>Jest</li><li>Cypress</li><li>End-to-end testing</li><li>GitLab CI</li><li>Code review</li><li>Mentoring</li></ul></div>
-      <div class="skill"><h3>APIs and platform</h3><ul class="chips"><li>REST</li><li>OpenAPI</li><li>Cloudflare Workers</li><li>PostgreSQL</li><li>Node.js</li><li>Stripe</li></ul></div>
-      <div class="skill"><h3>Fintech</h3><ul class="chips"><li>FX trading</li><li>Pix</li><li>SPEI</li><li>KYC</li><li>2FA and step-up auth</li><li>Ledger migration</li></ul></div>
-      <div class="skill"><h3>AI</h3><ul class="chips"><li>Claude Code</li><li>Agent workflows</li><li>Reviewing AI code</li><li>MCP</li></ul></div>
-    </div>
+  <section id="skills" class="reveal">
+    <p class="kicker">Tools I'm using right now · December 2026</p>
+    <p class="nowtools">React · React Native · Expo · TypeScript · Next.js · Astro · Vue.js · Jest · Cypress · GitLab CI · OpenAPI · Cloudflare Workers · PostgreSQL · Stripe · Claude Code · MCP</p>
+    <p class="note">This list will be different next year. That is the point.</p>
   </section>
 
-  <section id="education">
-    <div class="two">
-      <div>
-        <h2>Education</h2>
-        <article class="job">
-          <h3>MSc Computer Software Engineering</h3>
-          <p class="when">Cardiff University · Distinction · 2019 – 2020</p>
-          <p>Postgraduate academic representative; shortlisted for Student Academic Rep of the Year.</p>
-          <h3>Engineering degree, Electrical and Electronic Engineering</h3>
-          <p class="when">ISEP, Porto · 2015 – 2018, with an Embedded Systems minor at The Hague University of Applied Sciences</p>
-        </article>
-      </div>
-      <div>
-        <h2>Beyond code</h2>
-        <article class="job">
-          <h3>Languages</h3>
-          <p>English (full professional), Portuguese (native), Spanish (professional working).</p>
-          <h3>Volunteering</h3>
-          <p>CASA, homeless support charity, Porto, 2015 – 2019: managed food deliveries to families in extreme poverty and supported isolated elderly people.</p>
-        </article>
-      </div>
-    </div>
+<section id="education" class="reveal">
+    <p class="kicker">Education</p>
+    <ol class="edu">
+      <li><span class="v">2019 – 2020</span><div><h3>MSc Computer Software Engineering, <em>Distinction</em></h3>
+        <p>Cardiff University. Postgraduate academic representative; shortlisted for Student Academic Rep of the Year.</p></div></li>
+      <li><span class="v">2015 – 2018</span><div><h3>Engineering degree, Electrical and Electronic Engineering</h3>
+        <p>ISEP, Porto, with an embedded-systems minor at The Hague University of Applied Sciences.</p></div></li>
+    </ol>
   </section>
 
 </main>
 
-<footer class="wrap">
-  <p>Daniel Leite · Liverpool, UK · <a href="mailto:daniel.f.m.leite@gmail.com">daniel.f.m.leite@gmail.com</a> · Updated December 2026</p>
+<section id="beyond" class="beyond" aria-labelledby="beyond-h">
+  <div class="wrap">
+    <p class="kicker">Beyond code</p>
+    <h2 id="beyond-h">The parts that don't fit in a job title</h2>
+    <div class="bgrid">
+      <article data-c="BeyondCard" class="bcard reveal">
+        <div class="big">3</div>
+        <h3>Languages</h3>
+        <p>English at full professional level, Portuguese native, Spanish professional working.</p>
+      </article>
+      <article data-c="BeyondCard" class="bcard reveal">
+        <div class="big">4 yrs</div>
+        <h3>Volunteering with CASA</h3>
+        <p>A homeless support charity in Porto, 2015 to 2019. I managed food deliveries to families in extreme poverty and kept isolated elderly people company.</p>
+      </article>
+      <article data-c="BeyondCard" class="bcard reveal">
+        <div class="big">Weekly</div>
+        <h3>Explaining tech to non-engineers</h3>
+        <p>I run Teialoom's blog and LinkedIn for small business owners: plain-English guides to domains, Google profiles, pricing and what to check before paying anyone.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="built">
+  <div class="wrap">
+    <div>
+      <h2>How this page is built</h2>
+      <ul>
+        <li>One HTML file</li><li>8 KB of JavaScript, all optional</li><li>No framework</li><li>No tracking</li>
+        <li>schema.org Person data</li><li>Motion respects reduced-motion</li><li>Count-ups and scroll effects in CSS</li><li>View Transitions between eras</li>
+      </ul>
+    </div>
+    <p><a href="https://github.com/Danielvermel/resume">Source on GitHub</a> · daniel.f.m.leite@gmail.com</p>
+  </div>
 </footer>
 
+<div class="tabbar" aria-hidden="true"><a href="#about">CV</a><a href="#changelog">Changelog</a><a href="#work">Work</a><a href="#play">Play</a></div>
+<div class="agent-toast" role="status"><b>agent</b> rebuilt this page for now<br>diff reviewed by Daniel ✓</div>
+<nav class="eras" aria-label="Rebuild this page as I would have built it in">
+  <span class="lbl">Rebuild as:</span>
+  <button type="button" data-era="v1" aria-pressed="false">2015</button>
+  <button type="button" data-era="v2" aria-pressed="false">2017</button>
+  <button type="button" data-era="v4" aria-pressed="false">2020</button>
+  <button type="button" data-era="v5" aria-pressed="false">2022</button>
+  <button type="button" data-era="v6" aria-pressed="false">2025</button>
+  <button type="button" data-era="v7" aria-pressed="true">Now</button>
+  <p class="note" aria-live="polite"></p>
+</nav>
+<script>
+(() => {
+  const root = document.documentElement;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* ---------- Era dial ---------- */
+  const notes = {
+    v1: '2015 · electronics: the page on an oscilloscope',
+    v2: '2017 · into the web: Bootstrap 3, like everyone',
+    v4: '2020 · Vue: every block a component',
+    v5: '2022 · React and TypeScript: typed, and dark mode',
+    v6: '2024 to 2026 · mobile: the page becomes the app',
+    v7: 'Now · rebuilt by an agent, checked by tests'
+  };
+  const dial = document.querySelector('.eras');
+  const note = dial.querySelector('.note');
+  const buttons = [...dial.querySelectorAll('button[data-era]')];
+  let toastTimer;
+
+  function apply(era, announce) {
+    root.dataset.era = era;
+    buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.era === era)));
+    note.textContent = announce ? notes[era] : '';
+    dial.classList.toggle('open', announce);
+    if (era === 'v7' && announce && !calm.matches) {
+      root.classList.remove('streaming');
+      void root.offsetWidth;
+      root.classList.add('streaming');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => root.classList.remove('streaming'), 3200);
+    }
+  }
+  buttons.forEach(b => b.addEventListener('click', () => {
+    const era = b.dataset.era;
+    if (era === root.dataset.era) return;
+    if (document.startViewTransition && !calm.matches) document.startViewTransition(() => apply(era, true));
+    else apply(era, true);
+  }));
+  apply('v7', false);
+
+  /* ---------- Bundle diet ---------- */
+  const TARGET = 7.2, START = 14.0, TIME = 30;
+  // [label, MB, [good option, MB after, log], [bad option, kind, log]]
+  const BLOCKS = [
+    ['Icon pack', 4.6, ['Import only the icons the app uses', 0.3, 'Tree-shaken the icon pack'], ['Delete the icon pack', 'fail', 'ui-snapshot.spec failed: 212 icons missing']],
+    ['Fonts', 2.9, ['Subset to the two weights in use', 0.4, 'Subset the fonts'], ['Drop the brand font', 'fail', 'brand-snapshot.spec failed: wrong typeface']],
+    ['App code', 2.1, ['Keep it: it is the app', null, 'Kept. Correct.'], ['Rewrite it in a weekend', 'waste', 'Nice try. The sprint is over.']],
+    ['Payments SDK', 1.3, ['Keep it: it is the product', null, 'Kept. Correct.'], ['Remove it', 'fail', 'payments-flow.spec failed: no way to pay']],
+    ['Images', 0.9, ['Compress to WebP', 0.6, 'Compressed the images'], ['Remove onboarding images', 'fail', 'onboarding.spec failed: blank screens']],
+    ['KYC camera', 0.9, ['Keep it: KYC is required', null, 'Kept. Correct.'], ['Remove it', 'fail', 'kyc-upload.spec failed: cannot verify users']],
+    ['RN runtime', 0.6, ['Keep it', null, 'Kept. Correct.'], ['Remove React Native', 'fail', 'smoke.spec failed: the app does not start']],
+    ['Debug tools', 0.4, ['Strip from release builds', 0, 'Stripped dev-only tools'], ['Keep, just in case', 'waste', 'Kept. Nothing saved.']],
+    ['Six languages', 0.3, ['Keep all six', null, 'Kept. Correct.'], ['Ship English only', 'fail', 'i18n.spec failed: pt-BR and es-MX missing']]
+  ];
+  const game = document.getElementById('game');
+  const map = game.querySelector('.gmap'), opts = game.querySelector('.gopts'), log = game.querySelector('.glog');
+  const sizeEl = game.querySelector('.gsize'), bar = game.querySelector('.gbar i'), timeEl = game.querySelector('.gtime');
+  const startBtn = game.querySelector('[data-act="start"]'), end = game.querySelector('.gend');
+  let state, tick;
+
+  function size() { return state.blocks.reduce((t, b) => t + b.mb, 0); }
+  function render() {
+    const s = size();
+    sizeEl.innerHTML = s.toFixed(1) + '<small>MB</small>';
+    bar.style.width = (s / START * 100) + '%';
+    timeEl.textContent = Math.max(0, Math.ceil(state.left)) + 's';
+    state.blocks.forEach(b => {
+      b.el.style.setProperty('--s', Math.max(b.mb, 0.25));
+      b.el.querySelector('span').textContent = b.mb.toFixed(1) + ' MB';
+    });
+  }
+  function say(text, tone) { log.textContent = text; log.className = 'glog' + (tone ? ' ' + tone : ''); }
+
+  function build() {
+    map.innerHTML = '<div class="grow"></div><div class="grow"></div>';
+    const rows = map.querySelectorAll('.grow');
+    state = { left: TIME, running: false, paused: false, blocks: BLOCKS.map(d => ({ d, mb: d[1], done: false })) };
+    state.blocks.forEach((b, i) => {
+      const el = document.createElement('button');
+      el.type = 'button'; el.className = 'gblock'; el.disabled = true;
+      el.setAttribute('aria-expanded', 'false');
+      el.innerHTML = '<b>' + b.d[0] + '</b><span></span>';
+      el.addEventListener('click', () => choose(i));
+      b.el = el; rows[i < 3 ? 0 : 1].appendChild(el);
+    });
+    opts.innerHTML = ''; end.hidden = true;
+    say('Press start. The clock runs for 30 seconds.');
+    render();
+  }
+  function choose(i) {
+    const b = state.blocks[i];
+    if (!state.running || state.paused || b.done) return;
+    state.blocks.forEach(x => x.el.setAttribute('aria-expanded', String(x === b)));
+    opts.innerHTML = '<p>' + b.d[0] + ', ' + b.mb.toFixed(1) + ' MB. What do you do?</p>';
+    const choices = [['good', b.d[2]], ['bad', b.d[3]]];
+    if (Math.random() < .5) choices.reverse();
+    choices.forEach(([kind, o]) => {
+      const btn = document.createElement('button');
+      btn.type = 'button'; btn.textContent = o[0];
+      btn.addEventListener('click', () => act(b, kind, o));
+      opts.appendChild(btn);
+    });
+    opts.querySelector('button').focus();
+  }
+  function act(b, kind, o) {
+    if (!state.running) return;
+    opts.innerHTML = '';
+    b.el.setAttribute('aria-expanded', 'false');
+    if (kind === 'good') {
+      const saved = o[1] === null ? 0 : b.mb - o[1];
+      if (o[1] !== null) b.mb = o[1];
+      b.done = true; b.el.classList.add('done'); b.el.disabled = true;
+      say('✓ ' + o[2] + (saved > 0 ? ': −' + saved.toFixed(1) + ' MB' : ''), 'good');
+    } else if (o[1] === 'fail') {
+      state.left -= 3;
+      b.el.classList.add('fail'); setTimeout(() => b.el.classList.remove('fail'), 600);
+      say('✗ ' + o[2] + '. Rolled back, −3 s.', 'bad');
+    } else {
+      state.left -= 2;
+      say('· ' + o[2] + ' −2 s.', 'bad');
+    }
+    render();
+    const next = state.blocks.find(x => !x.done);
+    if (size() <= TARGET + 1e-9) return finish(true);
+    if (next) next.el.focus();
+  }
+  function finish(won) {
+    state.running = false; clearInterval(tick);
+    state.blocks.forEach(b => b.el.disabled = true);
+    opts.innerHTML = '';
+    const used = (TIME - Math.max(0, state.left)).toFixed(0);
+    end.hidden = false;
+    end.innerHTML = won
+      ? '<strong>' + size().toFixed(1) + ' MB in ' + used + ' seconds, and every test still green.</strong> At Currency Solutions the real version took 14 MB to 7.2 MB by changing how icon and font packages were imported. Did you go for the same two?'
+      : '<strong>Time is up at ' + size().toFixed(1) + ' MB.</strong> Hint: the two biggest blocks hold almost all of it. That is where the real 14 MB to 7.2 MB came from.';
+    startBtn.textContent = 'Play again'; startBtn.dataset.act = 'start';
+    startBtn.focus();
+  }
+  startBtn.addEventListener('click', () => {
+    if (startBtn.dataset.act === 'start') {
+      build();
+      state.running = true;
+      state.blocks.forEach(b => b.el.disabled = false);
+      say('Pick a block. Get under 7.2 MB without breaking a test.');
+      startBtn.textContent = 'Pause'; startBtn.dataset.act = 'pause';
+      clearInterval(tick);
+      tick = setInterval(() => {
+        if (state.paused) return;
+        state.left -= 0.1; render();
+        if (state.left <= 0) finish(false);
+      }, 100);
+      state.blocks[0].el.focus();
+    } else {
+      state.paused = !state.paused;
+      startBtn.textContent = state.paused ? 'Resume' : 'Pause';
+      state.blocks.forEach(b => { if (!b.done) b.el.disabled = state.paused; });
+      say(state.paused ? 'Paused.' : 'Back to it.');
+    }
+  });
+  build();
+})();
+</script>
 </body>
 </html>
