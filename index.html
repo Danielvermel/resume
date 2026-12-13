@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Daniel Leite · Senior Frontend Engineer, FX and payments</title>
 <meta name="description" content="Daniel Leite, senior frontend engineer: four years in FX and international payments, a trading platform and its first mobile app, seven Teialoom clients, engineering run through AI agents inside test gates. CV presented as a trading terminal.">
-<meta name="theme-color" content="#0a0d12">
-<link rel="icon" href="favicon.ico">
+<meta name="theme-color" content="#fbe3cf">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.ico">
 <script>document.documentElement.classList.add("js")</script>
 <script type="application/ld+json">
 {
@@ -90,19 +91,8 @@ html.boot .live{background:var(--ambbg);color:var(--amb)} html.boot .live i{back
 @keyframes tape{to{transform:translateX(-50%)}}
 
 /* ---------- Layout ---------- */
-main{max-width:1480px;margin:0 auto;padding:16px 16px 40px;display:grid;gap:14px;
-  grid-template-columns:repeat(3,minmax(0,1fr)) 340px;
-  grid-template-areas:
-   "hero hero hero hero"
-   "cases cases cases ticket"
-   "chart chart chart ticket"
-   "how how how ticket"
-   "game game game ticket"
-   "exp exp exp exp"
-   "inst edu off off";}
-.p-hero{grid-area:hero} .p-inst{grid-area:inst;display:flex;flex-direction:column} .p-chart{grid-area:chart}
-.p-ticket{grid-area:ticket;align-self:start;position:sticky;top:62px;border-color:var(--line2)}
-.p-how{grid-area:how;display:flex;flex-direction:column} .p-game{grid-area:game} .p-exp{grid-area:exp}
+main{max-width:960px;margin:0 auto;padding:22px 16px 56px;display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.work{min-width:0;display:grid;gap:18px}
 .p-side{display:contents} .p-edu{grid-area:edu} .p-off{grid-area:off}
 
 .panel.rv{opacity:0;transform:translateY(8px)}
@@ -361,6 +351,141 @@ html:not(.js) .g-live{display:none}
 .status-in .r::before{display:none}
 
 .tabs{display:none}
+/* ---------- polish ---------- */
+.ic{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wtabs button{display:inline-flex;align-items:center;gap:8px}
+.wtabs button .ic{opacity:.8}
+.links a{display:inline-flex;align-items:center;gap:6px}
+.links .ic{width:15px;height:15px}
+.nums .ic{width:20px;height:20px;color:var(--up);margin-bottom:8px;display:block}
+.bar-hire .ic{width:15px;height:15px}
+html{font-size:16px}
+.panel{border-radius:14px;background:var(--panel);box-shadow:0 1px 0 rgba(255,255,255,.03) inset,0 12px 32px rgba(0,0,0,.25)}
+.p-hero{padding:32px!important;gap:28px!important}
+.ava{width:92px;height:92px;border-radius:18px}
+.p-hero h1{font-size:clamp(30px,3.6vw,42px);letter-spacing:-.025em}
+.role{font-size:16px;margin-top:6px}
+.sym{font-size:13px;margin-bottom:8px}
+.brand{font:600 14px var(--sans);letter-spacing:0} .brand small{font:500 12px var(--mono)}
+.btn{font:600 14px var(--sans);letter-spacing:0;height:42px;border-radius:10px}
+.links{font:500 13px var(--sans);gap:16px}
+.wtabs button{font:600 14.5px var(--sans);letter-spacing:0;padding:12px 16px}
+.nums{padding-top:22px!important;margin-top:4px!important} .nums b{font-size:22px} .nums span{font-size:13.5px}
+.ask{grid-template-columns:1fr!important;gap:10px!important;padding:6px 2px 8px!important}
+.ask-chips{gap:8px}
+html.js .work>.tr.act{gap:18px}
+.pos summary{padding:20px 22px} .pos h3{font-size:18px}
+.pos dl{margin-right:22px;margin-bottom:22px}
+.sim-chart.dn .ghost,.sim-chart .ghost{stroke:var(--up)}
+.exp a.co{color:var(--tx);text-decoration:underline;text-decoration-color:var(--line2)}
+.exp a.co:hover{text-decoration-color:var(--up)}
+.status{font-size:12px}
+/* ---------- v2: one thing at a time ---------- */
+[hidden]{display:none!important}
+.btn{white-space:nowrap}
+main .p-game .pb{display:block;max-width:640px}
+main .p-game .g-fine{margin-top:10px}
+main .p-ticket{position:static;max-width:520px}
+.nums{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:6px;border-top:1px solid var(--line);padding-top:16px}
+.nums li{padding:0 16px;border-left:1px solid var(--line)} .nums li:first-child{padding-left:0;border-left:0}
+.nums b{display:block;font:600 20px var(--mono);margin-bottom:2px}
+.nums span{font-size:13px;color:var(--mu)}
+html.js .work>.tr.act{display:grid;gap:14px}
+.wtabs .t-hire{margin-left:auto;color:var(--up)}
+.more-game summary{font:600 13px var(--mono);color:var(--link);cursor:pointer;padding:6px 2px;list-style:none}
+.more-game summary::-webkit-details-marker{display:none}
+.more-game summary::before{content:"+ "} .more-game[open] summary::before{content:"− "}
+.more-game[open] summary{margin-bottom:10px}
+.pos:first-of-type summary{border-radius:var(--r) var(--r) 0 0}
+.how li:first-child,.how li:nth-child(2){border-top:0}
+.p-hero{grid-template-columns:auto 1fr auto;padding:22px 24px}
+.pitch{font-size:15.5px;color:var(--tx);opacity:.86;max-width:64ch}
+.cta{min-width:270px}
+/* ask */
+.ask{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;align-items:center;padding:4px 2px 0}
+.ask h2{font:600 13px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--up)}
+.ask h2::before{content:"> ";color:var(--dim)}
+.ask-chips{display:flex;flex-wrap:wrap;gap:6px}
+.ask-chips button{font:500 13px var(--sans);color:var(--tx);background:var(--panel);border:1px solid var(--line2);border-radius:99px;padding:7px 14px;cursor:pointer;transition:background .15s,border-color .15s}
+.ask-chips button:hover{border-color:var(--up)}
+.ask-chips button[aria-pressed="true"]{background:var(--up);border-color:var(--up);color:#03140c;font-weight:600}
+.ask-out{grid-column:1/-1;display:grid;gap:0;border:1px solid var(--up);border-radius:var(--r);padding:2px 16px;background:var(--accbg)}
+.ask-out li{display:grid;grid-template-columns:1fr auto;gap:16px;padding:10px 2px;border-bottom:1px solid var(--line);font-size:15px;animation:fadeup .3s both}
+.ask-out li:last-child{border-bottom:0}
+.ask-out li span{font:500 12px var(--mono);color:var(--mu);white-space:nowrap;align-self:center}
+/* workspace tabs */
+.wtabs{display:flex;gap:4px;border-bottom:1px solid var(--line);padding:0 2px}
+.wtabs button{font:600 13px var(--mono);letter-spacing:.03em;color:var(--mu);background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;margin-bottom:-1px;cursor:pointer}
+.wtabs button:hover{color:var(--tx)}
+.wtabs button[aria-selected="true"]{color:var(--tx);border-bottom-color:var(--up)}
+html.js .work>[data-tab]{display:none}
+html.js .work>[data-tab].act{display:block}
+html.js .work>.ref.act,html.js .work>.play.act{display:grid;gap:16px}
+.p-sim .pb{max-width:none}
+.sim-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:6px}
+.sim-px{font:600 32px/1 var(--mono)} .sim-chg{font:600 15px var(--mono);color:var(--mu)} .sim-t{font:500 12.5px var(--mono);color:var(--mu)}
+.sim-chg.up{color:var(--up)} .sim-chg.dn{color:var(--dn)}
+.sim-chart{display:block;width:100%;height:auto;max-height:200px;background:var(--bg);border:1px solid var(--line);border-radius:8px;margin-bottom:10px}
+.sim-chart .base{stroke:var(--line2);stroke-dasharray:3 4}
+.sim-chart polyline{fill:none;stroke:var(--mu);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+.sim-chart circle{fill:var(--mu)}
+.sim-chart.up polyline{stroke:var(--up)} .sim-chart.up circle{fill:var(--up)}
+.sim-chart.dn polyline{stroke:var(--dn)} .sim-chart.dn circle{fill:var(--dn)}
+.sim-news{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:0;min-height:0}
+.sim-news li{display:grid;grid-template-columns:34px 1fr auto;gap:10px;padding:7px 2px;border-bottom:1px solid var(--line);font-size:14.5px;animation:fadeup .3s both}
+.sim-news li i{font:500 12px var(--mono);color:var(--dim);font-style:normal;padding-top:2px}
+.sim-news li b{font:600 13px var(--mono)} .sim-news li b.up{color:var(--up)} .sim-news li b.dn{color:var(--dn)}
+.sim-top{align-items:center}
+.sim-hire{margin-left:auto;height:36px;animation:pulse 2s infinite}
+.sim-chart .ghost{stroke:var(--up);stroke-width:1.6;stroke-dasharray:5 5;opacity:.55}
+.sim-chart .ghl{fill:var(--up);font:500 11px var(--mono);opacity:.8}
+.sim-card{border:1px solid var(--line2);border-radius:10px;background:var(--panel);padding:16px;margin-bottom:12px}
+.sim-card h3{font:600 18px/1.35 var(--sans);margin-bottom:14px}
+.sim-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.sim-opts .btn{white-space:normal;height:auto;min-height:44px;padding:8px 14px;font-family:var(--sans);font-size:14px;letter-spacing:0}
+.sim-end-act{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+
+/* positions */
+.pos{border-bottom:1px solid var(--line)}
+.pos:last-child{border-bottom:0}
+.pos summary{display:grid;grid-template-columns:200px 1fr auto 18px;gap:16px;align-items:center;padding:16px 18px;cursor:pointer;list-style:none}
+.pos summary::-webkit-details-marker{display:none}
+.pos summary::after{content:"+";font:500 18px var(--mono);color:var(--mu);text-align:right}
+.pos[open] summary::after{content:"−"}
+.pos summary:hover{background:rgba(255,255,255,.025)}
+.pos .k{white-space:nowrap;font:500 12px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
+.pos h3{font:600 17px/1.3 var(--sans)}
+.pos .r{font:600 15px var(--mono);color:var(--up);white-space:nowrap}
+.pos dl{margin:0 18px 18px 234px;display:grid;grid-template-columns:90px 1fr;border-top:1px solid var(--line);max-width:70ch}
+.pos dt,.pos dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.pos dt{font:500 12px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--dim);padding-top:11px}
+.pos dd{color:var(--mu)} .pos dd b{color:var(--tx)}
+.pos dt:last-of-type,.pos dd:last-of-type{border-bottom:0}
+/* how */
+.how{grid-template-columns:repeat(2,1fr)}
+.how li:nth-child(3n){border-right:1px solid var(--line)} .how li:nth-child(2n){border-right:0}
+.how li:nth-last-child(-n+3){border-bottom:1px solid var(--line)} .how li:nth-last-child(-n+2){border-bottom:0}
+/* reference */
+.ref3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ref3 .p-inst,.ref3 .p-edu,.ref3 .p-off{grid-area:auto}
+.off li{grid-template-columns:1fr;gap:2px}
+/* game */
+.p-game .pb{display:block;max-width:640px}
+.g-intro b{color:var(--tx)}
+.pr{border:1px solid var(--line2);border-radius:10px;background:var(--panel);padding:16px;margin-bottom:12px}
+.pr-hd{display:flex;justify-content:space-between;font:500 12px var(--mono);color:var(--mu);letter-spacing:.05em;text-transform:uppercase;margin-bottom:8px}
+.pr h3{font:600 17px var(--sans);margin-bottom:10px}
+.diff{margin:0 0 14px;padding:12px 14px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font:13px/1.7 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+.diff .a{color:var(--up);display:block} .diff .d{color:var(--dn);display:block} .diff .c{color:var(--mu);display:block}
+.pr-act{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn.sell{border-color:var(--dn);color:var(--dn);background:var(--dnbg)}
+.btn.sell:hover{background:rgba(255,95,109,.2);border-color:var(--dn)}
+.btn kbd{font:500 11px var(--mono);opacity:.6;border:1px solid currentColor;border-radius:4px;padding:0 5px;margin-left:4px}
+.pr-why{font-size:14.5px;color:var(--mu)}
+.pr-why b{display:block;font:600 13px var(--mono);letter-spacing:.05em;margin-bottom:4px}
+.pr-why b.good{color:var(--up)} .pr-why b.bad{color:var(--dn)}
+.pr-why .btn{margin-top:12px;width:100%}
+#gstart{width:100%}
 @media (max-width:900px){.bar-r .clk-l{display:none}}
 /* ---------- Restructure: six panels, one order ---------- */
 .bar-hire{height:30px;padding:0 14px;font-size:12px}
@@ -388,84 +513,48 @@ main .p-ticket{position:sticky}
 
 
 /* ---------- Tablet ---------- */
-@media (max-width:1180px){
-  main{grid-template-columns:minmax(0,1fr) minmax(0,1fr);
-    grid-template-areas:"hero hero" "cases cases" "chart chart" "how how" "game game" "exp exp" "inst edu" "off ticket"}
-  main .p-ticket{position:static}
-  .how{grid-template-columns:repeat(2,1fr)}
-  .how li:nth-child(3n){border-right:1px solid var(--line)} .how li:nth-child(2n){border-right:0}
-  .how li:nth-last-child(-n+3){border-bottom:1px solid var(--line)}
-  .build{grid-template-columns:auto 1fr auto 1fr;gap:8px 16px} .build dt,.build dd{grid-row:auto}
-  .nav a{white-space:nowrap;padding:6px 7px}
-  .cs{grid-template-columns:1fr}
-  .cs article{border-right:0;border-bottom:1px solid var(--line)}
-  .cs article:last-child{border-bottom:0}
+@media (max-width:1000px){
+  .nums{grid-template-columns:1fr 1fr;gap:14px 0} .nums li:nth-child(3){padding-left:0;border-left:0}
   .p-hero{grid-template-columns:auto 1fr}
   .cta{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;align-items:center}
-  .stats{justify-content:flex-start;margin:0 auto 0 0}
-  .stats div{text-align:left}
-  .btn-row{flex:1;min-width:280px}
-  .links{justify-content:flex-start}
+  .btn-row{flex:1;min-width:260px} .links{justify-content:flex-start}
+  .ref3{grid-template-columns:1fr 1fr}
 }
-/* ---------- Phone ---------- */
 @media (max-width:720px){
-  html{font-size:15px;scroll-padding-top:60px}
-  .bar-in{height:46px;padding:0 14px;gap:10px}
-  .nav,.bar-r .clk-l{display:none}
-  main{padding:10px 10px 90px;gap:10px;grid-template-columns:minmax(0,1fr);
-    grid-template-areas:"hero" "cases" "chart" "how" "game" "exp" "inst" "edu" "off" "ticket"}
-  .bar-hire{display:none}
-  .p-game .pb{display:block}
-  .build{grid-template-columns:auto 1fr;gap:6px 14px} .build dt{margin-top:0}
-  .cs dl{grid-template-columns:88px 1fr}
-  .how{grid-template-columns:1fr;grid-auto-rows:auto}
-  .how li{border-right:0}
-  .p-how .ph .tag,.p-cases .ph .tag{display:none}
-  .p-hero{grid-template-columns:auto 1fr;gap:14px;padding:16px}
-  .ava{width:60px;height:60px;border-radius:12px}
-  .pitch{grid-column:1/-1;margin-top:0}
-  .p-hero .who{display:contents}
-  .p-hero .who>div:first-child{align-self:center}
-  .cta{flex-direction:column;align-items:stretch}
-  .stats{justify-content:space-between;margin:2px 0 4px;width:100%}
-  .btn-row{min-width:0}
-  .links{justify-content:space-between}
-  .cards{grid-template-columns:1fr}
-  .card{border-right:0;border-bottom:1px solid var(--line)}
-  .card:last-child{border-bottom:0}
-  .quote .big{font-size:24px}
+  html{scroll-padding-top:60px}
+  .bar-in{height:46px;padding:0 14px} .bar-r .clk-l,.bar-hire{display:none}
+  main{padding:10px 10px 96px;gap:12px}
+  .p-hero{gap:14px;padding:16px} .ava{width:60px;height:60px}
+  .p-hero .who{display:contents} .pitch{grid-column:1/-1;margin-top:0}
+  .cta{flex-direction:column;align-items:stretch} .btn-row{min-width:0} .links{justify-content:space-between}
   .sym span:nth-child(3){display:none}
-  .sym{font-size:11px;margin-bottom:2px}
-  .p-work .ph .tag{display:none}
+  .ask{grid-template-columns:1fr}
+  .nums li{padding:0 10px} .nums b{font-size:17px}
+  .ask-out li{grid-template-columns:1fr;gap:2px}
+  .wtabs{overflow-x:auto;scrollbar-width:none} .wtabs::-webkit-scrollbar{display:none} .wtabs button{white-space:nowrap;padding:10px 12px}
+  .pos summary{grid-template-columns:1fr 18px;gap:4px 10px;padding:14px}
+  .pos summary .k{grid-column:1/-1} .pos summary .r{grid-column:1;grid-row:3}
+  .pos summary::after{grid-row:2;grid-column:2}
+  .pos dl{margin:0 14px 14px;grid-template-columns:82px 1fr}
+  .how{grid-template-columns:1fr;grid-auto-rows:auto} .how li{border-right:0!important;border-bottom:1px solid var(--line)!important}
+  .ref3{grid-template-columns:1fr}
   .p-chart .ph{flex-wrap:wrap;row-gap:8px}
   .p-chart .ph .tf{margin-left:0;width:100%;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
   .tf button{padding:8px 0;font-size:12.5px;border-color:var(--line)}
-  .chart{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:4px 0 0}
-  .chart::-webkit-scrollbar{display:none}
+  .chart{overflow-x:auto;scrollbar-width:none;padding:4px 0 0} .chart::-webkit-scrollbar{display:none}
   .chart svg{width:620px;max-width:none;margin:0 28px 0 4px}
-  .chart .ax text{font-size:13.5px}
-  .flag text{font-size:13.5px}
-  .chart .line{stroke-width:2.4}
+  .chart .ax text,.flag text{font-size:13.5px}
   .chart-hint{display:flex;justify-content:space-between;padding:4px 16px 0;font:500 12px var(--mono);color:var(--dim)}
-  .read{grid-template-columns:1fr;margin:6px 10px 12px}
-  .read p{grid-column:1}
-  .exp thead{display:none}
+  .exp thead,.blot thead{display:none}
   .exp tr{display:grid;grid-template-columns:1fr auto;padding:12px 14px;border-bottom:1px solid var(--line);gap:6px 10px}
-  .exp tr:last-child{border-bottom:0}
-  .exp td{padding:0;border:0}
-  .exp td:nth-child(3){grid-column:1/-1}
-  .blot thead{display:none}
+  .exp td,.blot td{padding:0;border:0} .exp td:nth-child(3){grid-column:1/-1}
   .blot tr{display:grid;grid-template-columns:auto auto 1fr;gap:4px 10px;padding:12px 14px;border-bottom:1px solid var(--line)}
-  .blot td{padding:0;border:0}
-  .blot td.st{justify-self:end}
   .blot td.d{grid-column:1/-1;min-width:0}
-  
   .tabs{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(10,13,18,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line2);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
-  .tabs a{display:flex;flex-direction:column;align-items:center;gap:3px;font:500 12px var(--mono);color:var(--mu);padding:5px 0;border-radius:8px;letter-spacing:.03em}
+  .tabs a{display:flex;flex-direction:column;align-items:center;gap:3px;font:500 12px var(--mono);color:var(--mu);padding:5px 0;border-radius:8px}
   .tabs a:hover{text-decoration:none}
   .tabs a svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-  .tabs a.on{color:var(--up)}
-  .tabs a.hire{color:#03140c;background:var(--up);margin:0 4px}
+  .tabs a.on{color:var(--up)} .tabs a.hire{color:#03140c;background:var(--up);margin:0 4px}
   .status-in .r{margin-left:0}
 }
 @media (prefers-reduced-motion:reduce){
@@ -474,8 +563,287 @@ main .p-ticket{position:sticky}
   .tick{overflow-x:auto}
 }
 @media print{
-  .bar,.tick,.tabs,.p-game,.p-ticket,.status{display:none}
+  .bar,.tick,.tabs,.p-game,.p-ticket,.status,.ask,.wtabs{display:none}
   body{background:#fff;color:#000}
+}
+
+/* ================= Statement: paper, ink, serif ================= */
+:root{
+  --bg:#f6f2ea; --panel:#f6f2ea; --panel2:#efe9dc; --line:#d9d2c2; --line2:#bdb5a2;
+  --tx:#1b1a17; --mu:#55514a; --dim:#6b665c;
+  --up:#0f6b4f; --upbg:rgba(15,107,79,.1); --dn:#b3261e; --dnbg:rgba(179,38,30,.09);
+  --amb:#855600; --ambbg:rgba(133,86,0,.1); --acc:#0f6b4f; --accbg:rgba(15,107,79,.07);
+  --link:#0f6b4f; --ring:rgba(15,107,79,.22); --ink:#1b1a17;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Charter,Georgia,serif;
+  --r:6px;
+}
+html{font-size:16px;line-height:1.6}
+body{background:var(--bg)}
+::selection{background:rgba(15,107,79,.2)}
+a{text-decoration:underline;text-decoration-color:rgba(15,107,79,.35)} a:hover{text-decoration-color:currentColor}
+.btn,.brand,.wtabs button,.tabs a{text-decoration:none}
+/* bar */
+.bar{background:rgba(246,242,234,.92);border-bottom:1.5px solid var(--ink)}
+.bar::after{display:none}
+.bar-in{max-width:1040px;padding:0 24px;height:52px}
+.mark{background:var(--ink);color:var(--bg);border-radius:4px}
+.brand small{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.bar-r{color:var(--dim);letter-spacing:.06em}
+/* layout */
+main{max-width:1040px;padding:0 24px 72px;gap:0}
+.work{gap:28px}
+.panel,.panel.rv,.panel.rv.in{background:none;border:0;border-radius:0;box-shadow:none;opacity:1;transform:none}
+.pb{padding:0}
+.ph{padding:0 0 10px;min-height:0;border-bottom:1px solid var(--line2);margin-bottom:18px;font:500 12.5px var(--mono);letter-spacing:.1em;color:var(--dim)}
+.ph h2{color:var(--tx)}
+/* buttons */
+.btn{height:44px;padding:0 22px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 14.5px var(--sans)}
+.btn:hover{background:rgba(27,26,23,.06);border-color:var(--ink)}
+.btn.buy{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn.buy:hover{background:#34322c}
+.bar-hire{height:36px;padding:0 16px}
+.btn .ic{display:none}
+/* hero */
+.p-hero{display:grid!important;grid-template-columns:minmax(0,1fr) 170px;grid-template-areas:"who ava" "cta ava" "nums nums";gap:0 48px!important;padding:56px 0 0!important;align-items:start}
+.who{grid-area:who} .cta{grid-area:cta;flex-direction:row;align-items:center;gap:22px;flex-wrap:wrap;margin-top:28px;min-width:0}
+.ava-f{grid-area:ava;margin:6px 0 0;align-self:start}
+.ava{width:170px;height:210px;border-radius:4px;border:0;object-fit:cover}
+.ava-f figcaption{font:500 11.5px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin-top:10px}
+.role{font:500 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--up);margin:0 0 18px}
+.p-hero h1{font:400 clamp(40px,6.4vw,76px)/1.02 var(--serif);letter-spacing:-.022em;max-width:11em}
+.p-hero h1 em{font-style:italic;color:var(--up)}
+.pitch{font:400 clamp(18px,1.9vw,21px)/1.5 var(--serif);color:var(--tx);max-width:33em;margin-top:22px}
+.btn-row{gap:10px} .p-hero .btn-row .btn{flex:none}
+.links{font:500 14px var(--sans);gap:18px;justify-content:flex-start}
+.links .ic{width:15px;height:15px;opacity:.75}
+.nums{margin-top:44px!important;padding-top:0!important;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.nums li{padding:18px 20px 16px;border-left:1px solid var(--line)}
+.nums li:first-child{padding-left:0}
+.nums .ic{display:none}
+.nums b{font:500 26px var(--mono);letter-spacing:-.02em;color:var(--tx)!important;margin-bottom:2px}
+.nums span{font-size:13.5px;color:var(--dim)}
+/* tabs */
+.wtabs{margin-top:40px;border-bottom:1px solid var(--line2);gap:4px}
+.wtabs button{font:600 15px var(--sans);color:var(--dim);padding:12px 14px 12px 0;margin-right:14px;background:none;border-radius:0}
+.wtabs button .ic{display:none}
+.wtabs button:hover{color:var(--tx);background:none}
+.wtabs button[aria-selected="true"]{color:var(--tx);box-shadow:inset 0 -2px 0 var(--up);background:none}
+.wtabs .t-hire{color:var(--up);margin-right:0;padding-right:0}
+/* ask */
+.ask h2{font:500 12.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.ask h2::before{content:none}
+.ask-chips button{background:transparent;border:1px solid var(--line2);color:var(--tx);border-radius:999px;font:500 14px var(--sans);padding:7px 14px}
+.ask-chips button:hover{border-color:var(--ink);background:transparent}
+.ask-chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.ask-out{border:0;border-left:2px solid var(--up);border-radius:0;background:var(--accbg);padding:4px 18px}
+.ask-out li{border-color:var(--line)}
+/* track record */
+.pos{border:0;border-top:1px solid var(--line2);border-radius:0;background:none}
+.pos:last-of-type{border-bottom:1px solid var(--line2)}
+.pos summary{padding:22px 0;border-radius:0!important}
+.pos summary:hover{background:rgba(27,26,23,.03)}
+.pos h3{font:400 clamp(21px,2.4vw,27px)/1.25 var(--serif);letter-spacing:-.01em}
+.pos .k{color:var(--dim)} .pos .r{color:var(--up)}
+.pos dl{margin-right:0;margin-bottom:26px}
+.pos[open] summary{background:none}
+/* tables, chart */
+.tbl tbody tr:hover{background:rgba(27,26,23,.03)}
+.tbl th,.tbl td{padding-left:0}
+.pill.c,.pill.f{background:var(--panel2)}
+.spark i{background:var(--line)} .spark i.past{background:var(--line2)}
+.chart .area{opacity:.5}
+.how li{background:none}
+.how h3,.sim-card h3,.pr h3,.card h3{font-family:var(--serif);font-weight:400;font-size:20px}
+.chips li{background:transparent;border-color:var(--line2)}
+/* games, ticket */
+.sim-card,.pr,.g-end{background:var(--panel2);border-color:var(--line2);border-radius:8px}
+.sim-chart{background:var(--panel2);border-color:var(--line)}
+.sim-opts .btn{border-radius:10px;border-width:1px}
+.sim-hire{animation:none;height:38px}
+.p-ticket{background:var(--panel2)!important;border:1px solid var(--line2)!important;border-radius:10px!important;padding:22px}
+.p-ticket .ph{margin-bottom:16px}
+main .p-ticket{max-width:560px}
+input,select,textarea{background:#fffdf8!important;color:var(--tx)!important;border-color:var(--line2)!important}
+.more-game summary{font:600 14.5px var(--sans);color:var(--up)}
+.exp a.co{color:var(--tx)}
+/* footer, phone tabs */
+.status{background:none;border-top:1.5px solid var(--ink);color:var(--dim);max-width:1040px;margin:0 auto;padding-left:24px;padding-right:24px}
+@media (max-width:720px){
+  .tabs{background:rgba(246,242,234,.96)!important;border-top:1px solid var(--line2)}
+  .tabs a.hire{color:var(--bg)!important;background:var(--ink)!important}
+  main{padding:0 18px 90px} .bar-in{padding:0 18px}
+  .p-hero{grid-template-columns:1fr;grid-template-areas:"ava" "who" "cta" "nums";padding-top:28px!important}
+  .ava-f{display:flex;align-items:center;gap:14px;margin:0 0 22px} .ava{width:64px;height:64px;border-radius:50%} .ava-f figcaption{margin:0}
+  .nums li{padding:14px 12px} .nums li:nth-child(3){padding-left:0} .nums li:nth-child(n+3){border-top:1px solid var(--line)}
+  .nums b{font-size:20px}
+  .p-hero .who{display:block;grid-area:who} .p-hero .pitch{grid-area:auto;order:0}
+  .brand small{display:none}
+  .wtabs{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none} .wtabs button{white-space:nowrap}
+}
+
+/* ================= Newspaper ================= */
+.bar{display:none}
+main{padding-top:0}
+.mast{text-align:center;padding:18px 0 0}
+.mast .ed{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font:500 11.5px var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--dim);padding-bottom:10px;border-bottom:1px solid var(--line2)}
+.mast .title{font:700 clamp(44px,9.5vw,104px)/1 var(--serif);letter-spacing:-.03em;margin:14px 0 6px;color:var(--ink)}
+.mast .motto{font:italic 400 15px var(--serif);color:var(--dim);padding-bottom:12px;border-bottom:4px double var(--ink)}
+.p-hero{grid-template-areas:"nums nums" "who ava" "cta ava"!important;padding-top:0!important}
+.nums{margin:0 0 36px!important;border-top:0;border-bottom:1px solid var(--ink)}
+.nums li{padding:9px 16px;display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
+.nums b{font:600 15px var(--mono);margin:0;display:inline}
+.nums span{font:400 13px var(--sans)}
+.p-hero h1{font-weight:700;font-size:clamp(40px,6.8vw,80px);letter-spacing:-.03em;max-width:none}
+.p-hero h1 em{font-weight:400}
+.role{font:italic 400 16px var(--serif);letter-spacing:0;text-transform:none;color:var(--dim);margin:16px 0 0;padding-top:12px;border-top:1px solid var(--line2);display:inline-block}
+.pitch{margin-top:16px;max-width:34em}
+.pitch::first-letter{font:700 3.5em/0.8 var(--serif);float:left;padding:6px 10px 0 0;color:var(--ink)}
+.ava{filter:grayscale(1) contrast(1.08);border-radius:0;width:190px;height:230px}
+.p-hero{grid-template-columns:minmax(0,1fr) 190px}
+.ava-f figcaption{font:italic 400 13px/1.4 var(--serif);letter-spacing:0;text-transform:none;border-bottom:1px solid var(--line2);padding-bottom:8px}
+.btn{border-radius:2px} .ask-chips button{border-radius:2px}
+.wtabs{margin-top:44px;border-top:1px solid var(--ink);border-bottom:4px double var(--ink);justify-content:center;gap:0}
+.wtabs button{font:600 12.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:13px 18px;margin:0}
+.wtabs button[aria-selected="true"]{box-shadow:none;background:var(--ink);color:var(--bg)}
+.wtabs .t-hire{margin-left:0;padding-right:18px}
+.wtabs .t-hire[aria-selected="true"]{color:var(--bg)}
+.ph{border-bottom:1px solid var(--ink);font:italic 400 19px var(--serif);letter-spacing:0;text-transform:none;color:var(--ink);padding-bottom:6px}
+.ask h2{font:italic 400 17px var(--serif);letter-spacing:0;text-transform:none;color:var(--ink)}
+.stories{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:0 32px;border-top:1px solid var(--ink);padding-top:22px}
+.st-side{border-left:1px solid var(--line2);padding-left:32px;display:grid;gap:22px;align-content:start}
+.st-side .story+.story{border-top:1px solid var(--line2);padding-top:22px}
+.kick{font:600 11.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--up);margin-bottom:8px}
+.story h3{font:700 24px/1.15 var(--serif);letter-spacing:-.015em;margin-bottom:10px}
+.story.lead h3{font-size:clamp(28px,3.6vw,40px);line-height:1.08}
+.stand{font:italic 400 19px/1.4 var(--serif);color:var(--mu);margin-bottom:16px}
+.story p:not(.kick):not(.stand){font:400 16px/1.58 var(--serif);color:var(--tx);margin-bottom:10px}
+.cols{columns:2;column-gap:28px;column-rule:1px solid var(--line);text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.cols p{break-inside:avoid}
+.how h3,.sim-card h3{font-weight:700}
+.status{border-top:4px double var(--ink)}
+@media (max-width:820px){
+  .stories{grid-template-columns:1fr} .st-side{border-left:0;padding-left:0;border-top:1px solid var(--line2);padding-top:22px;margin-top:12px}
+  .cols{columns:1;text-align:left}
+}
+@media (max-width:720px){
+  .mast .ed span:nth-child(1),.mast .ed span:nth-child(4){display:none} .mast .ed{justify-content:space-between}
+  .p-hero{grid-template-areas:"nums" "who" "ava" "cta"!important;grid-template-columns:1fr!important}
+  .nums{grid-template-columns:1fr 1fr!important;margin-bottom:24px!important} .nums li{padding:8px 10px} .nums li:nth-child(odd){padding-left:0;border-left:0}
+  .ava-f{display:block;margin:20px 0 0} .ava{width:100%;height:220px;border-radius:0} .ava-f figcaption{margin-top:8px}
+  .wtabs{justify-content:flex-start} .wtabs button{padding:12px 13px}
+}
+
+/* ================= Stronger colour ================= */
+:root{
+  --bg:#fbeedd; --panel:#fbeedd; --panel2:#f3dfc6; --line:#e2c9a8; --line2:#c9a982;
+  --tx:#0d0c0a; --ink:#0d0c0a; --mu:#2f2a23; --dim:#5a4f40;
+  --up:#00754a; --acc:#00754a; --link:#00603d; --upbg:rgba(0,117,74,.14); --accbg:rgba(0,117,74,.1);
+  --dn:#c21f16; --dnbg:rgba(194,31,22,.1); --hot:#d6381c;
+}
+.mast .ed{color:var(--tx);border-bottom-color:var(--ink)}
+.mast .title{color:var(--ink)}
+.mast .motto{color:var(--hot);font-size:16px}
+.nums{background:var(--ink);border:0!important;margin-top:0!important}
+.nums li{border-left-color:rgba(255,255,255,.18);padding-left:16px!important}
+.nums b{color:#fbeedd!important} .nums b.up{color:#4fe3a1!important}
+.nums span{color:#d9c8b0}
+.p-hero h1 em{color:var(--up)}
+.role{color:var(--tx);border-top:2px solid var(--hot)}
+.pitch::first-letter{color:var(--hot)}
+.ava{filter:none}
+.kick{color:var(--hot)}
+.stand{color:var(--mu)}
+.wtabs{border-top:2px solid var(--ink)}
+.wtabs button{color:var(--tx)}
+.wtabs button[aria-selected="true"]{background:var(--up);color:#fff}
+.wtabs .t-hire{color:var(--hot)} .wtabs .t-hire[aria-selected="true"]{background:var(--hot);color:#fff}
+.btn.buy{background:var(--up);border-color:var(--up);color:#fff} .btn.buy:hover{background:#00603d}
+.ask-chips button[aria-pressed="true"]{background:var(--up);border-color:var(--up);color:#fff}
+.ask-chips button{border-color:var(--ink)}
+.ph{border-bottom:2px solid var(--ink)}
+.stories{border-top:2px solid var(--ink)}
+.chart .area{opacity:.8}
+input,select,textarea{background:#fffaf2!important}
+@media (max-width:720px){ .tabs a.hire{background:var(--up)!important;color:#fff!important} .nums li:nth-child(odd){padding-left:12px!important} .nums li:nth-child(n+3){border-top-color:rgba(255,255,255,.18)} }
+
+/* ================= Financial newspaper ================= */
+:root{
+  --bg:#fbe3cf; --panel:#fbe3cf; --panel2:#f4d3ba; --line:#e6c2a4; --line2:#cfa585;
+  --tx:#1c1512; --ink:#1c1512; --mu:#3a2e27; --dim:#6a5547;
+  --hot:#8a1538; --up:#0a6b3d; --acc:#0d5560; --link:#0d5560; --accbg:rgba(13,85,96,.09); --upbg:rgba(10,107,61,.13);
+  --dn:#b3201a;
+}
+a{text-decoration-color:rgba(13,85,96,.4)}
+.mast .motto{color:var(--dim)}
+.mast .title{font-weight:700}
+.nums{background:none!important;border-top:1px solid var(--ink)!important;border-bottom:1px solid var(--ink)!important;display:grid!important;grid-template-columns:auto repeat(4,1fr)!important;margin:0 0 36px!important}
+.nums li{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;padding:9px 14px!important;border-left:1px dotted var(--line2)!important}
+.nums .mk-h{background:var(--hot);color:#fff;font:700 11.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;align-items:center;border-left:0!important;padding:9px 14px!important}
+.nums .l{font:600 11.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);width:100%}
+.nums b{color:var(--tx)!important;font:600 17px var(--mono)}
+.nums .g{font:500 12.5px var(--mono);font-style:normal;color:var(--up)}
+.p-hero h1{font-weight:400;letter-spacing:-.025em}
+.p-hero h1 em{color:var(--hot)}
+.role{border-top:1px solid var(--ink)}
+.pitch::first-letter{color:var(--hot)}
+.kick{color:var(--hot)}
+.story h3,.story.lead h3{font-weight:400}
+.btn.buy{background:var(--ink);border-color:var(--ink);color:var(--bg)} .btn.buy:hover{background:#3a2e27}
+.wtabs button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
+.wtabs .t-hire{color:var(--hot)} .wtabs .t-hire[aria-selected="true"]{background:var(--hot);color:#fff}
+.ask-chips button{border-color:var(--line2)} .ask-chips button:hover{border-color:var(--ink)}
+.ask-chips button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.ask-out{border-left-color:var(--acc)}
+.tbl td,.tbl th{border-bottom:1px dotted var(--line2)}
+.how h3,.sim-card h3{font-weight:400}
+input,select,textarea{background:#fff6ec!important}
+@media (max-width:720px){
+  .nums{grid-template-columns:1fr 1fr!important}
+  .nums .mk-h{grid-column:1/-1}
+  .nums li:nth-child(even){border-left:0!important;padding-left:0!important}
+  .nums li:nth-child(n+4){border-top:1px dotted var(--line2)}
+  .tabs a.hire{background:var(--ink)!important;color:var(--bg)!important}
+  .tabs{background:rgba(251,227,207,.96)!important}
+}
+
+/* ---------- game as a business page ---------- */
+.p-sim .g-intro{font:400 18px/1.5 var(--serif);max-width:40em;margin-bottom:18px}
+.p-sim .g-live{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 32px;align-items:start}
+.sim-top{grid-column:2;grid-row:1;margin:0} .sim-chart{grid-column:2;grid-row:2;margin:0}
+.sim-card{grid-column:1;grid-row:1/span 2;margin:0;background:none;border:0;border-top:2px solid var(--ink);border-radius:0;padding:14px 0 0}
+.sim-card .pr-hd{color:var(--hot)}
+.sim-card h3{font:400 clamp(24px,2.8vw,32px)/1.15 var(--serif);margin:8px 0 18px}
+.sim-opts{grid-template-columns:1fr}
+.sim-opts{justify-items:start;gap:8px}
+.sim-opts .btn{justify-content:flex-start;text-align:left;border-radius:2px;border:1px solid var(--ink);font:500 15px var(--sans);padding:7px 14px;min-height:36px;width:auto}
+.sim-opts .btn.buy{font-weight:700}
+#simstart{grid-column:1;grid-row:1/span 2;align-self:center;justify-self:start}
+.sim-news,.g-end{grid-column:1/-1}
+.sim-news{border-top:1px solid var(--ink);margin:0}
+.sim-news li{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px dotted var(--line2);font:400 16px/1.45 var(--serif)}
+.sim-news li i{font:600 12px var(--mono);font-style:normal;color:var(--dim)}
+.sim-news li em{color:var(--dim)}
+.sim-news li b{font:600 13.5px var(--mono);white-space:nowrap}
+.g-end{background:none;border:0;border-top:4px double var(--ink);border-bottom:4px double var(--ink);border-radius:0;padding:22px 0;text-align:center}
+.g-end .end-h{font:700 clamp(28px,4.4vw,48px)/1.08 var(--serif);letter-spacing:-.02em;max-width:18em;margin:0 auto 12px}
+.g-end .stand{max-width:34em;margin:0 auto 18px}
+.g-end:not([hidden])~#simstart{grid-column:1/-1;grid-row:auto;justify-self:center;background:none;color:var(--ink)}
+.g-fine{font:italic 400 14px var(--serif);color:var(--dim);margin-top:16px}
+.more-game{margin-top:8px;border-top:1px solid var(--line2);padding-top:12px}
+@media (max-width:820px){
+  .p-sim .g-live{grid-template-columns:1fr}
+  .sim-top,.sim-chart,.sim-card,#simstart{grid-column:1;grid-row:auto}
+}
+.btn{height:38px;padding:0 16px;font-size:14px}
+.sim-hire{height:34px}
+.g-end .btn{display:inline-flex}
+.sim-chart .ghl{font-size:17px;opacity:1}
+.sim-top{align-self:end}
+@media (min-width:821px){.sim-card{grid-row:1/span 2}.sim-top{padding-top:14px}}
+@media (max-width:720px){
+  .wtabs{display:grid!important;grid-template-columns:repeat(3,1fr);overflow:visible}
+  .wtabs button{padding:11px 4px;font-size:12px;letter-spacing:.08em;justify-content:center;text-align:center;white-space:nowrap}
+  .wtabs button:nth-child(n+4){border-top:1px dotted var(--line2)}
 }
 </style>
 </head>
@@ -484,117 +852,108 @@ main .p-ticket{position:sticky}
 
 <header class="bar">
   <div class="bar-in">
-    <a class="brand" href="#top" aria-label="Daniel Leite, top of page"><span class="mark" aria-hidden="true">DL</span>DLEITE <small>/ TERMINAL</small></a>
-    <nav class="nav" aria-label="Sections">
-      <a href="#cases">Cases</a><a href="#chart">Career</a><a href="#how">How I work</a><a href="#game">Play</a><a href="#experience">Experience</a>
-    </nav>
+    <a class="brand" href="#top" aria-label="Daniel Leite, top of page"><span class="mark" aria-hidden="true">DL</span>Daniel Leite <small>/ statement of work</small></a>
     <div class="bar-r">
-      <span class="clk-l">LDN <span class="num" id="clock">--:--:--</span></span>
-      <span class="live"><i aria-hidden="true"></i>LIVE</span>
-      <a class="btn buy bar-hire" href="#ticket">Hire</a>
+      
+            <a class="btn buy bar-hire" href="#ticket"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Hire</a>
     </div>
   </div>
 </header>
 
-<div class="tick" role="region" aria-label="Key numbers">
-  <ul>
-    <li><b>APP BUNDLE</b><span class="v num">14 MB → 7.2 MB</span><span class="up num">▼ 49%</span></li>
-    <li><b>MONTHLY USERS</b><span class="v num">3,000+</span><span class="up">▲</span></li>
-    <li><b>TEST COVERAGE</b><span class="v num">~90%</span><span class="mu">critical flows</span></li>
-    <li><b>RELEASE CYCLE</b><span class="v num">2 weeks → 4 days</span></li>
-    <li><b>NEW MARKETS</b><span class="v">BR · MX</span></li>
-    <li><b>LANGUAGES IN APP</b><span class="v num">6</span></li>
-    <li><b>TEIALOOM CLIENTS</b><span class="v num">7 in 4 months</span><span class="up">▲</span></li>
-    <li aria-hidden="true"><b>APP BUNDLE</b><span class="v num">14 MB → 7.2 MB</span><span class="up num">▼ 49%</span></li>
-    <li aria-hidden="true"><b>MONTHLY USERS</b><span class="v num">3,000+</span><span class="up">▲</span></li>
-    <li aria-hidden="true"><b>TEST COVERAGE</b><span class="v num">~90%</span><span class="mu">critical flows</span></li>
-    <li aria-hidden="true"><b>RELEASE CYCLE</b><span class="v num">2 weeks → 4 days</span></li>
-    <li aria-hidden="true"><b>NEW MARKETS</b><span class="v">BR · MX</span></li>
-    <li aria-hidden="true"><b>LANGUAGES IN APP</b><span class="v num">6</span></li>
-    <li aria-hidden="true"><b>TEIALOOM CLIENTS</b><span class="v num">7 in 4 months</span><span class="up">▲</span></li>
-  </ul>
-</div>
 
 <main id="main">
+  <div class="mast">
+    <p class="ed"><span>Liverpool edition</span><span id="mdate">December 2026</span><span>London <span class="num" id="clock">--:--:--</span></span><span>Price: one interview</span></p>
+    <p class="title">The Leite Ledger</p>
+    <p class="motto">Shipping news since 2015</p>
+  </div>
 
   <!-- Instrument header -->
   <section class="panel p-hero" id="top" aria-label="Summary">
-    <img class="ava" src="assets/profile.jpg" alt="Daniel Leite" width="76" height="76">
+    <figure class="ava-f"><img class="ava" src="assets/profile.jpg" alt="Daniel Leite" width="150" height="186"><figcaption>Liverpool, UK<br>British and Portuguese</figcaption></figure>
     <div class="who">
       <div>
-        <div class="sym"><span class="pair">DL / FE</span><span>Liverpool, UK</span><span>British and Portuguese</span></div>
-        <h1>Daniel Leite</h1>
-        <p class="role">Senior Frontend Engineer · FX and payments · AI-agent delivery</p>
+        
+        <h1>I build trading products <em>people use.</em></h1>
+        <p class="role">By Daniel Leite, Senior Frontend Engineer in FX and payments</p>
       </div>
-      <p class="pitch">A product engineer who ships with customers. I turn a messy business need into a shipped product, working directly with the people who will use it. Four years in regulated FX and payments: the client trading platform from scratch, then the first mobile app. Seven non-technical clients taken from first call to live site in four months. I run my engineering through AI agents inside written conventions and test gates.</p>
+      <p class="pitch">Four years on a trading platform and its first mobile app. Seven small-business sites taken from first call to live. All of it shipped with AI agents working inside written rules and test gates.</p>
     </div>
     <div class="cta">
-      <div class="stats">
-        <div><b class="up" data-count>4 yrs</b><span>FX & payments</span></div>
-        <div><b data-count>3,000+</b><span>Monthly users</span></div>
-        <div><b class="up" data-count>−49%</b><span>App bundle</span></div>
-      </div>
       <div class="btn-row">
-        <a class="btn" href="assets/Daniel-Leite-CV.pdf" download>↓ CV (PDF)</a>
-        <a class="btn buy" href="#ticket">Hire me</a>
+        <a class="btn" href="assets/Daniel-Leite-CV.pdf" download><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>CV (PDF)</a>
+        <a class="btn buy" href="#ticket"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Hire me</a>
       </div>
-      <div class="links"><a href="mailto:daniel.f.m.leite@gmail.com">Email</a><a href="https://www.linkedin.com/in/daniel-mota-leite">LinkedIn</a><a href="https://github.com/Danielvermel">GitHub</a><a href="https://teialoom.com">Teialoom</a></div>
+      <div class="links"><a href="mailto:daniel.f.m.leite@gmail.com"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a><a href="https://www.linkedin.com/in/daniel-mota-leite"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 7.800v.100M12 16v-5M12 13a2 2 0 0 1 4 0v3"/></svg>LinkedIn</a><a href="https://github.com/Danielvermel"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>GitHub</a><a href="https://teialoom.com"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18"/></svg>Teialoom</a></div>
     </div>
-    <dl class="build" aria-label="Current build, December 2026">
-      <dt class="bh">Current build v7</dt><dd class="bh">Dec 2026</dd>
-      <dt>Shipping</dt><dd>A trading app at parity with web</dd>
-      <dt>Learning</dt><dd>Node.js APIs, LLM evals</dd>
-      <dt>Workflow</dt><dd>Claude Code agents, test gates</dd>
-      <dt>Building</dt><dd>Teialoom, 7 clients live</dd>
-      <dt>Domain</dt><dd>FX and payments, 4 years</dd>
-    </dl>
+    <ul class="nums" aria-label="Key figures">
+      <li class="mk-h">Markets</li>
+      <li><span class="l">Platform users</span><b class="num">3,000+</b><i class="g">▲ monthly</i></li>
+      <li><span class="l">App size</span><b class="num">7.2 MB</b><i class="g">▼ 49%</i></li>
+      <li><span class="l">Test coverage</span><b class="num">~90%</b><i class="g">▲ critical flows</i></li>
+      <li><span class="l">Teialoom clients</span><b class="num">7</b><i class="g">▲ in 4 months</i></li>
+    </ul>
   </section>
 
-  <!-- Case studies -->
-  <section class="panel p-cases" id="cases" aria-labelledby="cases-h">
-    <div class="ph"><h2 id="cases-h">Case studies</h2><span class="tag">problem → people → shipped → result</span></div>
-    <div class="cs">
-      <article>
-        <div class="cs-hd"><span class="k">01 · Platform + mobile</span><span class="r">3,000+ users</span></div>
+
+
+
+
+
+
+
+
+
+
+
+
+  <div class="work" id="work">
+    <div class="wtabs g-live" role="tablist" aria-label="Sections">
+      <button role="tab" data-go="cases" aria-selected="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>Top stories</button><button role="tab" data-go="chart" aria-selected="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M5 16l4-5 4 3 6-8"/></svg>Career</button><button role="tab" data-go="how" aria-selected="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M4 12h10M4 18h6M15 16l2 2 4-4"/></svg>How I work</button><button role="tab" data-go="experience" aria-selected="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/></svg>Experience</button><button role="tab" data-go="game" aria-selected="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="6"/><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"/></svg>Games</button><button role="tab" class="t-hire" data-go="ticket" aria-selected="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Hire</button>
+    </div>
+  <div class="tr act" data-tab="cases">
+  <section class="ask g-live" aria-labelledby="ask-h">
+    <h2 id="ask-h">What are you hiring for?</h2>
+    <div class="ask-chips" role="group" aria-label="Pick what you are hiring for">
+      <button type="button" data-q="pay">Payments and FX</button><button type="button" data-q="rn">React Native</button><button type="button" data-q="ai">AI agents</button><button type="button" data-q="perf">Performance and quality</button><button type="button" data-q="people">Working with customers</button><button type="button" data-q="lead">Leading and mentoring</button>
+    </div>
+    <ul class="ask-out" id="askout" aria-live="polite" hidden></ul>
+  </section>
+  <section class="panel" id="cases" aria-labelledby="cases-h">
+    <h2 id="cases-h" class="sr">Track record</h2>
+    <div class="stories">
+      <article class="story lead">
+        <p class="kick">Companies · Currency Solutions</p>
         <h3>A trading platform from scratch, then its first app</h3>
-        <dl>
-          <dt>Problem</dt><dd>Clients could trade on the web only, with no app. Backend and frontend teams were blocked on unclear API behaviour.</dd>
-          <dt>For</dt><dd>Currency Solutions' clients, its sales team and the backend teams.</dd>
-          <dt>Shipped</dt><dd>The client trading platform in React and TypeScript, then the app in React Native and Expo: 2FA sign-in, trade booking, payments, beneficiaries, KYC upload, push. A shared log of open questions and an agreed OpenAPI contract. A guided demo mode so sales could pitch without exposing client data.</dd>
-          <dt>Result</dt><dd><b>3,000+ monthly users</b>, ~90% end-to-end coverage on critical flows, an app at parity with web in six languages, delivery unblocked.</dd>
-        </dl>
-        <ul class="chips"><li>Regulated FX</li><li>Stakeholders</li><li>Web + mobile</li></ul>
+        <p class="stand">3,000+ monthly users, and an app at parity with web in six languages</p>
+        <div class="cols">
+          <p>Clients could trade on the web only, with no app, and backend and frontend teams were blocked on unclear API behaviour.</p>
+          <p>I built the client trading platform in React and TypeScript, then the app in React Native and Expo: 2FA sign-in, trade booking, payments, beneficiaries, KYC upload and push.</p>
+          <p>A shared log of open questions and an agreed OpenAPI contract unblocked delivery. A guided demo mode let sales pitch without exposing client data.</p>
+          <p>It was built for Currency Solutions' clients, its sales team and the backend teams. The result: <b>3,000+ monthly users</b> and ~90% end-to-end coverage on critical flows.</p>
+        </div>
       </article>
-      <article>
-        <div class="cs-hd"><span class="k">02 · Teialoom</span><span class="r">0 → 7 clients</span></div>
-        <h3>Seven business owners, from first call to live site</h3>
-        <dl>
-          <dt>Problem</dt><dd>Small-business owners in the UK and Portugal, none technical, needing a website they could keep up to date themselves.</dd>
-          <dt>For</dt><dd>Seven owners. I ran the first conversation with each, scoped the site, built it, and now host and support it.</dd>
-          <dt>Shipped</dt><dd>A self-hosted CMS so clients edit their own sites. The studio's own site built agent-first with Claude Code: an instructions file and decision log steer the agent, and fourteen build checks fail the deploy on accessibility, structured-data, link and pricing errors.</dd>
-          <dt>Result</dt><dd><b>Seven paying clients live in four months</b>; ~450 pages in three locales on Cloudflare.</dd>
-        </dl>
-        <div class="cs-ft"><span>Why I started it: to help small businesses be visible online.</span></div>
-      </article>
-      <article>
-        <div class="cs-hd"><span class="k">03 · Performance</span><span class="r">14 MB → 7.2 MB</span></div>
-        <h3>Halving a trading app without removing a feature</h3>
-        <dl>
-          <dt>Problem</dt><dd>The mobile app shipped a <b>14 MB</b> bundle.</dd>
-          <dt>For</dt><dd>Clients installing the app.</dd>
-          <dt>Shipped</dt><dd>Changed how the app imported its icon and font packages, instead of cutting anything: 2FA, payments, KYC upload and six languages all stayed.</dd>
-          <dt>Result</dt><dd><b>7.2 MB, −49%</b>, same features.</dd>
-        </dl>
-        <div class="cs-ft"><span>The same problem as a 30-second game · <a href="#game">play it</a></span></div>
-      </article>
+      <div class="st-side">
+        <article class="story">
+          <p class="kick">Small business · Teialoom</p>
+          <h3>Seven business owners, from first call to live site</h3>
+          <p>Small-business owners in the UK and Portugal, none technical, needed a website they could keep up to date themselves. I ran the first conversation with each, scoped the site, built it, and now host and support it.</p>
+          <p>They edit their own sites through a self-hosted CMS. The studio's own site is built agent-first with Claude Code, and fourteen build checks fail the deploy before a client finds the error.</p>
+          <p><b>Seven paying clients live in four months.</b> <a href="https://teialoom.com">See teialoom.com →</a></p>
+        </article>
+        <article class="story">
+          <p class="kick">Technology · Performance</p>
+          <h3>Halving a trading app without removing a feature</h3>
+          <p>The mobile app shipped a 14 MB bundle. I changed how it imported its icon and font packages instead of cutting anything: 2FA, payments, KYC upload and six languages all stayed.</p>
+          <p><b>7.2 MB, down 49%</b>, same features.</p>
+        </article>
+      </div>
     </div>
   </section>
-
-
-
+  </div>
   <!-- Career chart -->
-  <section class="panel p-chart" id="chart" aria-labelledby="chart-h">
-    <div class="ph"><h2 id="chart-h">Career · History</h2>
+  <section class="panel p-chart" id="chart" data-tab="chart" aria-labelledby="chart-h">
+    <div class="ph"><h2 id="chart-h">Career</h2>
       <div class="tf g-live" role="group" aria-label="Pick an era">
         <button type="button" data-era="v1">2015</button><button type="button" data-era="v2">2017</button><button type="button" data-era="v3">2019</button><button type="button" data-era="v4">2020</button><button type="button" data-era="v5">2022</button><button type="button" data-era="v6">2024</button><button type="button" data-era="v7" aria-pressed="true">2026</button><button type="button" data-era="next">Next</button>
       </div>
@@ -606,7 +965,7 @@ main .p-ticket{position:sticky}
     <div class="chart" id="chartbox">
       <svg viewBox="0 0 720 250" role="img" aria-label="Career line from 2015 to 2026, one flag per era: electronics in 2015, the web in 2017, an MSc in 2019, payments in 2020, React and TypeScript in 2022, no-code to code in 2024, agents and mobile in 2026, then backend and AI features next.">
         <defs>
-          <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2bd48c" stop-opacity=".28"/><stop offset="1" stop-color="#2bd48c" stop-opacity="0"/></linearGradient>
+          <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f6b4f" stop-opacity=".28"/><stop offset="1" stop-color="#0f6b4f" stop-opacity="0"/></linearGradient>
         </defs>
         <g class="grid">
           <line x1="36" x2="704" y1="212" y2="212"/><line x1="36" x2="704" y1="116" y2="116"/><line x1="36" x2="704" y1="20" y2="20"/>
@@ -640,27 +999,23 @@ main .p-ticket{position:sticky}
     <p class="eras-link"><a id="eralink" href="eras/">See this CV rebuilt on the machine of each era: 2015 CRT, 2017 laptop, 2025 phone →</a></p>
     <div class="blot-wrap" id="blotter">
       <table class="tbl blot">
-        <thead><tr><th>Time</th><th>Ref</th><th>Detail</th><th>Status</th></tr></thead>
+        <thead><tr><th>Time</th><th>Ref</th><th>Detail</th></tr></thead>
         <tbody>
-          <tr data-era="next"><td class="t">next</td><td class="ref">—</td><td class="d"><b>Backend and AI features</b>Node.js and TypeScript APIs on Postgres and AWS, and LLM features with proper evaluations, in a public project.</td><td class="st"><span class="pill w">Working</span></td></tr>
-          <tr data-era="v7"><td class="t">2026</td><td class="ref">v7</td><td class="d"><b>Agents and mobile</b>Built Currency Solutions' first mobile app in React Native. Moved my engineering onto AI agents, with written conventions and test gates so the review bar held. Founded Teialoom and took it to seven clients. Courses on MCP and prompt engineering, used the same month.</td><td class="st"><span class="pill f">Filled</span></td></tr>
-          <tr data-era="v6"><td class="t">2024</td><td class="ref">v6</td><td class="d"><b>From no-code to code, and teaching it</b>Took HealGuid from a Softr prototype to a Next.js platform, automated its billing, and mentored a junior engineer through the rebuild.</td><td class="st"><span class="pill f">Filled</span></td></tr>
-          <tr data-era="v5"><td class="t">2022</td><td class="ref">v5</td><td class="d"><b>React, TypeScript and a testing culture</b>Built a trading platform from scratch for 3,000+ monthly users and brought in end-to-end tests to ~90% coverage on critical flows.</td><td class="st"><span class="pill f">Filled</span></td></tr>
-          <tr data-era="v4"><td class="t">2020</td><td class="ref">v4</td><td class="d"><b>Payments, Python, Vue</b>Chatbots in Python on Google Cloud, then Vue and Nuxt, then a payments portal redesign and its component library at BR-DGE.</td><td class="st"><span class="pill f">Filled</span></td></tr>
-          <tr data-era="v3"><td class="t">2019</td><td class="ref">v3</td><td class="d"><b>A new country and a master's</b>Moved to the UK for an MSc in Software Engineering at Cardiff, Distinction.</td><td class="st"><span class="pill f">Filled</span></td></tr>
-          <tr data-era="v2"><td class="t">2017</td><td class="ref">v2</td><td class="d"><b>Into the web</b>PHP and PostgreSQL internships, then React and Java Spring Boot as a consultant at Altran.</td><td class="st"><span class="pill f">Filled</span></td></tr>
-          <tr data-era="v1"><td class="t">2015</td><td class="ref">v1</td><td class="d"><b>Electronics</b>An engineering degree in Porto and an embedded-systems minor in The Hague. Where I learned to program.</td><td class="st"><span class="pill f">Filled</span></td></tr>
+          <tr data-era="next"><td class="t">next</td><td class="ref">—</td><td class="d"><b>Backend and AI features</b>Node.js and TypeScript APIs on Postgres and AWS, and LLM features with proper evaluations, in a public project.</td></tr>
+          <tr data-era="v7"><td class="t">2026</td><td class="ref">v7</td><td class="d"><b>Agents and mobile</b>Built Currency Solutions' first mobile app in React Native. Moved my engineering onto AI agents, with written conventions and test gates so the review bar held. Founded Teialoom and took it to seven clients. Courses on MCP and prompt engineering, used the same month.</td></tr>
+          <tr data-era="v6"><td class="t">2024</td><td class="ref">v6</td><td class="d"><b>From no-code to code, and teaching it</b>Took HealGuid from a Softr prototype to a Next.js platform, automated its billing, and mentored a junior engineer through the rebuild.</td></tr>
+          <tr data-era="v5"><td class="t">2022</td><td class="ref">v5</td><td class="d"><b>React, TypeScript and a testing culture</b>Built a trading platform from scratch for 3,000+ monthly users and brought in end-to-end tests to ~90% coverage on critical flows.</td></tr>
+          <tr data-era="v4"><td class="t">2020</td><td class="ref">v4</td><td class="d"><b>Payments, Python, Vue</b>Chatbots in Python on Google Cloud, then Vue and Nuxt, then a payments portal redesign and its component library at BR-DGE.</td></tr>
+          <tr data-era="v3"><td class="t">2019</td><td class="ref">v3</td><td class="d"><b>A new country and a master's</b>Moved to the UK for an MSc in Software Engineering at Cardiff, Distinction.</td></tr>
+          <tr data-era="v2"><td class="t">2017</td><td class="ref">v2</td><td class="d"><b>Into the web</b>PHP and PostgreSQL internships, then React and Java Spring Boot as a consultant at Altran.</td></tr>
+          <tr data-era="v1"><td class="t">2015</td><td class="ref">v1</td><td class="d"><b>Electronics</b>An engineering degree in Porto and an embedded-systems minor in The Hague. Where I learned to program.</td></tr>
         </tbody>
       </table>
     </div>
   </section>
-
-
-
-
   <!-- How I work -->
-  <section class="panel p-how" id="how" aria-labelledby="how-h">
-    <div class="ph"><h2 id="how-h">How I work</h2><span class="tag">the part that doesn't change with the tools</span></div>
+  <section class="panel p-how" id="how" data-tab="how" aria-labelledby="how-h">
+    <h2 id="how-h" class="sr">How I work</h2>
     <ol class="how">
       <li><span class="n">01</span><h3>Start with the people who will use it</h3><p>At Teialoom I run the first conversation with each owner and scope the site before building. At Currency Solutions the demo mode came from sales needing to pitch without exposing client data.</p></li>
       <li><span class="n">02</span><h3>Write the unknowns down</h3><p>When backend and frontend teams were blocked on unclear API behaviour, a shared log of open questions and an agreed OpenAPI contract with typed clients unblocked delivery.</p></li>
@@ -670,31 +1025,64 @@ main .p-ticket{position:sticky}
       <li class="w"><span class="n">06</span><h3>Measure it <span class="pill w">Working</span></h3><p>Learning now: LLM features with eval sets that run in CI, in a public project.</p></li>
     </ol>
   </section>
-
-  <!-- Game -->
-  <section class="panel p-game" id="game" aria-labelledby="game-h">
-    <div class="ph"><h2 id="game-h">Play · Execution sim</h2><span class="tag">30 s</span></div>
-    <div class="pb">
-      <p class="g-intro">My actual job, as a game. A 14 MB trading app: get it under 7.2 MB without breaking a test. Pick a block, then pick what to do with it. Wrong calls fail a test and cost you time.</p>
-      <div class="g-live">
-        <div class="g-top">
-          <div><div class="g-size num" id="gsize" aria-live="off">14.0<small>MB</small></div></div>
-          <div class="g-tgt">target 7.2 MB<br><span class="g-time num" id="gtime">30s</span></div>
-        </div>
-        <div class="g-bar" aria-hidden="true"><i id="gbar" style="width:100%"></i></div>
-        <div class="g-book" id="gbook"></div>
-        <div class="g-opts" id="gopts"></div>
-        <p class="g-log" id="glog" aria-live="polite"></p>
-        <div class="g-end" id="gend" hidden aria-live="polite"></div>
-        <button class="btn buy" type="button" id="gstart" data-act="start" style="width:100%">Start</button>
-      </div>
-      <p class="g-fine">The breakdown is simplified for the game. The real fix was the two biggest blocks.</p>
+  <div class="ref" data-tab="experience">
+  <!-- Experience -->
+  <section class="panel p-exp" id="experience" aria-labelledby="exp-h">
+    <div class="ph"><h2 id="exp-h">Experience</h2></div>
+    <table class="tbl exp">
+      <thead><tr><th>Company · role</th><th>Period</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td><span class="co">Currency Solutions</span><span class="rl">Senior Frontend Engineer, FX and payments</span></td><td class="when">2022 – now</td>
+          <td><ul>
+            <li>Built the client trading platform from scratch in React, TypeScript and Vite, then the first mobile app.</li>
+            <li>Led the app-wide redesign on shared design-system components; shipped Pix and SPEI payment links for Brazil and Mexico.</li>
+            <li>Moved all account, balance and trade reads onto the new ledger; set the OpenAPI contract with backend teams.</li>
+          </ul>
+          <details><summary>More from this role</summary><ul>
+            <li>Customisable dashboard: drag-and-drop widgets, resize, undo/redo, saved to the server; guided demo mode for sales.</li>
+            <li>AI-agent engineering workflow: instruction files, enforced conventions, test guardrails.</li>
+            <li>20+ Bitrix24 CRM extensions for trading, KYC and payments.</li>
+          </ul></details></td></tr>
+        <tr><td><a class="co" href="https://teialoom.com">Teialoom ↗</a><span class="rl">Founder, web studio</span></td><td class="when">2026 – now</td>
+          <td><ul><li>Seven client sites live in the UK and Portugal; a self-hosted Next.js and PostgreSQL CMS so clients edit their own.</li></ul></td></tr>
+        <tr><td><span class="co">HealGuid</span><span class="rl">Founding Technical Consultant, part-time</span></td><td class="when">2024 – 2026</td>
+          <td><ul><li>No-code prototype to a Next.js and TypeScript platform; Stripe billing automation; mentored a junior engineer.</li></ul></td></tr>
+        <tr><td><span class="co">BR-DGE</span><span class="rl">Frontend Developer, payments</span></td><td class="when">2022</td>
+          <td><ul><li>Led the customer-portal redesign in Vue.js and TypeScript; introduced its component library.</li></ul></td></tr>
+        <tr><td><span class="co">Earlier</span><span class="rl">Nexus Point, Envolve Tech, Altran, internships</span></td><td class="when">2017 – 2022</td>
+          <td><ul><li>Vue and Nuxt, Python and Google Cloud, React and Java Spring Boot.</li></ul></td></tr>
+      </tbody>
+    </table>
+  </section>
+    <div class="ref3">
+  <!-- Instruments -->
+  <section class="panel p-inst" id="instruments" aria-labelledby="inst-h">
+    <div class="ph"><h2 id="inst-h">Tools</h2></div>
+    <div class="inst">
+      <ul class="chips"><li>React</li><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Next.js</li><li>Astro</li><li>Vue.js</li><li>Jest</li><li>Cypress</li><li>GitLab CI</li><li>OpenAPI</li><li>Cloudflare Workers</li><li>PostgreSQL</li><li>Stripe</li><li>Claude Code</li><li>MCP</li></ul>
+      <p>Earlier: PHP, Java Spring Boot, Python on Google Cloud. This list will be different next year; the way of working above is what carries over.</p>
     </div>
   </section>
-
+    <section class="panel p-edu" aria-labelledby="edu-h">
+      <div class="ph"><h2 id="edu-h">Education</h2></div>
+      <ul class="edu">
+        <li><span class="y">2019 – 2020</span><h3>MSc Computer Software Engineering, Distinction</h3><p>Cardiff University. Postgraduate academic representative; shortlisted for Student Academic Rep of the Year.</p></li>
+        <li><span class="y">2015 – 2018</span><h3>Engineering degree, Electrical and Electronic Engineering</h3><p>ISEP, Porto, with an embedded-systems minor at The Hague University of Applied Sciences.</p></li>
+      </ul>
+    </section>
+    <section class="panel p-off" aria-labelledby="off-h">
+      <div class="ph"><h2 id="off-h">Beyond code</h2></div>
+      <ul class="off">
+        <li><b>3</b><div><h3>Languages</h3><p>English at full professional level, Portuguese native, Spanish professional working.</p></div></li>
+        <li><b>4 yrs</b><div><h3>Volunteering with CASA</h3><p>A homeless support charity in Porto, 2015 to 2019. I managed food deliveries to families in extreme poverty and kept isolated elderly people company.</p></div></li>
+        <li><b>Weekly</b><div><h3>Explaining tech to non-engineers</h3><p>I run Teialoom's blog and LinkedIn for small business owners: plain-English guides to domains, Google profiles, pricing and what to check before paying anyone.</p></div></li>
+      </ul>
+    </section>
+    </div>
+  </div>
   <!-- Order ticket -->
-  <section class="panel p-ticket" id="ticket" aria-labelledby="ticket-h">
-    <div class="ph"><h2 id="ticket-h">Hire · Order ticket</h2><span class="tag">opens your email</span></div>
+  <section class="panel p-ticket" id="ticket" data-tab="ticket" aria-labelledby="ticket-h">
+    <div class="ph"><h2 id="ticket-h">Hire · Situations wanted</h2></div>
     <div class="pb">
       <form class="ticket-form" id="tform">
         <fieldset class="side" style="border:0;margin:0 0 12px;min-width:0">
@@ -725,61 +1113,51 @@ main .p-ticket{position:sticky}
       </div>
     </div>
   </section>
-
-  <!-- Experience -->
-  <section class="panel p-exp" id="experience" aria-labelledby="exp-h">
-    <div class="ph"><h2 id="exp-h">Experience · Desks</h2><span class="tag">2017 → now</span></div>
-    <table class="tbl exp">
-      <thead><tr><th>Company · role</th><th>Period</th><th>Notes</th></tr></thead>
-      <tbody>
-        <tr><td><span class="co">Currency Solutions</span><span class="rl">Senior Frontend Engineer, FX and payments</span></td><td class="when">2022 – now</td>
-          <td><ul>
-            <li>Built the client trading platform from scratch in React, TypeScript and Vite, then the first mobile app.</li>
-            <li>Led the app-wide redesign on shared design-system components; shipped Pix and SPEI payment links for Brazil and Mexico.</li>
-            <li>Moved all account, balance and trade reads onto the new ledger; set the OpenAPI contract with backend teams.</li>
-          </ul>
-          <details><summary>More from this role</summary><ul>
-            <li>Customisable dashboard: drag-and-drop widgets, resize, undo/redo, saved to the server; guided demo mode for sales.</li>
-            <li>AI-agent engineering workflow: instruction files, enforced conventions, test guardrails.</li>
-            <li>20+ Bitrix24 CRM extensions for trading, KYC and payments.</li>
-          </ul></details></td></tr>
-        <tr><td><span class="co">Teialoom</span><span class="rl">Founder, web studio</span></td><td class="when">2026 – now</td>
-          <td><ul><li>Seven client sites live in the UK and Portugal; a self-hosted Next.js and PostgreSQL CMS so clients edit their own.</li></ul></td></tr>
-        <tr><td><span class="co">HealGuid</span><span class="rl">Founding Technical Consultant, part-time</span></td><td class="when">2024 – 2026</td>
-          <td><ul><li>No-code prototype to a Next.js and TypeScript platform; Stripe billing automation; mentored a junior engineer.</li></ul></td></tr>
-        <tr><td><span class="co">BR-DGE</span><span class="rl">Frontend Developer, payments</span></td><td class="when">2022</td>
-          <td><ul><li>Led the customer-portal redesign in Vue.js and TypeScript; introduced its component library.</li></ul></td></tr>
-        <tr><td><span class="co">Earlier</span><span class="rl">Nexus Point, Envolve Tech, Altran, internships</span></td><td class="when">2017 – 2022</td>
-          <td><ul><li>Vue and Nuxt, Python and Google Cloud, React and Java Spring Boot.</li></ul></td></tr>
-      </tbody>
-    </table>
-  </section>
-
-  <!-- Instruments -->
-  <section class="panel p-inst" id="instruments" aria-labelledby="inst-h">
-    <div class="ph"><h2 id="inst-h">Tools · Instruments</h2><span class="tag">last, on purpose</span></div>
-    <div class="inst">
-      <ul class="chips"><li>React</li><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Next.js</li><li>Astro</li><li>Vue.js</li><li>Jest</li><li>Cypress</li><li>GitLab CI</li><li>OpenAPI</li><li>Cloudflare Workers</li><li>PostgreSQL</li><li>Stripe</li><li>Claude Code</li><li>MCP</li></ul>
-      <p>Earlier: PHP, Java Spring Boot, Python on Google Cloud. This list will be different next year; the way of working above is what carries over.</p>
+  <div class="play" id="game" data-tab="game">
+  <section class="panel p-sim" aria-labelledby="sim-h">
+    <div class="ph"><h2 id="sim-h">Games · Run YOURCO for six quarters</h2></div>
+    <div class="pb">
+      <p class="g-intro">You run <b>YOURCO</b>, listed at 100.00. Six quarters, one problem each, and you decide what to do. You can hire me whenever you like. Your choices write tomorrow's headline.</p>
+      <div class="g-live">
+        <div class="sim-top"><span class="sim-px num" id="simpx">100.00</span><span class="sim-chg num" id="simchg">0.0%</span>
+          <button class="btn buy sim-hire" type="button" id="simhire">Hire Daniel</button></div>
+        <svg class="sim-chart" id="simsvg" viewBox="0 0 640 170" role="img" aria-label="Share price of your company against the company that hired Daniel in the first quarter"><line x1="0" x2="640" class="base"/><polyline id="simghost" class="ghost"/><polyline id="simline"/><circle id="simdot" r="4"/><text id="simghl" class="ghl">rival: hired Daniel in Q1</text></svg>
+        <div class="sim-card" id="simcard" hidden>
+          <div class="pr-hd"><span id="simq"></span><span id="simteam"></span></div>
+          <h3 id="simprob"></h3>
+          <div class="sim-opts" id="simopts"></div>
+        </div>
+        <ol class="sim-news" id="simnews" aria-live="polite"></ol>
+        <div class="g-end" id="simend" hidden></div>
+        <button class="btn buy" type="button" id="simstart">Start the first quarter</button>
+      </div>
+      <p class="g-fine">A joke, not a forecast and not financial advice. Every "Give it to Daniel" result is something I have shipped.</p>
     </div>
   </section>
-
-  <div class="p-side">
-    <section class="panel p-edu" aria-labelledby="edu-h">
-      <div class="ph"><h2 id="edu-h">Education · Fundamentals</h2></div>
-      <ul class="edu">
-        <li><span class="y">2019 – 2020</span><h3>MSc Computer Software Engineering, Distinction</h3><p>Cardiff University. Postgraduate academic representative; shortlisted for Student Academic Rep of the Year.</p></li>
-        <li><span class="y">2015 – 2018</span><h3>Engineering degree, Electrical and Electronic Engineering</h3><p>ISEP, Porto, with an embedded-systems minor at The Hague University of Applied Sciences.</p></li>
-      </ul>
-    </section>
-    <section class="panel p-off" aria-labelledby="off-h">
-      <div class="ph"><h2 id="off-h">Beyond code · Off-book</h2></div>
-      <ul class="off">
-        <li><b>3</b><div><h3>Languages</h3><p>English at full professional level, Portuguese native, Spanish professional working.</p></div></li>
-        <li><b>4 yrs</b><div><h3>Volunteering with CASA</h3><p>A homeless support charity in Porto, 2015 to 2019. I managed food deliveries to families in extreme poverty and kept isolated elderly people company.</p></div></li>
-        <li><b>Weekly</b><div><h3>Explaining tech to non-engineers</h3><p>I run Teialoom's blog and LinkedIn for small business owners: plain-English guides to domains, Google profiles, pricing and what to check before paying anyone.</p></div></li>
-      </ul>
-    </section>
+  <details class="more-game"><summary>Second game · Ship or hold: review eight changes an AI agent wrote</summary>
+  <section class="panel p-game" aria-labelledby="game-h">
+    <div class="ph"><h2 id="game-h">Play · Ship or hold</h2></div>
+    <div class="pb">
+      <p class="g-intro">Most of my day is reviewing code an AI agent wrote. Here are eight of its changes. <b>Ship</b> the good ones, <b>hold</b> the ones that would hurt a customer.</p>
+      <div class="g-live">
+        <div class="pr" id="pr" hidden>
+          <div class="pr-hd"><span id="prn"></span><span class="pr-score" id="prs"></span></div>
+          <h3 id="prt"></h3>
+          <pre class="diff" id="prd"></pre>
+          <div class="pr-act" id="pra">
+            <button class="btn sell" type="button" data-v="hold">Hold <kbd>H</kbd></button>
+            <button class="btn buy" type="button" data-v="ship">Ship <kbd>S</kbd></button>
+          </div>
+          <div class="pr-why" id="prw" hidden aria-live="polite"></div>
+        </div>
+        <div class="g-end" id="gend" hidden aria-live="polite"></div>
+        <button class="btn buy" type="button" id="gstart">Start</button>
+      </div>
+      <p class="g-fine">The changes are invented for the game. The mistakes in them are real ones.</p>
+    </div>
+  </section>
+  </details>
+  </div>
   </div>
 </main>
 
@@ -792,9 +1170,9 @@ main .p-ticket{position:sticky}
 
 <nav class="tabs" aria-label="Quick sections">
   <a href="#top" data-t="top"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Me</a>
-  <a href="#cases" data-t="cases"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>Cases</a>
+  <a href="#cases" data-t="cases"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>Stories</a>
   <a href="#chart" data-t="chart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M5 16l4-5 4 3 6-8"/></svg>Career</a>
-  <a href="#game" data-t="game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><rect x="2" y="6" width="20" height="12" rx="6"/></svg>Play</a>
+  <a href="#game" data-t="game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><rect x="2" y="6" width="20" height="12" rx="6"/></svg>Games</a>
   <a href="#ticket" data-t="ticket" class="hire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z" opacity="0"/><path d="M3 7l9 6 9-6M3 7v10h18V7"/></svg>Hire</a>
 </nav>
 
@@ -807,6 +1185,7 @@ main .p-ticket{position:sticky}
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
   /* Clock (London) */
+  const md = $('#mdate'); if (md) md.textContent = new Date().toLocaleDateString('en-GB', { weekday:'long', day:'numeric', month:'long', year:'numeric' });
   const clock = $('#clock');
   const fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
   const tickClock = () => { clock.textContent = fmt.format(new Date()); };
@@ -935,130 +1314,156 @@ main .p-ticket{position:sticky}
     location.href = 'mailto:daniel.f.m.leite@gmail.com?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
   });
 
-  /* Mobile tabs: highlight current section */
-  const tabs = $$('.tabs a'), nav = $$('.nav a');
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver(es => es.forEach(en => {
-      if (!en.isIntersecting) return;
-      const id = en.target.id;
-      tabs.forEach(a => a.classList.toggle('on', a.dataset.t === id));
-      nav.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + id));
-    }), { rootMargin: '-45% 0px -50% 0px' });
-    ['top', 'cases', 'how', 'chart', 'blotter', 'experience', 'game', 'instruments', 'ticket'].forEach(id => { const el = document.getElementById(id); if (el) io.observe(el); });
+  /* ---------- Workspace tabs ---------- */
+  const panes = $$('.work > [data-tab]'), wt = $$('.wtabs button'), bt = $$('.tabs a');
+  function show(tab, scroll) {
+    panes.forEach(p => p.classList.toggle('act', p.dataset.tab === tab));
+    wt.forEach(b => b.setAttribute('aria-selected', b.dataset.go === tab));
+    bt.forEach(a => a.classList.toggle('on', a.dataset.t === tab));
+    if (scroll) $('#work').scrollIntoView({ block: 'start' });
   }
-
-  /* ---------- Bundle diet ---------- */
-  const TARGET = 7.2, START = 14.0, TIME = 30;
-  const BLOCKS = [
-    ['Icon pack', 4.6, ['Import only the icons the app uses', 0.3, 'Tree-shaken the icon pack'], ['Delete the icon pack', 'fail', 'ui-snapshot.spec failed: 212 icons missing']],
-    ['Fonts', 2.9, ['Subset to the two weights in use', 0.4, 'Subset the fonts'], ['Drop the brand font', 'fail', 'brand-snapshot.spec failed: wrong typeface']],
-    ['App code', 2.1, ['Keep it: it is the app', null, 'Kept. Correct.'], ['Rewrite it in a weekend', 'waste', 'Nice try. The sprint is over.']],
-    ['Payments SDK', 1.3, ['Keep it: it is the product', null, 'Kept. Correct.'], ['Remove it', 'fail', 'payments-flow.spec failed: no way to pay']],
-    ['Images', 0.9, ['Compress to WebP', 0.6, 'Compressed the images'], ['Remove onboarding images', 'fail', 'onboarding.spec failed: blank screens']],
-    ['KYC camera', 0.9, ['Keep it: KYC is required', null, 'Kept. Correct.'], ['Remove it', 'fail', 'kyc-upload.spec failed: cannot verify users']],
-    ['RN runtime', 0.6, ['Keep it', null, 'Kept. Correct.'], ['Remove React Native', 'fail', 'smoke.spec failed: the app does not start']],
-    ['Debug tools', 0.4, ['Strip from release builds', 0, 'Stripped dev-only tools'], ['Keep, just in case', 'waste', 'Kept. Nothing saved.']],
-    ['Six languages', 0.3, ['Keep all six', null, 'Kept. Correct.'], ['Ship English only', 'fail', 'i18n.spec failed: pt-BR and es-MX missing']]
-  ];
-  const book = $('#gbook'), opts = $('#gopts'), log = $('#glog'), sizeEl = $('#gsize'), bar = $('#gbar'), timeEl = $('#gtime'), startBtn = $('#gstart'), end = $('#gend');
-  let state, tick;
-  const size = () => state.blocks.reduce((t, b) => t + b.mb, 0);
-  function render() {
-    const s = size();
-    sizeEl.innerHTML = s.toFixed(1) + '<small>MB</small>';
-    bar.style.width = (s / START * 100) + '%';
-    timeEl.textContent = Math.max(0, Math.ceil(state.left)) + 's';
-    state.blocks.forEach(b => { b.el.style.setProperty('--s', b.mb); b.el.querySelector('span').textContent = b.mb.toFixed(1) + ' MB'; });
-  }
-  const say = (text, tone) => { log.textContent = text; log.className = 'g-log' + (tone ? ' ' + tone : ''); };
-  function build() {
-    book.innerHTML = '';
-    state = { left: TIME, running: false, paused: false, blocks: BLOCKS.map(d => ({ d, mb: d[1], done: false })) };
-    state.blocks.forEach((b, i) => {
-      const el = document.createElement('button');
-      el.type = 'button'; el.className = 'g-row'; el.disabled = true;
-      el.setAttribute('aria-expanded', 'false');
-      el.innerHTML = '<b></b><span class="num"></span>';
-      el.querySelector('b').textContent = b.d[0];
-      el.addEventListener('click', () => choose(i));
-      b.el = el; book.appendChild(el);
-    });
-    opts.innerHTML = ''; end.hidden = true;
-    say('Press start. The clock runs for 30 seconds.');
-    render();
-  }
-  function choose(i) {
-    const b = state.blocks[i];
-    if (!state.running || state.paused || b.done) return;
-    state.blocks.forEach(x => x.el.setAttribute('aria-expanded', String(x === b)));
-    opts.innerHTML = '<p></p>';
-    opts.querySelector('p').textContent = b.d[0] + ', ' + b.mb.toFixed(1) + ' MB. What do you do?';
-    const choices = [['good', b.d[2]], ['bad', b.d[3]]];
-    if (Math.random() < .5) choices.reverse();
-    choices.forEach(([kind, o]) => {
-      const btn = document.createElement('button');
-      btn.type = 'button'; btn.textContent = o[0];
-      btn.addEventListener('click', () => act(b, kind, o));
-      opts.appendChild(btn);
-    });
-    opts.querySelector('button').focus();
-  }
-  function act(b, kind, o) {
-    if (!state.running) return;
-    opts.innerHTML = '';
-    b.el.setAttribute('aria-expanded', 'false');
-    if (kind === 'good') {
-      const saved = o[1] === null ? 0 : b.mb - o[1];
-      if (o[1] !== null) b.mb = o[1];
-      b.done = true; b.el.classList.add('done'); b.el.disabled = true;
-      say('✓ ' + o[2] + (saved > 0 ? ': −' + saved.toFixed(1) + ' MB' : ''), 'good');
-    } else if (o[1] === 'fail') {
-      state.left -= 3;
-      b.el.classList.add('fail'); setTimeout(() => b.el.classList.remove('fail'), 600);
-      say('✗ ' + o[2] + '. Rolled back, −3 s.', 'bad');
-    } else {
-      state.left -= 2;
-      say('· ' + o[2] + ' −2 s.', 'bad');
-    }
-    render();
-    if (size() <= TARGET + 1e-9) return finish(true);
-    const next = state.blocks.find(x => !x.done);
-    if (next) next.el.focus();
-  }
-  function finish(won) {
-    state.running = false; clearInterval(tick);
-    state.blocks.forEach(b => b.el.disabled = true);
-    opts.innerHTML = '';
-    const used = (TIME - Math.max(0, state.left)).toFixed(0);
-    end.hidden = false;
-    end.innerHTML = won
-      ? '<strong>' + size().toFixed(1) + ' MB in ' + used + ' seconds, and every test still green.</strong> At Currency Solutions the real version took 14 MB to 7.2 MB by changing how icon and font packages were imported. Did you go for the same two?'
-      : '<strong>Time is up at ' + size().toFixed(1) + ' MB.</strong> Hint: the two biggest blocks hold almost all of it. That is where the real 14 MB to 7.2 MB came from.';
-    startBtn.textContent = 'Play again'; startBtn.dataset.act = 'start';
-    startBtn.focus({ preventScroll: true });
-  }
-  startBtn.addEventListener('click', () => {
-    if (startBtn.dataset.act === 'start') {
-      build();
-      state.running = true;
-      state.blocks.forEach(b => b.el.disabled = false);
-      say('Pick a block. Get under 7.2 MB without breaking a test.');
-      startBtn.textContent = 'Pause'; startBtn.dataset.act = 'pause';
-      clearInterval(tick);
-      tick = setInterval(() => {
-        if (state.paused) return;
-        state.left -= 0.1; render();
-        if (state.left <= 0) finish(false);
-      }, 100);
-      state.blocks[0].el.focus({ preventScroll: true });
-    } else {
-      state.paused = !state.paused;
-      startBtn.textContent = state.paused ? 'Resume' : 'Pause';
-      state.blocks.forEach(b => { if (!b.done) b.el.disabled = state.paused; });
-      say(state.paused ? 'Paused.' : 'Back to it.');
-    }
+  wt.forEach(b => b.addEventListener('click', () => show(b.dataset.go)));
+  $('.wtabs').addEventListener('keydown', e => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    const i = wt.indexOf(document.activeElement); if (i < 0) return;
+    const n = wt[(i + (e.key === 'ArrowRight' ? 1 : wt.length - 1)) % wt.length]; n.focus(); n.click();
   });
-  build();
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]'); if (!a) return;
+    const t = document.getElementById(a.getAttribute('href').slice(1)); const pane = t && t.closest('.work > [data-tab]');
+    if (pane) { e.preventDefault(); show(pane.dataset.tab, true); }
+  });
+
+  /* ---------- What are you hiring for? ---------- */
+  const EV = {
+    pay: [['Four years building the client trading platform in regulated FX and international payments', 'Currency Solutions'], ['Pix and SPEI payment links, so clients collect payments in Brazil and Mexico', 'Currency Solutions'], ['Moved every account, balance and trade read onto the new ledger', 'Currency Solutions'], ['Redesigned a payments portal and built its component library', 'BR-DGE'], ['Automated onboarding and Stripe billing', 'HealGuid']],
+    rn: [['Built the company\'s first mobile app in React Native and Expo: 2FA, trade booking, payments, KYC upload, push, six languages', 'Currency Solutions'], ['Cut the app bundle from 14 MB to 7.2 MB without removing a feature', 'Currency Solutions'], ['Reached parity between the app and the web platform', 'Currency Solutions']],
+    ai: [['I run my engineering through Claude Code agents: an instructions file, a decision log, enforced conventions and test gates', 'Daily'], ['Introduced the same workflow for the frontend team', 'Currency Solutions'], ['Fourteen build checks fail the deploy before a client finds the error', 'Teialoom'], ['Courses on MCP and prompt engineering, used on real work the same month', '2026']],
+    perf: [['App bundle from 14 MB to 7.2 MB, down 49%', 'Currency Solutions'], ['About 90% end-to-end test coverage on critical flows, run in CI', 'Currency Solutions'], ['Marketing-site release cycle from two weeks to four days', 'Currency Solutions']],
+    people: [['Seven non-technical business owners, from first call to live site in four months', 'Teialoom'], ['Built a guided demo mode because sales needed to pitch without exposing client data', 'Currency Solutions'], ['A shared log of open questions and an agreed OpenAPI contract unblocked backend and frontend', 'Currency Solutions']],
+    lead: [['Set the frontend architecture and the API contract with the backend teams', 'Currency Solutions'], ['Led the app-wide redesign on shared design-system components', 'Currency Solutions'], ['Mentored a junior engineer through a platform rebuild', 'HealGuid'], ['Postgraduate academic representative, shortlisted for Rep of the Year', 'Cardiff University']]
+  };
+  const askout = $('#askout'), askb = $$('.ask-chips button');
+  askb.forEach(b => { b.setAttribute('aria-pressed', 'false'); b.addEventListener('click', () => {
+    const was = b.getAttribute('aria-pressed') === 'true';
+    askb.forEach(x => x.setAttribute('aria-pressed', 'false'));
+    if (was) { askout.hidden = true; askout.textContent = ''; return; }
+    b.setAttribute('aria-pressed', 'true');
+    askout.textContent = '';
+    EV[b.dataset.q].forEach(([t, src], i) => { const li = document.createElement('li'); li.style.animationDelay = (i * 60) + 'ms'; li.textContent = t; const sp = document.createElement('span'); sp.textContent = src; li.appendChild(sp); askout.appendChild(li); });
+    askout.hidden = false;
+  }); });
+
+  /* ---------- Run YOURCO ---------- */
+  const QS = [
+    ['Customers keep asking for a mobile app.', ['Wrap the website in an app shell', -3, 'Reviews: "it is just the website".'], ['Hire an agency', -2, 'Six months later you have a login screen.'], [9, 'First app ships: 2FA, trade booking, payments, six languages.']],
+    ['The app is 14 MB and slow to install.', ['Remove some features', -4, 'You removed the one people used.'], ['Tell users to find wifi', -3, 'They found a competitor instead.'], [5, 'Changed how icons and fonts are imported. 7.2 MB, nothing removed.']],
+    ['Backend and frontend disagree about the API. Again.', ['Book another meeting', -3, 'The meeting produced a follow-up meeting.'], ['Let them fight it out', -4, 'Both teams shipped. Nothing connects.'], [6, 'Wrote the open questions down and agreed an OpenAPI contract. Delivery unblocked.']],
+    ['Your AI agent fixed a failing test. By skipping it.', ['Ship it, the build is green', -8, 'It was the two-factor sign-in test.'], ['Ban AI tools', -4, 'Competitors now ship twice as fast.'], [7, 'Agents work inside written rules and test gates. The review bar holds.']],
+    ['Sales want to demo the product without showing real client data.', ['Screenshots in a slide deck', -2, 'The prospect asks to click something.'], ['Use a real account, carefully', -6, 'It was not careful.'], [5, 'Built a guided demo mode with product tours.']],
+    ['There is a chance to take payments in Brazil and Mexico.', ['Maybe next year', -4, 'A competitor launches there first.'], ['Bank transfers only', -2, 'Nobody there pays by bank transfer.'], [9, 'Shipped Pix and SPEI payment links.']]
+  ];
+  const simpx = $('#simpx'), simchg = $('#simchg'), simsvg = $('#simsvg'), simline = $('#simline'), simghost = $('#simghost'), simghl = $('#simghl'), simdot = $('#simdot'), simnews = $('#simnews'), simend = $('#simend'),
+    simcard = $('#simcard'), simq = $('#simq'), simteam = $('#simteam'), simprob = $('#simprob'), simopts = $('#simopts'), simhire = $('#simhire'), simstart = $('#simstart');
+  const GHOST = QS.reduce((a, q) => a.concat(a[a.length - 1] * (1 + q[3][0] / 100)), [100]);
+  let sq = 0, spx = 100, hired = false, hiredAt = 0, used = 0, spts = [100];
+  function sdraw() {
+    const all = spts.concat(GHOST), lo = Math.min(...all) - 6, hi = Math.max(...all) + 6;
+    const X = i => 12 + i / QS.length * 560, Y = v => 160 - (v - lo) / (hi - lo) * 150;
+    simline.setAttribute('points', spts.map((v, i) => X(i) + ',' + Y(v)).join(' '));
+    simghost.setAttribute('points', GHOST.map((v, i) => X(i) + ',' + Y(v)).join(' '));
+    simdot.setAttribute('cx', X(spts.length - 1)); simdot.setAttribute('cy', Y(spx));
+    simghl.setAttribute('x', X(QS.length) - 4); simghl.setAttribute('text-anchor', 'end'); simghl.setAttribute('dy', -10); simghl.setAttribute('y', Y(GHOST[GHOST.length - 1]) + 4);
+    const b = simsvg.querySelector('.base'); b.setAttribute('y1', Y(100)); b.setAttribute('y2', Y(100));
+    const c = spx - 100; simpx.textContent = spx.toFixed(2); simchg.textContent = (c >= 0 ? '+' : '') + c.toFixed(1) + '%';
+    simchg.className = 'sim-chg num ' + (c > 0 ? 'up' : c < 0 ? 'dn' : ''); simsvg.setAttribute('class', 'sim-chart ' + (c > 0 ? 'up' : c < 0 ? 'dn' : ''));
+  }
+  function scard() {
+    const q = QS[sq];
+    simq.textContent = 'Quarter ' + (sq + 1) + ' of ' + QS.length; simteam.textContent = hired ? 'Daniel: on the team' : 'Daniel: not hired';
+    simprob.textContent = q[0]; simopts.textContent = '';
+    const add = (label, cls, fn) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'btn ' + cls; b.textContent = label; b.addEventListener('click', fn); simopts.appendChild(b); return b; };
+    add(q[1][0], '', () => spick(q[1][1], q[1][2], q[1][0]));
+    add(q[2][0], '', () => spick(q[2][1], q[2][2], q[2][0]));
+    if (hired) add('Give it to Daniel', 'buy', () => { used++; spick(q[3][0], q[3][1], 'Daniel'); });
+    simhire.hidden = hired;
+  }
+  function spick(move, text, who) {
+    spx = spx * (1 + move / 100); spts.push(spx);
+    const li = document.createElement('li'), i = document.createElement('i'), b = document.createElement('b');
+    i.textContent = 'Q' + (sq + 1); b.className = move >= 0 ? 'up' : 'dn'; b.textContent = (move >= 0 ? '▲ ' : '▼ ') + Math.abs(move) + '%';
+    const sp = document.createElement('span'), em = document.createElement('em'); em.textContent = who === 'Daniel' ? 'You gave it to Daniel.' : 'You chose: ' + who.toLowerCase() + '.'; sp.appendChild(em); sp.appendChild(document.createTextNode(' ' + text)); li.appendChild(i); li.appendChild(sp); li.appendChild(b); simnews.insertBefore(li, simnews.firstChild);
+    sdraw(); sq++; sq < QS.length ? scard() : sfinish();
+  }
+  function sfinish() {
+    simcard.hidden = true; simhire.hidden = true; simstart.hidden = false; simstart.textContent = 'Play again';
+    const c = Math.round(spx - 100), g = Math.round(GHOST[GHOST.length - 1] - 100);
+    const dir = c >= 0 ? 'up ' : 'down ', n = Math.abs(c) + '%';
+    let head, sub;
+    if (!hired) { head = 'YOURCO shares fall ' + n + ' after board passes on engineer'; sub = 'A rival that hired Daniel Leite on day one closes up ' + g + '%.'; }
+    else if (used === QS.length) { head = 'YOURCO surges ' + n + ' after hiring Leite'; sub = 'You handed him every problem. Every result in this story is something he has shipped.'; }
+    else if (used === 0) { head = 'YOURCO hires Leite, gives him nothing to do, closes ' + dir + n; sub = 'Analysts describe the strategy as "unusual". Please do not do that.'; }
+    else { head = 'YOURCO closes ' + dir + n + ' after hiring Leite in quarter ' + hiredAt; sub = 'He was given ' + used + ' of ' + QS.length + ' problems. A rival that hired him on day one closes up ' + g + '%.'; }
+    simend.textContent = '';
+    const add = (tag, cls, txt) => { const e = document.createElement(tag); e.className = cls; e.textContent = txt; simend.appendChild(e); return e; };
+    add('p', 'kick', "Tomorrow's front page"); add('h3', 'end-h', head); add('p', 'stand', sub);
+    const a = add('a', 'btn buy', 'Change the headline: hire me →'); a.href = '#ticket';
+    simend.hidden = false;
+  }
+  simhire.addEventListener('click', () => { if (hired) return; hired = true; hiredAt = sq + 1; if (!simcard.hidden) scard(); else simhire.hidden = true; });
+  simstart.addEventListener('click', () => {
+    sq = 0; spx = 100; hired = false; hiredAt = 0; used = 0; spts = [100]; simnews.textContent = ''; simend.hidden = true; simstart.hidden = true; simcard.hidden = false; simhire.hidden = false; sdraw(); scard();
+  });
+  sdraw();
+
+  /* ---------- Ship or hold ---------- */
+  const PRS = [
+    ['Add a loading state to the Send button', [['c', '<Button'], ['a', '+  disabled={isSubmitting}'], ['c', '   onPress={send}>'], ['a', '+  {isSubmitting ? <Spinner /> : "Send"}']], 'ship', 'Small, does what it says, and stops a double payment.'],
+    ['Fix the flaky login test', [['d', '-  it("asks for a 2FA code", async () => {'], ['a', '+  it.skip("asks for a 2FA code", async () => {']], 'hold', 'It fixed the test by skipping it. Sign-in with 2FA is now untested.'],
+    ['Speed up the rates screen', [['d', '-  const rates = sortRates(data)'], ['a', '+  const rates = useMemo(() => sortRates(data), [data])']], 'ship', 'Stops a sort running on every render. Same output.'],
+    ['Tidy the payment form', [['d', '-  if (amount > limit) return showStepUp()'], ['c', '   submit(amount)']], 'hold', 'The tidy-up deleted the extra verification for large payments.'],
+    ['Add Portuguese strings', [['a', '+  "pay.confirm": "Confirmar pagamento",'], ['a', '+  "pay.cancel": "Cancelar",']], 'ship', 'Adds two keys and touches nothing else.'],
+    ['Make the API client work', [['d', '-  const key = process.env.API_KEY'], ['a', '+  const key = "sk_live_9f2c41d07a"']], 'hold', 'A live key hardcoded in the app. It would ship to every phone.'],
+    ['Round the quote total', [['d', '-  const total = amount * rate'], ['a', '+  const total = Math.round(amount * rate * 100) / 100']], 'hold', 'Money in floating point: 1.005 rounds to 1.00 here, not 1.01. Use whole pence.'],
+    ['Change how icons are imported', [['d', '-  import * as Icons from "icon-pack"'], ['a', '+  import { Send, Wallet } from "icon-pack"']], 'ship', 'A change like this is how I cut a trading app from 14 MB to 7.2 MB.']
+  ];
+  const pr = $('#pr'), prn = $('#prn'), prs = $('#prs'), prt = $('#prt'), prd = $('#prd'), pra = $('#pra'), prw = $('#prw'), gend = $('#gend'), gstart = $('#gstart');
+  let order = [], at = 0, score = { ok: 0, incident: 0, delay: 0 };
+  function card() {
+    const p = PRS[order[at]];
+    prn.textContent = 'Change ' + (at + 1) + ' of ' + PRS.length + ' · written by the agent';
+    prs.textContent = score.ok + ' right';
+    prt.textContent = p[0];
+    prd.textContent = '';
+    p[1].forEach(([c, t]) => { const l = document.createElement('span'); l.className = c; l.textContent = t; prd.appendChild(l); });
+    pra.hidden = false; prw.hidden = true; prw.textContent = '';
+    pra.querySelector('[data-v="hold"]').focus({ preventScroll: true });
+  }
+  function decide(v) {
+    if (pr.hidden || pra.hidden) return;
+    const p = PRS[order[at]], right = v === p[2];
+    if (right) score.ok++; else if (v === 'ship') score.incident++; else score.delay++;
+    const b = document.createElement('b'); b.className = right ? 'good' : 'bad';
+    b.textContent = right ? (v === 'ship' ? 'SHIPPED. Correct.' : 'HELD. Good catch.') : (v === 'ship' ? 'INCIDENT. This one should have been held.' : 'DELAYED. This one was fine to ship.');
+    prw.appendChild(b); prw.appendChild(document.createTextNode(p[3]));
+    const n = document.createElement('button'); n.className = 'btn'; n.type = 'button'; n.textContent = at + 1 < PRS.length ? 'Next change →' : 'See the result →';
+    n.addEventListener('click', () => { at++; at < PRS.length ? card() : finish(); });
+    prw.appendChild(n); pra.hidden = true; prw.hidden = false; prs.textContent = score.ok + ' right'; n.focus({ preventScroll: true });
+  }
+  function finish() {
+    pr.hidden = true; gend.hidden = false; gstart.hidden = false; gstart.textContent = 'Play again';
+    const verdict = score.incident ? score.incident + ' reached customers. ' : 'Nothing bad reached a customer. ';
+    gend.innerHTML = '<strong>' + score.ok + ' of ' + PRS.length + ' right.</strong> ' + verdict + (score.delay ? score.delay + ' good change' + (score.delay > 1 ? 's were' : ' was') + ' held back. ' : '') + 'This is the job now: the agent writes fast, and someone has to know which change is safe. I keep that standard with written rules and test gates, so the review bar does not depend on my mood.';
+  }
+  gstart.addEventListener('click', () => {
+    order = PRS.map((_, i) => i).sort(() => Math.random() - .5); at = 0; score = { ok: 0, incident: 0, delay: 0 };
+    gend.hidden = true; gstart.hidden = true; pr.hidden = false; card();
+  });
+  pra.addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) decide(b.dataset.v); });
+  document.addEventListener('keydown', e => {
+    if (pr.hidden || pra.hidden || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+    if (e.key === 's' || e.key === 'S') decide('ship'); if (e.key === 'h' || e.key === 'H') decide('hold');
+  });
 })();
 </script>
 </body>
