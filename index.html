@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Leite · Senior Frontend Engineer</title>
+<meta name="description" content="Daniel Leite, senior frontend engineer in Liverpool: React, React Native and TypeScript, four years in FX and international payments, founder of Teialoom.">
+<link rel="canonical" href="https://danielvermel.github.io/resume/">
+<meta property="og:title" content="Daniel Leite · Senior Frontend Engineer">
+<meta property="og:description" content="React, React Native and TypeScript. Fintech. AI-native. Liverpool, UK.">
+<meta property="og:image" content="https://danielvermel.github.io/resume/assets/profile.jpg">
+<meta property="og:type" content="profile">
+<meta name="theme-color" content="#0b3d35">
+<link rel="icon" href="favicon.ico">
+<!--
+  One static page, no build step, no script, no tracking. Rebuilt 13 Dec 2026 to replace
+  the 2022 Vue app (still in git history). Content mirrors the CV in
+  ~/Desktop/Dev/websites/cv/cv.html; when one changes, change the other.
+  Deliberately absent: phone number and date of birth (public page, scraped by bots).
+-->
+<style>
+  :root {
+    --ink: #17202a; --muted: #5d6b78; --accent: #0e6b58; --deep: #0b3d35;
+    --mint: #9fe0cf; --soft: #e7f2ef; --rule: #d5dde3; --bg: #f7f9f8;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.6 "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-underline-offset: 0.18em; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--mint); outline-offset: 2px; border-radius: 4px; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+
+  /* Header card */
+  .hero { background: var(--deep); color: #fff; padding: 56px 0 48px; }
+  .hero .wrap { display: grid; grid-template-columns: auto 1fr; gap: 36px; align-items: center; }
+  .hero img { width: 148px; height: 148px; border-radius: 50%; border: 4px solid rgba(159,224,207,.35); object-fit: cover; }
+  .hero h1 { margin: 0; font-size: clamp(34px, 5vw, 52px); line-height: 1.05; letter-spacing: -0.02em; }
+  .hero .role { margin: 8px 0 6px; font-size: 20px; font-weight: 600; color: var(--mint); }
+  .hero .where { margin: 0 0 22px; color: #cfe5df; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px;
+    font-size: 15px; font-weight: 600; text-decoration: none; color: #fff;
+    border: 1.5px solid rgba(255,255,255,.35);
+  }
+  .btn:hover { background: rgba(255,255,255,.1); }
+  .btn.primary { background: var(--mint); color: var(--deep); border-color: var(--mint); }
+  .btn.primary:hover { background: #fff; }
+
+  /* Numbers */
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: -28px 0 0; position: relative; }
+  .stat { background: #fff; border-radius: 14px; padding: 18px 20px; box-shadow: 0 6px 20px rgba(11,61,53,.08); }
+  .stat b { display: block; font-size: 34px; line-height: 1.05; color: var(--accent); }
+  .stat span { display: block; margin-top: 6px; font-size: 14px; line-height: 1.35; color: var(--muted); }
+
+  main section { padding: 44px 0 4px; }
+  h2 {
+    display: flex; align-items: center; gap: 14px; margin: 0 0 20px;
+    font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
+  }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+  .lead { font-size: 19px; max-width: 46em; margin: 0; }
+
+  .job { background: #fff; border-radius: 14px; padding: 24px 26px; margin-bottom: 16px; border: 1px solid #e6ecea; }
+  .job-head { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: baseline; }
+  .job h3 { margin: 0; font-size: 20px; }
+  .job h3 small { font-size: 16px; font-weight: 500; color: var(--muted); }
+  .when { color: var(--muted); font-size: 15px; white-space: nowrap; }
+  .job h4 { margin: 16px 0 4px; font-size: 16px; color: var(--deep); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .job h4 .when { font-weight: 500; }
+  .job ul { margin: 8px 0 0; padding-left: 20px; }
+  .job li { margin-bottom: 6px; }
+  .job li::marker { color: var(--accent); }
+  strong.m { color: var(--accent); }
+  .earlier p { margin: 6px 0; }
+
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px; }
+  .skill { background: #fff; border: 1px solid #e6ecea; border-radius: 14px; padding: 18px 20px; }
+  .skill h3 { margin: 0 0 10px; font-size: 16px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+  .chips li { background: var(--soft); color: var(--deep); border-radius: 999px; padding: 3px 11px; font-size: 14px; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  footer { padding: 48px 0 56px; color: var(--muted); font-size: 15px; }
+
+  @media (max-width: 760px) {
+    body { font-size: 16px; }
+    .hero { padding: 40px 0 44px; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 20px; }
+    .hero img { width: 112px; height: 112px; }
+    .stats { grid-template-columns: 1fr 1fr; }
+    .two { grid-template-columns: 1fr; }
+    .job { padding: 20px; }
+  }
+  @media print {
+    .hero { background: none; color: var(--ink); }
+    .btn { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img src="assets/profile.jpg" alt="Daniel Leite" width="148" height="148">
+    <div>
+      <h1>Daniel Leite</h1>
+      <p class="role">Senior Frontend Engineer · React, React Native, TypeScript</p>
+      <p class="where">Liverpool, UK · Fintech · AI-native engineering</p>
+      <nav class="links" aria-label="Contact and links">
+        <a class="btn primary" href="assets/Daniel-Leite-CV.pdf" download>Download CV (PDF)</a>
+        <a class="btn" href="mailto:daniel.f.m.leite@gmail.com">Email</a>
+        <a class="btn" href="https://www.linkedin.com/in/daniel-mota-leite">LinkedIn</a>
+        <a class="btn" href="https://github.com/Danielvermel">GitHub</a>
+        <a class="btn" href="https://teialoom.com">Teialoom</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="stats" aria-label="Key numbers">
+    <div class="stat"><b>3,000+</b><span>monthly users on the trading platform I built</span></div>
+    <div class="stat"><b>50%</b><span>smaller mobile app, 14&nbsp;MB to 7.2&nbsp;MB</span></div>
+    <div class="stat"><b>2</b><span>new payment markets shipped, Brazil and Mexico</span></div>
+    <div class="stat"><b>7</b><span>paying clients at Teialoom in four months</span></div>
+  </div>
+
+  <section id="about">
+    <h2>About</h2>
+    <p class="lead">
+      Senior frontend engineer with seven years of building web products, the last four in
+      regulated FX and international payments. At Currency Solutions I built the client
+      trading platform from the ground up, then the company's <strong>first mobile app</strong>,
+      and I now set the frontend architecture and the API contract with the backend teams.
+      Outside work I founded <strong>Teialoom</strong>, a web studio I took from first commit
+      to seven paying clients in four months. I build with AI coding agents (Claude Code)
+      every day, inside written conventions, decision records and test gates that keep the
+      review bar where it was.
+    </p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Currency Solutions <small>· FX and international payments, London (hybrid)</small></h3>
+        <span class="when">Dec 2022 – present</span>
+      </div>
+      <h4><span>Senior Frontend Engineer</span><span class="when">Aug 2026 – present</span></h4>
+      <ul>
+        <li>Built the company's first mobile app in React Native and Expo, matching the web platform: sign-in with 2FA, trade booking, payments, beneficiaries, KYC document upload and push notifications, in <strong class="m">six languages</strong>.</li>
+        <li>Cut the app bundle by <strong class="m">~50%</strong>, from <strong class="m">14&nbsp;MB to 7.2&nbsp;MB</strong>, by changing how icon and font packages are imported.</li>
+        <li>Led an app-wide visual refresh and responsive redesign of the web platform on shared design-system components, so every screen updated at once across desktop, tablet and phone.</li>
+        <li>Shipped Pix and SPEI payment links for collecting payments in Brazil and Mexico, including a public checkout flow.</li>
+        <li>Hardened authentication: method-aware 2FA, step-up verification for sensitive actions, proper server sign-out and expiry-based token refresh.</li>
+        <li>Moved every account, balance and trade read onto the new ledger platform and removed the legacy accounting integration from web and mobile.</li>
+        <li>Set the API contract with the backend teams: typed clients generated from OpenAPI, and a shared log of open questions that unblocked delivery.</li>
+        <li>Built a customisable dashboard (drag-and-drop widgets, resize, undo/redo, saved to the server) and a guided demo mode with product tours for the sales team.</li>
+        <li>Introduced an AI-agent engineering workflow (agent instruction files, enforced conventions, test guardrails) that sped up delivery without lowering the review bar.</li>
+      </ul>
+      <h4><span>Frontend Developer</span><span class="when">Dec 2022 – Aug 2026</span></h4>
+      <ul>
+        <li>Built the client platform from the ground up in React, TypeScript and Vite, for <strong class="m">over 3,000 users a month</strong>.</li>
+        <li>Introduced unit and end-to-end testing in GitLab CI, reaching <strong class="m">~90% coverage</strong> on critical flows.</li>
+        <li>Cut marketing-site release cycles from <strong class="m">two weeks to four days</strong>, working with the marketing team.</li>
+        <li>Built <strong class="m">20+</strong> Bitrix24 CRM extensions for trading, KYC and payment operations.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Teialoom <small>· Founder, web studio for small businesses</small></h3>
+        <span class="when">Aug 2026 – present</span>
+      </div>
+      <ul>
+        <li>Founded and run a pay-monthly web studio: <strong class="m">seven client websites</strong> live on their own domains in the UK and Portugal, each sold, designed, built, hosted and maintained by me.</li>
+        <li>Built the studio's own site in Astro on Cloudflare: three locales (en-GB, pt-PT, en-US), about 450 statically generated pages, a Cloudflare Worker API and R2 storage.</li>
+        <li>Built it agent-first with Claude Code: a written instructions file and decision log as guardrails, and 14 custom build checks (accessibility, structured data, broken links, sitemap, design tokens, pricing arithmetic) that fail the deploy rather than ship an error nobody would see.</li>
+        <li>Run a customised, self-hosted fork of the open-source Pages CMS (Next.js, PostgreSQL) so clients can edit their own sites.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>HealGuid <small>· Founding Technical Consultant, part-time, remote</small></h3>
+        <span class="when">Oct 2024 – Jan 2026</span>
+      </div>
+      <ul>
+        <li>Led the move from a no-code Softr prototype to a custom Next.js and TypeScript platform.</li>
+        <li>Automated practitioner onboarding and billing with Stripe, Airtable, Zapier and MailerLite, removing much of the manual operations work.</li>
+        <li>Launched the SEO-optimised public site, landing pages, blog and newsletter flows; improved performance with Cloudflare caching and image optimisation.</li>
+        <li>Mentored a junior engineer through the portal rebuild: implementation decisions, schema design and handover.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>BR-DGE <small>· Frontend Developer, payments fintech, Edinburgh</small></h3>
+        <span class="when">Jan 2022 – Nov 2022</span>
+      </div>
+      <ul>
+        <li>Led the redesign of the customer portal in Vue.js, TypeScript and SCSS, and introduced a reusable component library adopted across the portal.</li>
+        <li>Built an enterprise e-commerce demo in Next.js, React, Cypress and Jest for sales and client pitches.</li>
+      </ul>
+    </article>
+
+    <article class="job earlier">
+      <div class="job-head"><h3>Earlier roles</h3><span class="when">2017 – 2022</span></div>
+      <p><strong>Nexus Point</strong>, Frontend Developer, Winsford, Sep 2021 – Jan 2022. Vue.js and Nuxt.js features, responsive builds from design, site speed.</p>
+      <p><strong>Envolve Tech</strong>, Junior Software Engineer, Newport, Oct 2020 – Sep 2021. Chatbot features in Python and Vue.js on Google Cloud.</p>
+      <p><strong>Altran</strong>, Junior IT Consultant, Porto, Jul 2018 – Sep 2019. React front end and Java Spring Boot services.</p>
+      <p><strong>IPBRICK</strong> and <strong>PARALAB</strong>, web development internships, Porto, 2017 – 2018.</p>
+    </article>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill"><h3>Frontend</h3><ul class="chips"><li>React</li><li>TypeScript</li><li>Next.js</li><li>Vue.js</li><li>Vite</li><li>Astro</li><li>Design systems</li><li>Accessibility</li></ul></div>
+      <div class="skill"><h3>Mobile</h3><ul class="chips"><li>React Native</li><li>Expo</li><li>Push notifications</li><li>Bundle optimisation</li></ul></div>
+      <div class="skill"><h3>Quality</h3><ul class="chips"><li>Jest</li><li>Cypress</li><li>End-to-end testing</li><li>GitLab CI</li><li>Code review</li><li>Mentoring</li></ul></div>
+      <div class="skill"><h3>APIs and platform</h3><ul class="chips"><li>REST</li><li>OpenAPI</li><li>Cloudflare Workers</li><li>PostgreSQL</li><li>Node.js</li><li>Stripe</li></ul></div>
+      <div class="skill"><h3>Fintech</h3><ul class="chips"><li>FX trading</li><li>Pix</li><li>SPEI</li><li>KYC</li><li>2FA and step-up auth</li><li>Ledger migration</li></ul></div>
+      <div class="skill"><h3>AI</h3><ul class="chips"><li>Claude Code</li><li>Agent workflows</li><li>Reviewing AI code</li><li>MCP</li></ul></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="two">
+      <div>
+        <h2>Education</h2>
+        <article class="job">
+          <h3>MSc Computer Software Engineering</h3>
+          <p class="when">Cardiff University · Distinction · 2019 – 2020</p>
+          <p>Postgraduate academic representative; shortlisted for Student Academic Rep of the Year.</p>
+          <h3>Engineering degree, Electrical and Electronic Engineering</h3>
+          <p class="when">ISEP, Porto · 2015 – 2018, with an Embedded Systems minor at The Hague University of Applied Sciences</p>
+        </article>
+      </div>
+      <div>
+        <h2>Beyond code</h2>
+        <article class="job">
+          <h3>Languages</h3>
+          <p>English (full professional), Portuguese (native), Spanish (professional working).</p>
+          <h3>Volunteering</h3>
+          <p>CASA, homeless support charity, Porto, 2015 – 2019: managed food deliveries to families in extreme poverty and supported isolated elderly people.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>Daniel Leite · Liverpool, UK · <a href="mailto:daniel.f.m.leite@gmail.com">daniel.f.m.leite@gmail.com</a> · Updated December 2026</p>
+</footer>
+
+</body>
+</html>
