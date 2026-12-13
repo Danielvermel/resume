@@ -2,18 +2,12 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daniel Leite · Senior Frontend Engineer, FX and payments</title>
+<meta name="description" content="Daniel Leite, senior frontend engineer: four years in FX and international payments, a trading platform and its first mobile app, seven Teialoom clients, engineering run through AI agents inside test gates. CV presented as a trading terminal.">
+<meta name="theme-color" content="#0a0d12">
+<link rel="icon" href="favicon.ico">
 <script>document.documentElement.classList.add("js")</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Daniel Leite · Senior Frontend Engineer</title>
-<meta name="description" content="Daniel Leite, senior frontend engineer in Liverpool: React, React Native and TypeScript, four years in FX and international payments, founder of Teialoom.">
-<!--
-  danielvermel.github.io/resume, rebuilt 13 Dec 2026. One HTML file.
-  Layer 1: the CV in plain HTML (what bots and recruiters read). Layer 2: the era dial,
-  the same page as I would have built it in 2015, 2017, 2020, 2022, 2025 and now.
-  Layer 3: Bundle diet, a 30-second game of my real job. Script is optional; without it
-  the dial and game are hidden and the page is complete. Motion respects reduced-motion.
-  Source of the facts: ~/Desktop/Dev/websites/cv/cv.html. Keep them in step.
--->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -35,1141 +29,926 @@
 }
 </script>
 <style>
-  :root {
-    --ink:#13201d; --muted:#5b6b67; --deep:#0b3d35; --deeper:#072a24; --accent:#0e6b58;
-    --mint:#9fe0cf; --soft:#e7f2ef; --bg:#f6f8f7; --rule:#d7e0dd; --up:#7ee0b8;
-    --mono: "SF Mono", Menlo, Consolas, monospace;
-  }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--ink);
-         font:17px/1.6 "Avenir Next","Segoe UI",system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
-  a { color:var(--accent); text-underline-offset:.18em; }
-  :focus-visible { outline:3px solid var(--mint); outline-offset:2px; border-radius:4px; }
-  .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+@font-face{font-family:"IBM Plex Sans";src:url(assets/fonts/ibm-plex-sans-latin.woff2) format("woff2");font-weight:100 700;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(assets/fonts/ibm-plex-mono-latin-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(assets/fonts/ibm-plex-mono-latin-500.woff2) format("woff2");font-weight:500 700;font-display:swap}
+:root{
+  --bg:#07090d; --panel:#0e1218; --panel2:#121821; --line:#1c2430; --line2:#273142;
+  --tx:#e6ebf2; --mu:#a9b3c1; --dim:#8591a2;
+  --up:#2bd48c; --upbg:rgba(43,212,140,.12); --dn:#ff5f6d; --dnbg:rgba(255,95,109,.12);
+  --amb:#f2b544; --ambbg:rgba(242,181,68,.12); --acc:#2bd48c; --accbg:rgba(43,212,140,.1);
+  --link:#9fe8c6; --ring:rgba(43,212,140,.22);
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r:10px;
+}
+*{box-sizing:border-box}
+html{background:var(--bg);color:var(--tx);font:15px/1.55 var(--sans);font-variant-numeric:tabular-nums;font-feature-settings:"tnum";-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;min-height:100vh;background:
+  radial-gradient(1200px 500px at 15% -10%,rgba(43,212,140,.05),transparent 60%),
+  radial-gradient(900px 500px at 100% 0,rgba(255,255,255,.025),transparent 60%),var(--bg)}
+a{color:var(--link);text-decoration:none;text-underline-offset:3px}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--up);outline-offset:2px;border-radius:4px;box-shadow:0 0 0 5px var(--ring)}
+::selection{background:rgba(43,212,140,.3)}
+h1,h2,h3,p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.mono,.num{font-family:var(--mono)}
+.num{font-variant-numeric:tabular-nums}
+.up{color:var(--up)} .dn{color:var(--dn)} .amb{color:var(--amb)} .mu{color:var(--mu)}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--up);color:#000;padding:8px 12px;border-radius:6px;z-index:99}
+.skip:focus{left:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-  /* ---------- Hero ---------- */
-  .hero { background:radial-gradient(1200px 500px at 80% -10%, #12554a 0%, var(--deep) 45%, var(--deeper) 100%);
-          color:#fff; padding:64px 0 72px; }
-  .hero .wrap { display:grid; grid-template-columns:1.1fr .9fr; gap:48px; align-items:center; }
-  .who { display:flex; gap:18px; align-items:center; margin-bottom:20px; }
-  .who img { width:72px; height:72px; border-radius:50%; border:3px solid rgba(159,224,207,.4); }
-  .who p { margin:0; color:#cfe5df; font-size:15px; }
-  .hero h1 { margin:0; font-size:clamp(40px,6vw,64px); line-height:1; letter-spacing:-.03em; }
-  .hero .role { margin:14px 0 28px; font-size:clamp(19px,2.2vw,23px); color:var(--mint); font-weight:600; line-height:1.35; }
-  .links { display:flex; flex-wrap:wrap; gap:10px; }
-  .btn { display:inline-flex; padding:10px 18px; border-radius:999px; font-size:15px; font-weight:600;
-         text-decoration:none; color:#fff; border:1.5px solid rgba(255,255,255,.35); }
-  .btn:hover { background:rgba(255,255,255,.1); }
-  .btn.primary { background:var(--mint); color:var(--deeper); border-color:var(--mint); }
+/* ---------- App bar ---------- */
+.bar{position:sticky;top:0;z-index:20;background:rgba(7,9,13,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar-in{display:flex;align-items:center;gap:16px;height:48px;padding:0 16px;max-width:1560px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font:600 13px var(--mono);letter-spacing:.04em;color:var(--tx)}
+.brand:hover{text-decoration:none}
+.mark{width:26px;height:26px;border-radius:7px;display:grid;place-items:center;background:var(--up);color:#04110b;font:700 11px var(--mono)}
+.brand small{color:var(--dim);font-weight:500}
+.nav{display:flex;gap:2px;margin-left:8px}
+.nav a{font:500 12.5px var(--mono);color:var(--mu);padding:6px 10px;border-radius:6px;letter-spacing:.02em}
+.nav a:hover,.nav a.on{color:var(--tx);background:var(--panel2);text-decoration:none}
+.bar-r{margin-left:auto;display:flex;align-items:center;gap:14px;font:500 12px var(--mono);color:var(--mu)}
+.live{display:inline-flex;align-items:center;gap:7px;padding:3px 9px;border-radius:99px;background:var(--upbg);color:var(--up);font-weight:600;letter-spacing:.06em;font-size:11px}
+.bar::after{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:linear-gradient(90deg,transparent,var(--up));transform-origin:left;transform:scaleX(0);opacity:0}
+html.boot .bar::after{opacity:1;animation:boot .5s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes boot{to{transform:scaleX(1);opacity:0}}
+html.boot .live{background:var(--ambbg);color:var(--amb)} html.boot .live i{background:var(--amb)}
+.live{transition:background .3s,color .3s}
+.live i{width:6px;height:6px;border-radius:50%;background:var(--up);box-shadow:0 0 0 0 rgba(43,212,140,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 6px rgba(43,212,140,0)}100%{box-shadow:0 0 0 0 rgba(43,212,140,0)}}
 
-  /* The trade confirmation */
-  .ticket { background:#fff; color:var(--ink); border-radius:16px; padding:22px 24px 18px;
-            box-shadow:0 24px 60px rgba(0,0,0,.35); font-family:var(--mono); font-size:13.5px; position:relative; }
-  .ticket::before, .ticket::after { content:""; position:absolute; left:-9px; top:96px; width:18px; height:18px;
-            border-radius:50%; background:var(--deep); }
-  .ticket::after { left:auto; right:-9px; }
-  .ticket header { display:flex; justify-content:space-between; align-items:center; padding-bottom:14px;
-            border-bottom:1.5px dashed var(--rule); margin-bottom:12px; }
-  .ticket header b { font-size:12px; letter-spacing:.16em; color:var(--muted); font-weight:600; }
-  .status { display:inline-flex; align-items:center; gap:7px; font-size:12px; color:var(--accent); font-weight:700; }
-  .status i { width:8px; height:8px; border-radius:50%; background:#1fbf8f; box-shadow:0 0 0 4px rgba(31,191,143,.18); }
-  .ticket dl { display:grid; grid-template-columns:auto 1fr; gap:9px 18px; margin:0; }
-  .ticket dt { color:var(--muted); text-transform:uppercase; font-size:11.5px; letter-spacing:.08em; padding-top:1px; }
-  .ticket dd { margin:0; font-weight:600; }
-  .ticket footer { margin-top:14px; padding-top:12px; border-top:1.5px dashed var(--rule);
-            display:flex; justify-content:space-between; color:var(--muted); font-size:11.5px; }
+/* ---------- Ticker ---------- */
+.tick{border-bottom:1px solid var(--line);background:var(--panel);overflow:hidden;white-space:nowrap;font:500 12.5px var(--mono)}
+.tick ul{display:inline-flex;gap:0;animation:tape 48s linear infinite;padding:0}
+.tick:hover ul,.tick:focus-within ul{animation-play-state:paused}
+.tick li{display:inline-flex;gap:8px;align-items:baseline;padding:8px 24px;transition:background .3s;border-right:1px solid var(--line)}
+.tick b{color:var(--mu);font-weight:500;letter-spacing:.05em;font-size:11px}
+.tick .v{color:var(--tx)}
+@keyframes tape{to{transform:translateX(-50%)}}
 
-  /* ---------- Ticker ---------- */
-  .ticker { background:var(--deeper); color:#d9efe8; border-top:1px solid rgba(255,255,255,.08);
-            overflow:hidden; font-family:var(--mono); font-size:14px; }
-  .ticker ul { display:flex; gap:44px; margin:0; padding:12px 24px; list-style:none; white-space:nowrap;
-            width:max-content; }
-  .ticker li b { color:#fff; margin-right:8px; }
-  .ticker .up { color:var(--up); }
-  @media (prefers-reduced-motion: no-preference) {
-    .ticker ul { animation:tick 38s linear infinite; }
-    .ticker:hover ul { animation-play-state:paused; }
-  }
-  @keyframes tick { to { transform:translateX(-50%); } }
+/* ---------- Layout ---------- */
+main{max-width:1480px;margin:0 auto;padding:16px 16px 40px;display:grid;gap:14px;
+  grid-template-columns:repeat(3,minmax(0,1fr)) 340px;
+  grid-template-areas:
+   "hero hero hero hero"
+   "cases cases cases ticket"
+   "chart chart chart ticket"
+   "how how how ticket"
+   "game game game ticket"
+   "exp exp exp exp"
+   "inst edu off off";}
+.p-hero{grid-area:hero} .p-inst{grid-area:inst;display:flex;flex-direction:column} .p-chart{grid-area:chart}
+.p-ticket{grid-area:ticket;align-self:start;position:sticky;top:62px;border-color:var(--line2)}
+.p-how{grid-area:how;display:flex;flex-direction:column} .p-game{grid-area:game} .p-exp{grid-area:exp}
+.p-side{display:contents} .p-edu{grid-area:edu} .p-off{grid-area:off}
 
-  /* ---------- Sections ---------- */
-  main section { padding:64px 0 0; }
-  .kicker { font-size:13px; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); font-weight:700; margin:0 0 8px; }
-  h2 { margin:0 0 28px; font-size:clamp(28px,3.4vw,38px); letter-spacing:-.02em; line-height:1.15; }
-  .lead { font-size:20px; max-width:44em; margin:0; color:#24332f; }
+.panel.rv{opacity:0;transform:translateY(8px)}
+.panel.rv.in{opacity:1;transform:none;transition:opacity .45s ease-out,transform .45s cubic-bezier(.2,.7,.2,1)}
+.panel{background:linear-gradient(180deg,var(--panel2),var(--panel) 80px);border:1px solid var(--line);border-radius:var(--r);min-width:0;position:relative}
+.ph{display:flex;align-items:center;gap:12px;min-height:44px;padding:8px 16px;border-bottom:1px solid var(--line);font:600 12.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+.ph h2{font:inherit;color:var(--tx)}
+.ph .tag{margin-left:auto;font-weight:500;letter-spacing:.04em;text-transform:none;color:var(--dim)}
+.pb{padding:16px}
 
-  /* Case studies */
-  .cases { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
-  .case { background:#fff; border:1px solid #e3ebe8; border-radius:18px; padding:26px 24px; display:flex; flex-direction:column; }
-  .case .big { font-family:var(--mono); font-size:30px; font-weight:700; color:var(--accent); letter-spacing:-.02em; line-height:1.1; }
-  .case .big small { display:block; font-family:inherit; font-size:12.5px; color:var(--muted); font-weight:500; letter-spacing:0; margin-top:6px; }
-  .case h3 { margin:18px 0 10px; font-size:19px; line-height:1.3; }
-  .case p { margin:0 0 10px; font-size:15.5px; color:#33433f; }
-  .case .tags { margin-top:auto; padding-top:10px; display:flex; flex-wrap:wrap; gap:6px; }
-  .tag { background:var(--soft); color:var(--deep); border-radius:999px; padding:3px 11px; font-size:13px; }
+/* ---------- Hero / instrument header ---------- */
+.p-hero{display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center;padding:20px 24px}
+.ava{width:76px;height:76px;border-radius:14px;object-fit:cover;border:1px solid var(--line2);display:block}
+.sym{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font:500 12px var(--mono);color:var(--mu);margin-bottom:4px}
+.sym .pair{color:var(--tx);font-weight:600;letter-spacing:.06em;background:var(--panel);border:1px solid var(--line2);padding:2px 8px;border-radius:5px}
+.p-hero h1{font:700 clamp(26px,3.2vw,38px)/1.1 var(--sans);letter-spacing:-.02em}
+.role{font:500 15px var(--sans);color:var(--up);margin-top:4px}
+.pitch{color:var(--mu);margin-top:8px;max-width:72ch;font-size:14.5px}
+.cta{display:flex;flex-direction:column;gap:8px;align-items:stretch;min-width:210px}
+.stats{display:flex;gap:18px;justify-content:flex-end;margin-bottom:6px}
+.stats div{text-align:right}
+.stats b{display:block;font:600 18px var(--mono);font-variant-numeric:tabular-nums}
+.stats div{padding:2px 6px;margin:-2px -6px;border-radius:6px;cursor:default}
+.stats div:hover,.tick li:hover{animation:flash .7s ease-out}
+.card .pnl:hover{animation:flash .7s ease-out;border-radius:6px}
+@keyframes flash{0%{background:rgba(43,212,140,.22)}100%{background:transparent}}
+.stats span{font:500 12px var(--mono);color:var(--dim);letter-spacing:.06em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;border-radius:8px;font:600 13px var(--mono);letter-spacing:.03em;border:1px solid var(--line2);background:var(--panel);color:var(--tx);cursor:pointer;transition:background .15s,border-color .15s,transform .1s}
+.btn:hover{text-decoration:none;border-color:#3a475b;background:#161d27}
+.btn:active{transform:translateY(1px)}
+.btn.buy{background:var(--up);border-color:var(--up);color:#03140c}
+.btn.buy:hover{background:#3ee39b}
+.btn-row{display:flex;gap:8px}
+.btn-row .btn{flex:1}
+.links{display:flex;gap:14px;justify-content:flex-end;font:500 12px var(--mono)}
 
-  /* Timeline */
-  .timeline { list-style:none; margin:0; padding:0; border-left:2px solid var(--rule); }
-  .timeline > li { position:relative; padding:0 0 28px 28px; }
-  .timeline > li::before { content:""; position:absolute; left:-8px; top:6px; width:14px; height:14px; border-radius:50%;
-            background:var(--bg); border:2px solid var(--accent); }
-  .timeline > li.now::before { background:var(--accent); }
-  .t-head { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; align-items:baseline; }
-  .t-head h3 { margin:0; font-size:19px; }
-  .t-head h3 span { font-weight:500; color:var(--muted); font-size:16px; }
-  .when { font-family:var(--mono); font-size:13px; color:var(--muted); white-space:nowrap; }
-  .timeline ul { margin:8px 0 0; padding-left:18px; color:#33433f; font-size:15.5px; }
-  .timeline ul li { margin-bottom:5px; }
-  .timeline details { margin-top:8px; font-size:15.5px; color:#33433f; }
-  .timeline summary { cursor:pointer; color:var(--accent); font-weight:600; }
+/* ---------- Positions (tools) ---------- */
+.pos-sum{display:flex;gap:8px;padding:12px 16px 4px}
+.pill{font:600 12px var(--mono);letter-spacing:.06em;padding:3px 8px;border-radius:5px;text-transform:uppercase;white-space:nowrap}
+.pill.o{background:var(--upbg);color:var(--up)} .pill.c{background:#1a212c;color:var(--mu)}
+.pill.w{background:var(--ambbg);color:var(--amb)} .pill.f{background:#1a212c;color:var(--tx)}
+.pill.f::before,.pill.w::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--up);margin-right:6px;vertical-align:1px}
+.pill.w::before{background:var(--amb)}
+.tbl{width:100%;border-collapse:collapse;font:13px var(--mono)}
+.tbl th{font:500 12px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--dim);text-align:left;padding:8px 16px;border-bottom:1px solid var(--line)}
+.tbl td{padding:8px 16px;border-bottom:1px solid var(--line);vertical-align:middle}
+.tbl tr:last-child td{border-bottom:0}
+.tbl tbody tr{transition:background .15s,box-shadow .15s}
+.tbl tbody tr:hover{background:rgba(255,255,255,.025);box-shadow:inset 2px 0 0 var(--line2)}
+.tool{display:block;font-weight:600;color:var(--tx)}
+.yrs{display:block;color:var(--mu);font-size:12.5px}
+.pos-t td:last-child,.pos-t th:last-child{text-align:right}
+.spark{display:grid;grid-template-columns:repeat(12,1fr);gap:2px;height:8px;min-width:72px}
+.spark i{background:#1a212c;border-radius:2px}
+.spark i.on{background:var(--up)}
+.spark i.past{background:#4a5568}
+.now{padding:12px 16px;margin-top:auto;border-top:1px solid var(--line);font-size:12.5px;color:var(--mu)}
+.now h3{font:600 12px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--dim);margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips li{font:500 12.5px var(--mono);padding:3px 7px;border-radius:5px;background:var(--panel);border:1px solid var(--line);color:var(--tx)}
+.now p{margin-top:9px;font-size:12px;font-style:italic}
 
-  /* Skills */
-  .skillgrid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; }
-  .skill { background:#fff; border:1px solid #e3ebe8; border-radius:16px; padding:18px 20px; }
-  .skill h3 { margin:0 0 10px; font-size:15px; }
-  .skill ul { display:flex; flex-wrap:wrap; gap:6px; list-style:none; margin:0; padding:0; }
+/* ---------- Chart ---------- */
+.p-chart{display:flex;flex-direction:column}
+.p-chart .read{margin-top:auto}
+.p-chart .ph .tf{margin-left:auto;display:flex;gap:2px;text-transform:none;letter-spacing:0}
+.tf button{font:500 12.5px var(--mono);background:none;border:1px solid transparent;color:var(--mu);padding:3px 7px;border-radius:5px;cursor:pointer}
+.tf button:hover{color:var(--tx);background:var(--panel)}
+.tf button[aria-pressed="true"]{color:var(--tx);background:var(--panel);border-color:var(--line2)}
+.quote{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;padding:12px 16px 0}
+.quote .big{font:600 28px var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.quote .chg{font:600 13px var(--mono)}
+.quote .lbl{font:500 12px var(--mono);color:var(--mu)}
+.chart{position:relative;padding:4px 8px 0}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart .grid line{stroke:var(--line);stroke-width:1}
+.chart .ax text{fill:var(--dim);font:12px var(--mono)}
+.chart .area{fill:url(#fill)}
+.chart .line{fill:none;stroke:var(--up);stroke-width:2;stroke-linejoin:round}
+.chart .proj{fill:none;stroke:var(--amb);stroke-width:1.6;stroke-dasharray:4 4}
+.flag line{stroke:var(--line2);stroke-dasharray:2 3}
+.flag circle{fill:var(--bg);stroke:var(--up);stroke-width:2;transition:r .15s}
+.flag text{fill:var(--mu);font:600 10px var(--mono)}
+.flag.next circle{stroke:var(--amb)}
+.flag.on circle{fill:var(--up);r:6}
+.flag.next.on circle{fill:var(--amb)}
+.flag.on text{fill:var(--tx)}
+.flag{outline:none;cursor:pointer}
+.flag:focus-visible circle{stroke:var(--tx);stroke-width:3}
+.flag:focus-visible text{fill:var(--tx);text-decoration:underline}
+.flag .hz{fill:transparent;stroke:none}
+.flag.on line{stroke:var(--mu)}
+.xh{pointer-events:none;opacity:0;transition:opacity .12s}
+.xh circle{fill:var(--up);stroke:var(--bg);stroke-width:2}
+.xh line{stroke:var(--mu);stroke-dasharray:3 3}
+.xh rect{fill:var(--panel2);stroke:var(--line2)}
+.xh text{fill:var(--tx);font:500 12px var(--mono)}
+.chart.hover .xh{opacity:1}
+.read{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:6px 16px 16px;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--panel);min-height:96px}
+.read .k{font:600 12px var(--mono);color:var(--up);white-space:nowrap}
+.read h3{font:600 15px var(--sans)}
+.read p{grid-column:2;color:var(--mu);font-size:14px}
+.read.next .k{color:var(--amb)}
+.read.swap>*{animation:fadeup .28s cubic-bezier(.2,.7,.2,1) both}
+.read.swap h3{animation-delay:.03s}.read.swap p{animation-delay:.06s}
+@keyframes fadeup{from{opacity:0;transform:translateY(4px)}}
+.chart-hint{display:none}
 
-  .two { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
-  .card { background:#fff; border:1px solid #e3ebe8; border-radius:16px; padding:22px 24px; }
-  .card h3 { margin:0 0 4px; font-size:17px; }
-  .card p { margin:0 0 14px; color:#33433f; font-size:15.5px; }
+/* ---------- Order ticket ---------- */
+.side{display:grid;grid-template-columns:1fr 1fr;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:3px;margin-bottom:12px}
+.side label{position:relative;text-align:center;font:600 12px var(--mono);letter-spacing:.05em;padding:8px;border-radius:6px;cursor:pointer;color:var(--mu)}
+.side input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.side label:has(input:checked){background:var(--upbg);color:var(--up)}
+.side label:has(input:focus-visible){outline:2px solid var(--up);box-shadow:0 0 0 5px var(--ring)}
+.fld{display:block;margin-bottom:10px}
+.fld span{display:block;font:500 12px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--dim);margin-bottom:5px}
+.fld input,.fld select,.fld textarea{width:100%;background:var(--bg);border:1px solid var(--line2);border-radius:7px;color:var(--tx);font:14px var(--sans);padding:9px 11px}
+.fld textarea{min-height:70px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--up);box-shadow:0 0 0 4px var(--ring)}
+.sumry{display:flex;justify-content:space-between;font:12px var(--mono);color:var(--mu);padding:8px 0;border-top:1px dashed var(--line2);margin-top:4px}
+.sumry b{color:var(--tx);font-weight:500}
+.ticket-ft{margin-top:10px;display:grid;gap:8px}
+.ticket-ft .btn{width:100%}
+.ticket-note{font:12.5px var(--mono);color:var(--dim);text-align:center}
+.nojs-mail{display:none}
+html:not(.js) .ticket-form{display:none}
+html:not(.js) .nojs-mail{display:block}
 
-  /* Footer: how it is built */
-  .built { margin-top:72px; background:var(--deeper); color:#cfe5df; padding:40px 0 48px; font-size:15px; }
-  .built .wrap { display:grid; grid-template-columns:1fr auto; gap:24px; align-items:end; }
-  .built h2 { color:#fff; font-size:22px; margin:0 0 10px; }
-  .built ul { display:flex; flex-wrap:wrap; gap:8px; list-style:none; padding:0; margin:0; font-family:var(--mono); font-size:13px; }
-  .built ul li { border:1px solid rgba(255,255,255,.18); border-radius:999px; padding:4px 12px; }
-  .built a { color:var(--mint); }
+/* ---------- Account summary ---------- */
+.kv{display:grid;grid-template-columns:auto 1fr;font-size:13.5px}
+.kv dt,.kv dd{margin:0;padding:8px 16px;border-bottom:1px solid var(--line)}
+.kv dt{font:500 12px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--dim);padding-top:11px}
+.kv dd{color:var(--tx)}
+.kv dt:nth-last-of-type(1),.kv dd:last-child{border-bottom:0}
+.about{padding:12px 16px;color:var(--mu);font-size:13.5px;border-top:1px solid var(--line)}
 
-  /* Scroll reveal: modern CSS only where supported, static elsewhere */
-  @supports (animation-timeline: view()) {
-    @media (prefers-reduced-motion: no-preference) {
-      .reveal { animation:rise linear both; animation-timeline:view(); animation-range:entry 0% cover 22%; }
-      @keyframes rise { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:none; } }
-    }
-  }
+/* ---------- Work (positions with P&L) ---------- */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.card{padding:16px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.card:last-child{border-right:0}
+.card .k{font:500 12px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--dim)}
+.card .pnl{font:600 26px/1.1 var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.card .pnl small{display:block;font:500 12px var(--mono);color:var(--mu);margin-top:3px;letter-spacing:0}
+.card h3{font:600 15px/1.35 var(--sans);margin-top:4px}
+.card p{color:var(--mu);font-size:13.5px}
+.card .chips{margin-top:auto;padding-top:6px}
 
+/* ---------- Case studies ---------- */
+.p-cases{grid-area:cases}
+.cs{display:grid;grid-template-columns:repeat(3,1fr)}
+.cs article{padding:16px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.cs article:last-child{border-right:0}
+.cs-hd{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.cs-hd .k{font:500 12px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--dim)}
+.cs-hd .r{font:600 13px var(--mono);color:var(--up);white-space:nowrap}
+.cs h3{font:600 16px/1.35 var(--sans)}
+.cs dl{margin:0;display:grid;grid-template-columns:96px 1fr;border-top:1px solid var(--line)}
+.cs dt,.cs dd{margin:0;padding:8px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.cs dt{font:500 12px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--dim);padding-top:10px}
+.cs dd{color:var(--mu)}
+.cs dd b{color:var(--tx);font-weight:600}
+.soon{display:inline-flex;align-items:center;gap:6px;font:500 12px var(--mono);color:var(--amb);letter-spacing:.03em}
+.soon::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--amb)}
+.cs .chips{margin:0}
+/* ---------- How I work ---------- */
+.how{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);flex:1;grid-auto-rows:1fr}
+.how li{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:14px 16px;border-bottom:1px solid var(--line);border-right:1px solid var(--line)}
+.how li:nth-child(2n){border-right:0}
+.how .n{font:600 12px var(--mono);color:var(--up);padding-top:2px;font-variant-numeric:tabular-nums}
+.how h3{font:600 14.5px/1.35 var(--sans)}
+.how p{grid-column:2;color:var(--mu);font-size:13.5px}
+.how li.w .n{color:var(--amb)}
+.how-ft{margin-top:auto;padding:12px 16px;font-size:13px;color:var(--mu)}
+/* ---------- Instruments ---------- */
+.inst{padding:12px 16px;font-size:13px;color:var(--mu)}
+.inst .chips{margin-bottom:10px}
+.inst p{font-size:12.5px}
+.cs-ft{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font:500 12.5px var(--mono);color:var(--dim)}
 
-  .changes { list-style:none; margin:0; padding:0; }
-  .changes li { display:grid; grid-template-columns:120px 1fr; gap:24px; padding:18px 0; border-top:1px solid var(--rule); }
-  .changes .v { font-family:var(--mono); font-size:14px; color:var(--accent); font-weight:700; padding-top:3px; }
-  .changes h3 { margin:0 0 4px; font-size:19px; }
-  .changes h3 em { font-style:normal; font-family:var(--mono); font-size:12px; font-weight:600; color:#8a5a00;
-         background:#fdf1d8; border-radius:999px; padding:2px 9px; margin-left:8px; vertical-align:2px; }
-  .changes p { margin:0; color:#33433f; font-size:16px; max-width:46em; }
-  .changes .next .v { color:#8a5a00; }
-  .nowtools { font-family:var(--mono); font-size:15px; line-height:1.9; margin:0; color:var(--deep); }
-  .note { color:var(--muted); font-size:15px; margin:8px 0 0; }
-  .ticket footer a { color:var(--accent); text-decoration:none; }
-  @media (max-width:820px) { .changes li { grid-template-columns:1fr; gap:4px; } }
-  @media (max-width:820px) {
-    .hero .wrap { grid-template-columns:1fr; gap:36px; }
-    .cases { grid-template-columns:1fr; }
-    .two { grid-template-columns:1fr; }
-    .built .wrap { grid-template-columns:1fr; }
-  }
+/* ---------- Blotter ---------- */
+.blot-wrap{overflow-x:auto}
+.blot td{vertical-align:top}
+.blot .t{color:var(--mu);white-space:nowrap}
+.blot .ref{color:var(--up);white-space:nowrap}
+.blot .d{font-family:var(--sans);font-size:14px;color:var(--mu);min-width:280px}
+.blot .d b{display:block;color:var(--tx);font-weight:600;margin-bottom:2px}
+.blot tr.sel{background:var(--accbg);box-shadow:inset 2px 0 0 var(--up)}
+.blot tr.sel .t{color:var(--tx)}
+.blot-intro{padding:12px 16px 0;color:var(--mu);font-size:13.5px}
+.blot-intro b{color:var(--tx);font-weight:600}
 
+/* ---------- Game ---------- */
+.g-top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:10px}
+.g-size{font:600 30px/1 var(--mono);font-variant-numeric:tabular-nums}
+.g-size small{font-size:13px;color:var(--mu);margin-left:4px}
+.g-tgt{font:500 12.5px var(--mono);color:var(--mu);text-align:right}
+.g-time{font:600 18px var(--mono);color:var(--amb)}
+.g-bar{height:6px;background:var(--panel);border-radius:3px;position:relative;margin-bottom:12px;overflow:hidden}
+.g-bar i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,var(--up),var(--amb));border-radius:3px;transition:width .3s}
+.g-bar::after{content:"";position:absolute;left:51.4%;top:-2px;bottom:-2px;width:2px;background:var(--tx);opacity:.6}
+.g-book{display:grid;gap:3px;margin-bottom:10px}
+.g-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;position:relative;width:100%;text-align:left;font:500 12.5px var(--mono);color:var(--tx);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 10px;cursor:pointer;overflow:hidden;transition:border-color .15s}
+.g-row::before{content:"";position:absolute;inset:0 auto 0 0;width:calc(var(--s,0) / 4.6 * 100%);background:var(--dnbg);transition:width .35s}
+.g-row>*{position:relative}
+.g-row:hover:not(:disabled){border-color:var(--line2)}
+.g-row[aria-expanded="true"]{border-color:var(--up)}
+.g-row:disabled{cursor:default;color:var(--mu)}
+.g-row.done{color:var(--up)}
+.g-row.done::before{background:var(--upbg)}
+.g-row.fail{border-color:var(--dn);animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}
+.g-opts{display:grid;gap:6px;margin-bottom:8px}
+.g-opts p{font-size:13px;color:var(--mu)}
+.g-opts button{font:500 13px var(--sans);text-align:left;padding:9px 12px;border-radius:7px;border:1px solid var(--line2);background:var(--panel2);color:var(--tx);cursor:pointer}
+.g-opts button:hover{border-color:var(--up)}
+.g-log{font:12.5px var(--mono);color:var(--mu);min-height:20px;margin-bottom:10px}
+.g-log.good{color:var(--up)} .g-log.bad{color:var(--dn)}
+.g-end{padding:10px 12px;border-radius:8px;background:var(--panel);border:1px solid var(--line2);font-size:13.5px;color:var(--mu);margin-bottom:10px}
+.g-end strong{color:var(--tx)}
+.g-fine{font:12.5px var(--mono);color:var(--dim);margin-top:8px}
+.g-intro{font-size:13.5px;color:var(--mu);margin-bottom:12px}
+html:not(.js) .g-live{display:none}
 
+/* ---------- Experience ---------- */
+.exp td{vertical-align:top}
+.exp .co{font-family:var(--sans);font-weight:600;font-size:14.5px;color:var(--tx)}
+.exp .rl{display:block;font-family:var(--sans);font-size:13px;color:var(--mu);font-weight:400}
+.exp .when{white-space:nowrap;color:var(--mu)}
+.exp ul{font-family:var(--sans);font-size:13.5px;color:var(--mu);display:grid;gap:4px}
+.exp li{padding-left:14px;position:relative}
+.exp li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:1px;background:var(--dim)}
+.exp details{margin-top:6px;font-family:var(--sans)}
+.exp summary{font:500 12px var(--mono);color:var(--link);cursor:pointer;list-style:none}
+.exp summary::-webkit-details-marker{display:none}
+.exp summary::before{content:"+ "}
+.exp details[open] summary::before{content:"− "}
+.exp details ul{margin-top:6px}
 
-  .edu { list-style:none; margin:0; padding:0; }
-  .edu li { display:grid; grid-template-columns:120px 1fr; gap:24px; padding:16px 0; border-top:1px solid var(--rule); }
-  .edu .v { font-family:var(--mono); font-size:14px; color:var(--accent); font-weight:700; padding-top:3px; }
-  .edu h3 { margin:0 0 4px; font-size:19px; }
-  .edu h3 em { font-style:normal; color:var(--accent); }
-  .edu p { margin:0; color:#33433f; font-size:16px; }
-  .beyond { margin-top:72px; padding:64px 0 72px; background:var(--soft);
-            background-image:radial-gradient(circle at 1px 1px, rgba(14,107,88,.12) 1px, transparent 0); background-size:22px 22px; }
-  .beyond h2 { margin-bottom:28px; }
-  .bgrid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
-  .bcard { background:#fff; border-radius:18px; padding:26px 24px; border:1px solid #d6ebe4; position:relative; overflow:hidden; }
-  .bcard::before { content:""; position:absolute; left:0; top:0; right:0; height:4px; background:linear-gradient(90deg,var(--accent),var(--mint)); }
-  .bcard .big { font-family:var(--mono); font-size:30px; font-weight:700; color:var(--accent); line-height:1.1; }
-  .bcard h3 { margin:14px 0 8px; font-size:18px; }
-  .bcard p { margin:0; color:#33433f; font-size:15.5px; }
-  .beyond + .built { margin-top:0; }
-  @media (max-width:820px) { .bgrid { grid-template-columns:1fr; } .edu li { grid-template-columns:1fr; gap:4px; } }
-  /* ---------- Motion (all CSS; off under prefers-reduced-motion) ---------- */
-  .hero { position:relative; overflow:hidden; }
-  .hero .wrap { position:relative; z-index:1; }
-  .aurora { position:absolute; inset:0; pointer-events:none; }
-  .aurora i { position:absolute; width:520px; height:520px; border-radius:50%; filter:blur(70px); opacity:.45; }
-  .aurora i:nth-child(1) { background:#1f8a72; left:-120px; top:-160px; }
-  .aurora i:nth-child(2) { background:#0f5f80; right:-140px; top:40px; opacity:.3; }
-  .aurora i:nth-child(3) { background:#7ad3b8; left:40%; bottom:-320px; opacity:.18; }
-  .hero::after { content:""; position:absolute; inset:0; pointer-events:none;
-     background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
-     background-size:44px 44px; mask-image:radial-gradient(ellipse at 70% 40%,#000 10%,transparent 70%); }
-  .ring { display:inline-grid; place-items:center; width:80px; height:80px; border-radius:50%; position:relative; flex:none; }
-  .ring::before { content:""; position:absolute; inset:0; border-radius:50%;
-     background:conic-gradient(from 0deg,var(--mint),transparent 40%,var(--mint) 70%,transparent); }
-  .ring img { position:relative; border:3px solid var(--deep) !important; }
-  .progress { position:fixed; top:0; left:0; right:0; height:3px; background:var(--mint); transform-origin:0 50%;
-     transform:scaleX(0); z-index:10; display:none; }
-  .case { transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
-  .case:hover { transform:translateY(-4px); box-shadow:0 16px 40px rgba(11,61,53,.12); border-color:#bfe3d7; }
-  .changes { position:relative; }
+/* ---------- Side panels ---------- */
+.edu li{padding:12px 16px;border-bottom:1px solid var(--line)}
+.edu li:last-child{border-bottom:0}
+.edu .y{font:500 12.5px var(--mono);color:var(--dim)}
+.edu h3{font:600 14px/1.35 var(--sans);margin:2px 0}
+.edu p{font-size:13px;color:var(--mu)}
+.off li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.off li:last-child{border-bottom:0}
+.off b{font:600 17px var(--mono);color:var(--tx)}
+.off h3{font:600 13.5px var(--sans)}
+.off p{font-size:13px;color:var(--mu)}
 
-  @media (prefers-reduced-motion: no-preference) {
-    .in { animation:inup .8s cubic-bezier(.2,.7,.2,1) both; animation-delay:var(--d,0s); }
-    @keyframes inup { from { opacity:0; transform:translateY(18px); filter:blur(4px); } to { opacity:1; transform:none; filter:none; } }
-    .ticket dl > * { animation:print .45s ease-out both; }
-    .ticket dl > :nth-child(1), .ticket dl > :nth-child(2) { animation-delay:0.90s; }
-    .ticket dl > :nth-child(3), .ticket dl > :nth-child(4) { animation-delay:1.02s; }
-    .ticket dl > :nth-child(5), .ticket dl > :nth-child(6) { animation-delay:1.14s; }
-    .ticket dl > :nth-child(7), .ticket dl > :nth-child(8) { animation-delay:1.26s; }
-    .ticket dl > :nth-child(9), .ticket dl > :nth-child(10) { animation-delay:1.38s; }
-    .ticket dl > :nth-child(11), .ticket dl > :nth-child(12) { animation-delay:1.50s; }
-    @keyframes print { from { opacity:0; transform:translateX(-8px); } to { opacity:1; transform:none; } }
-    .status i { animation:pulse 2s ease-in-out infinite; }
-    @keyframes pulse { 50% { box-shadow:0 0 0 8px rgba(31,191,143,0); } }
-    .aurora i { animation:drift 18s ease-in-out infinite alternate; }
-    .aurora i:nth-child(2) { animation-duration:23s; animation-direction:alternate-reverse; }
-    .aurora i:nth-child(3) { animation-duration:27s; }
-    @keyframes drift { to { transform:translate(120px,60px) scale(1.15); } }
-    .ring::before { animation:spin 9s linear infinite; }
-    @keyframes spin { to { transform:rotate(1turn); } }
-    .timeline > li.now::before { animation:pulse2 2.4s ease-in-out infinite; }
-    @keyframes pulse2 { 0%,100% { box-shadow:0 0 0 0 rgba(14,107,88,.35); } 50% { box-shadow:0 0 0 7px rgba(14,107,88,0); } }
-  }
+/* ---------- Status bar ---------- */
+.status{border-top:1px solid var(--line);background:var(--panel);font:12.5px var(--mono);color:var(--dim)}
+.status-in{max-width:1560px;margin:0 auto;padding:10px 18px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.status-in span::before{content:"●";color:var(--up);margin-right:6px;font-size:8px;vertical-align:2px}
+.status-in .r{margin-left:auto}
+.status-in .r::before{display:none}
 
-  @supports (animation-timeline: scroll()) {
-    @media (prefers-reduced-motion: no-preference) {
-      .progress { display:block; animation:grow linear both; animation-timeline:scroll(root); }
-      @keyframes grow { to { transform:scaleX(1); } }
-      /* the changelog draws its own spine as you scroll through it */
-      .changes::before { content:""; position:absolute; left:-18px; top:0; bottom:0; width:2px; background:var(--accent);
-         transform-origin:top; animation:grow-y linear both; animation-timeline:view(); animation-range:entry 40% exit 60%; }
-      @keyframes grow-y { from { transform:scaleY(0); } to { transform:scaleY(1); } }
-      .changes .v { animation:light linear both; animation-timeline:view(); animation-range:entry 30% cover 45%; }
-      @keyframes light { from { opacity:.25; letter-spacing:.2em; } to { opacity:1; letter-spacing:0; } }
-      .hero h1 { animation:inup .8s cubic-bezier(.2,.7,.2,1) .15s both, recede linear both;
-         animation-timeline:auto, scroll(root); animation-range:normal, 0 420px; }
-      @keyframes recede { to { opacity:.35; transform:translateY(40px) scale(.97); } }
-    }
-  }
-
-  /* numbers count up when the card scrolls in */
-  @property --n { syntax:'<integer>'; inherits:false; initial-value:0; }
-  @supports (animation-timeline: view()) {
-    @media (prefers-reduced-motion: no-preference) {
-      .count { font-size:0; }
-      .count::after { font-size:30px; counter-reset:n var(--n); content:counter(n);
-         animation:count linear both; animation-timeline:view(); animation-range:entry 20% cover 40%; }
-      @keyframes count { from { --n:0; } to { --n:var(--to); } }
-    }
-  }
-  @media (max-width:820px) { .changes::before { display:none; } }
-
-  /* Tools come and go */
-  .tools { margin:8px 0 22px; }
-  .trow { display:grid; grid-template-columns:130px repeat(12, 1fr); align-items:center; gap:0 3px; height:28px; }
-  .trow b { font-size:14px; font-weight:600; }
-  .seg { height:10px; border-radius:6px; background:var(--accent); opacity:.85; }
-  .seg.now { background:linear-gradient(90deg,var(--accent),var(--mint)); opacity:1; }
-  .yrs { display:grid; grid-template-columns:130px repeat(12, 1fr); gap:0 3px; font:12px var(--mono); color:var(--muted); margin-top:6px; }
-  .yrs span:first-child { grid-column:2; }
-  html[data-era="v1"] .seg { background:#62f5a5 !important; }
-  html[data-era="v2"] .seg { background:#337ab7; border-radius:2px; }
-  html[data-era="v4"] .seg { background:#42b883; }
-  html[data-era="v5"] .seg { background:#58c4dc; }
-  @media (max-width:640px) { .trow, .yrs { grid-template-columns:86px repeat(12, 1fr); } .trow b { font-size:12px; } .yrs { font-size:9px; } }
-  /* ====================================================================
-     ERA DIAL. The same page, rebuilt the way I would have built it then.
-     html[data-era] is set by the script; without JS the dial is hidden
-     and the page is v7 (now).
-     ==================================================================== */
-  .eras, #play { display:none; }
-  .js .eras { display:flex; }
-  .js #play { display:block; }
-  .eras { position:fixed; z-index:20; left:0; right:0; margin:0 auto; width:fit-content; bottom:18px;
-    align-items:center; gap:6px; flex-wrap:wrap; justify-content:center; max-width:calc(100vw - 24px);
-    background:rgba(7,42,36,.92); color:#cfe5df; border:1px solid rgba(159,224,207,.25);
-    border-radius:20px; padding:6px 8px 6px 16px; box-shadow:0 12px 40px rgba(0,0,0,.3);
-    backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
-    font:600 13px/1 "SF Mono",Menlo,Consolas,monospace; text-shadow:none; }
-  .eras .lbl { margin-right:4px; letter-spacing:.04em; }
-  .eras button { font:inherit; color:#cfe5df; background:transparent; border:0; border-radius:14px;
-    padding:6px 10px; cursor:pointer; display:grid; justify-items:center; gap:3px; min-width:58px; }
-  .eras button b { font-size:13px; }
-  .eras button small { font:500 10px/1 "Avenir Next","Segoe UI",system-ui,sans-serif; opacity:.75; letter-spacing:.02em; }
-  .eras button:hover { background:rgba(255,255,255,.1); }
-  .eras button[aria-pressed="true"] { background:#9fe0cf; color:#072a24; }
-  .eras .note { flex-basis:100%; margin:0; padding:2px 8px 4px; font-weight:500; font-size:12px;
-    color:#9fe0cf; text-align:center; }
-  .eras .note:empty { display:none; }
-  .eras.open { border-radius:24px; }
-  @media (max-width:560px) { .eras { bottom:10px; padding:5px; gap:2px; } .eras .lbl { display:none; } .eras button { padding:6px 6px; min-width:0; } .eras .note { font-size:11px; } }
-  body { padding-bottom:84px; }
-  .tabbar { display:none; }
-
-  /* ---- v1 · 2015 · electronics: an oscilloscope ---- */
-  html[data-era="v1"] body { background:#02140c; color:#62f5a5; font-family:var(--mono); font-size:15px;
-    background-image:linear-gradient(rgba(98,245,165,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(98,245,165,.07) 1px,transparent 1px);
-    background-size:40px 40px; }
-  html[data-era="v1"] body::after { content:""; position:fixed; inset:0; pointer-events:none; z-index:15;
-    background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px); }
-  html[data-era="v1"] body :not(.eras):not(.eras *):not(.device):not(.device *):not(.shell):not(.shell *):not(.glare):not(.statusbar):not(.statusbar *):not(.boot):not(.boot *):not(.urlbar):not(.urlbar *):not(img) { color:#62f5a5; background-color:transparent;
-    background-image:none; border-color:rgba(98,245,165,.35); box-shadow:none; font-family:var(--mono);
-    text-shadow:0 0 6px rgba(98,245,165,.45); }
-  html[data-era="v1"] .aurora, html[data-era="v1"] .hero::after, html[data-era="v1"] .ring::before,
-  html[data-era="v1"] .bcard::before, html[data-era="v1"] .ticket::before, html[data-era="v1"] .ticket::after { display:none; }
-  html[data-era="v1"] .hero { background:none; border-bottom:1px dashed rgba(98,245,165,.4); }
-  html[data-era="v1"] .ticket, html[data-era="v1"] .case, html[data-era="v1"] .bcard, html[data-era="v1"] .game { border:1px solid rgba(98,245,165,.5); border-radius:0; }
-  html[data-era="v1"] .ring img { filter:grayscale(1) sepia(1) hue-rotate(80deg) saturate(3) brightness(.85); border-color:#62f5a5 !important; }
-  html[data-era="v1"] .btn, html[data-era="v1"] .tag { border:1px solid #62f5a5; border-radius:0; }
-  html[data-era="v1"] h1::before { content:"> "; }
-  html[data-era="v1"] .h1, html[data-era="v1"] h1 { animation:none; }
-  html[data-era="v1"] .timeline { border-left-color:rgba(98,245,165,.5); }
-  html[data-era="v1"] .timeline > li::before { border-radius:0; border-color:#62f5a5; background:#02140c; }
-  html[data-era="v1"] .gblock { background:rgba(98,245,165,.08) !important; }
-
-  /* ---- v2 · 2017 · into the web: Bootstrap 3, the way everyone built it ---- */
-  html[data-era="v2"] body { background:#fff; color:#333; font:14px/1.42857 "Helvetica Neue",Helvetica,Arial,sans-serif; }
-  html[data-era="v2"] .aurora, html[data-era="v2"] .hero::after, html[data-era="v2"] .ring::before,
-  html[data-era="v2"] .bcard::before, html[data-era="v2"] .ticket::before, html[data-era="v2"] .ticket::after { display:none; }
-  html[data-era="v2"] .hero { background:#222; border-bottom:1px solid #080808; padding:40px 0; }
-  html[data-era="v2"] .hero h1 { font-weight:500; font-size:36px; letter-spacing:0; }
-  html[data-era="v2"] .hero .role { color:#9d9d9d; font-weight:400; font-size:16px; }
-  html[data-era="v2"] .who p { color:#9d9d9d; }
-  html[data-era="v2"] .ring img { border-radius:4px; border:4px solid #fff !important; }
-  html[data-era="v2"] .btn { border-radius:4px; font-size:14px; font-weight:400; padding:6px 12px; color:#333; border:1px solid #ccc;
-    background-image:linear-gradient(#fff,#e0e0e0); text-shadow:0 1px 0 #fff; }
-  html[data-era="v2"] .btn.primary { color:#fff; border-color:#245580; background-image:linear-gradient(#337ab7,#265a88); text-shadow:0 -1px 0 rgba(0,0,0,.2); }
-  html[data-era="v2"] a { color:#337ab7; }
-  html[data-era="v2"] .ticket { font-family:inherit; border-radius:4px; box-shadow:0 1px 1px rgba(0,0,0,.05); border:1px solid #ddd; padding:0; overflow:hidden; }
-  html[data-era="v2"] .ticket header { background:#f5f5f5; padding:10px 15px; margin:0; border-bottom:1px solid #ddd; }
-  html[data-era="v2"] .ticket dl, html[data-era="v2"] .ticket footer { padding:10px 15px; margin:0; }
-  html[data-era="v2"] .ticker { background:#f5f5f5; color:#333; border-bottom:1px solid #ddd; font-family:inherit; }
-  html[data-era="v2"] .ticker li b { color:#333; }
-  html[data-era="v2"] .ticker .up { color:#3c763d; }
-  html[data-era="v2"] h2 { font-weight:500; font-size:30px; letter-spacing:0; padding-bottom:9px; border-bottom:1px solid #eee; }
-  html[data-era="v2"] .kicker { color:#777; letter-spacing:0; text-transform:none; font-weight:400; font-size:13px; }
-  html[data-era="v2"] .kicker::before { content:"Home / "; color:#337ab7; }
-  html[data-era="v2"] .lead { font-size:18px; font-weight:300; }
-  html[data-era="v2"] .case, html[data-era="v2"] .bcard, html[data-era="v2"] .game { border-radius:4px; border:1px solid #ddd; box-shadow:0 1px 1px rgba(0,0,0,.05); background:#fff; }
-  html[data-era="v2"] .case .big, html[data-era="v2"] .bcard .big { font-family:inherit; color:#337ab7; font-weight:500; }
-  html[data-era="v2"] .tag { background:#5bc0de; color:#fff; border-radius:.25em; font-weight:700; font-size:11px; padding:3px 7px; }
-  html[data-era="v2"] .changes .v, html[data-era="v2"] .edu .v, html[data-era="v2"] .when, html[data-era="v2"] .nowtools { font-family:inherit; color:#777; }
-  html[data-era="v2"] .timeline { border-left:0; }
-  html[data-era="v2"] .timeline > li::before { border-radius:0; width:8px; height:8px; left:6px; top:9px; background:#337ab7; border:0; }
-  html[data-era="v2"] .beyond { background:#eee; background-image:none; }
-  html[data-era="v2"] .built { background:#f5f5f5; color:#777; border-top:1px solid #ddd; }
-  html[data-era="v2"] .built h2 { color:#333; border:0; }
-  html[data-era="v2"] .built ul { font-family:inherit; }
-  html[data-era="v2"] .built ul li { border-color:#ddd; border-radius:4px; }
-  html[data-era="v2"] .built a { color:#337ab7; }
-  html[data-era="v2"] .gblock { border-radius:4px !important; }
-
-  /* ---- v4 · 2020 · Vue: every block is a component ---- */
-  html[data-era="v4"] body { font-family:Avenir,Helvetica,Arial,sans-serif; color:#2c3e50; background:#fff; }
-  html[data-era="v4"] .aurora, html[data-era="v4"] .hero::after { display:none; }
-  html[data-era="v4"] .hero { background:#35495e; }
-  html[data-era="v4"] .hero .role, html[data-era="v4"] .ring::before { color:#42b883; }
-  html[data-era="v4"] .ring::before { background:conic-gradient(#42b883,#35495e,#42b883); }
-  html[data-era="v4"] .btn.primary { background:#42b883; border-color:#42b883; color:#fff; }
-  html[data-era="v4"] .kicker, html[data-era="v4"] .changes .v, html[data-era="v4"] .edu .v, html[data-era="v4"] .case .big,
-  html[data-era="v4"] .bcard .big, html[data-era="v4"] strong.m, html[data-era="v4"] a { color:#42b883; }
-  html[data-era="v4"] .ticker { background:#2c3e50; }
-  html[data-era="v4"] .ticker .up { color:#42b883; }
-  html[data-era="v4"] .tag { background:#e9f7f1; color:#2c3e50; }
-  html[data-era="v4"] .bcard::before { background:#42b883; }
-  html[data-era="v4"] .beyond { background:#f3f8f6; }
-  html[data-era="v4"] .built { background:#2c3e50; }
-  html[data-era="v4"] [data-c] { position:relative; outline:1.5px dashed rgba(66,184,131,.55); outline-offset:6px; }
-  html[data-era="v4"] [data-c]::after { content:"<" attr(data-c) " />"; position:absolute; top:-17px; left:10px; z-index:2;
-    font:600 11px/1 "SF Mono",Menlo,monospace; color:#fff; background:#42b883; padding:3px 6px; border-radius:3px; }
-  html[data-era="v4"] .timeline > li::before { border-color:#42b883; }
-  html[data-era="v4"] .timeline > li.now::before { background:#42b883; }
-
-  /* ---- v5 · 2022 · React and TypeScript ---- */
-  html[data-era="v5"] body { background:#23272f; color:#f6f7f9; }
-  html[data-era="v5"] .aurora i { background:#58c4dc; opacity:.18; }
-  html[data-era="v5"] .hero { background:#16181d; }
-  html[data-era="v5"] .hero .role { color:#58c4dc; }
-  html[data-era="v5"] .ring::before { background:conic-gradient(#58c4dc,transparent 40%,#58c4dc 70%,transparent); }
-  html[data-era="v5"] .btn.primary { background:#58c4dc; border-color:#58c4dc; color:#16181d; }
-  html[data-era="v5"] .ticket, html[data-era="v5"] .case, html[data-era="v5"] .bcard, html[data-era="v5"] .game { background:#2b303a; color:#f6f7f9; border-color:#343a46; }
-  html[data-era="v5"] .ticket dt, html[data-era="v5"] .ticket footer, html[data-era="v5"] .ticket header b { color:#99a1b3; }
-  html[data-era="v5"] .ticket::before, html[data-era="v5"] .ticket::after { background:#16181d; }
-  html[data-era="v5"] .lead, html[data-era="v5"] .case p, html[data-era="v5"] .bcard p, html[data-era="v5"] .changes p,
-  html[data-era="v5"] .edu p, html[data-era="v5"] .timeline ul, html[data-era="v5"] .timeline details { color:#c8ccd4; }
-  html[data-era="v5"] .kicker, html[data-era="v5"] .changes .v, html[data-era="v5"] .edu .v, html[data-era="v5"] .case .big,
-  html[data-era="v5"] .bcard .big, html[data-era="v5"] strong.m, html[data-era="v5"] a, html[data-era="v5"] .nowtools { color:#58c4dc; }
-  html[data-era="v5"] .kicker::before { content:"// "; opacity:.6; }
-  html[data-era="v5"] main h2::after, html[data-era="v5"] .beyond h2::after { content:": ReactNode"; font:500 15px "SF Mono",Menlo,monospace; color:#99a1b3; margin-left:10px; vertical-align:4px; }
-  html[data-era="v5"] .tag { background:#343a46; color:#d4f2f9; }
-  html[data-era="v5"] .changes li, html[data-era="v5"] .edu li { border-color:#343a46; }
-  html[data-era="v5"] .timeline { border-left-color:#343a46; }
-  html[data-era="v5"] .timeline > li::before { background:#23272f; border-color:#58c4dc; }
-  html[data-era="v5"] .timeline > li.now::before { background:#58c4dc; }
-  html[data-era="v5"] .beyond { background:#1b1e24; background-image:none; }
-  html[data-era="v5"] .bcard::before { background:#58c4dc; }
-  html[data-era="v5"] .built, html[data-era="v5"] .ticker { background:#16181d; }
-
-  /* ---- v6 · 2024 to 2026 · mobile: the page becomes the app ---- */
-  /* ---- Devices: each era is shown on the machine I used then ----
-     JS sets html[data-dev]. Frames only on screens big enough to hold them;
-     on phones and small tablets the era keeps its styles and drops the frame. */
-  .device, .urlbar, .statusbar, .shell, .glare, .appbar, .island { display:none; }
-  @media (min-width:900px) and (min-height:600px) {
-    html[data-dev] { overflow:hidden; background:#cdd6d3;
-      background-image:radial-gradient(circle at 1px 1px, rgba(11,61,53,.14) 1px, transparent 0); background-size:20px 20px; }
-    html[data-dev] body { --top:22px; width:var(--dw); height:var(--dh); margin:var(--top) auto 0; padding-bottom:0;
-      overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:rgba(0,0,0,.3) transparent; }
-    html[data-dev] .progress { display:none; }
-    html[data-dev] .hero h1 { animation:inup .8s cubic-bezier(.2,.7,.2,1) both; }
-    html[data-dev] .device { display:block; position:fixed; z-index:1; left:50%; transform:translateX(-50%); width:var(--dw);
-      top:calc(var(--top) + var(--dh) - var(--chin)); pointer-events:none; }
-    .device .chin { height:var(--chin); display:flex; align-items:center; justify-content:space-between; padding:0 34px;
-      font:600 11px/1 "SF Mono",Menlo,monospace; letter-spacing:.14em; }
-    .device .led { display:inline-flex; align-items:center; gap:8px; }
-    .device .led::after { content:""; width:8px; height:8px; border-radius:50%; background:#2bd47f; box-shadow:0 0 8px #2bd47f; }
-    .device .cam { position:absolute; left:50%; transform:translateX(-50%); top:calc(var(--chin) - var(--dh) + 6px);
-      width:7px; height:7px; border-radius:50%; background:#2a2f33; box-shadow:inset 0 0 0 2px #111; display:none; }
-    html[data-dev="laptop17"] .urlbar, html[data-dev="monitor"] .urlbar, html[data-dev="laptop22"] .urlbar { display:flex; position:sticky; top:0; z-index:6; align-items:center; gap:7px; height:36px; padding:0 14px;
-      background:#e8e8e8; border-bottom:1px solid #cfcfcf; font:12px/1 "SF Mono",Menlo,monospace; color:#555; }
-    .urlbar i { width:10px; height:10px; border-radius:50%; background:#ff5f57; }
-    .urlbar i:nth-child(2) { background:#febc2e; } .urlbar i:nth-child(3) { background:#28c840; margin-right:10px; }
-    .urlbar span { flex:1; max-width:420px; background:#fff; border-radius:6px; padding:6px 10px; }
-    .urlbar span::before { content:"🔒︎ "; opacity:.5; }
+.tabs{display:none}
+@media (max-width:900px){.bar-r .clk-l{display:none}}
+/* ---------- Restructure: six panels, one order ---------- */
+.bar-hire{height:30px;padding:0 14px;font-size:12px}
+.p-hero{grid-template-columns:auto 1fr auto}
+.build{grid-column:1/-1;margin:4px 0 0;padding-top:14px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px 18px;font-size:13.5px}
+.build dt,.build dd{margin:0}
+.build dt{grid-row:1;font:500 12px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--dim)}
+.build dd{grid-row:2;color:var(--tx)}
+.build .bh{color:var(--up)}
+.cs h3{font-size:17px}
+.read{display:none}
+.blot-intro{padding:14px 16px 0;font-size:14.5px;max-width:90ch}
+main .p-ticket{position:sticky}
+.how li{align-content:start}
+.p-game .g-fine{align-self:start;margin-top:0}
+.eras-link{padding:2px 16px 12px;font:500 12.5px var(--mono)}
+.blot-wrap{border-top:1px solid var(--line)}
+.how{grid-template-columns:repeat(3,1fr)}
+.how li:nth-child(2n){border-right:1px solid var(--line)} .how li:nth-child(3n){border-right:0}
+.how li:nth-last-child(-n+3){border-bottom:0}
+.p-game .pb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:6px 28px;align-items:start}
+.p-game .g-live{grid-column:2;grid-row:1/3}
+.p-game .g-intro{font-size:14.5px}
+.p-exp,.p-inst,.p-edu,.p-off{background:var(--panel)}
 
 
-    html[data-era="v2"] .urlbar span::after { content:"localhost/cv.php"; }
-    html[data-era="v4"] .urlbar span::after { content:"localhost:8080"; }
-    html[data-era="v5"] .urlbar span::after { content:"localhost:5173"; }
-        html[data-dev="monitor"] .device .lbl::after { content:"DL · 27"; }
-    /* 2015: a CRT monitor. The shell sits behind the screen (z-index -1, body paints over it),
-       the glare sits in front of the content, the stand hangs below. */
-    html[data-dev="crt"] body { --top:56px; --chin:-74px; --dh:min(calc(100dvh - 56px - 74px - 56px - 104px), 800px);
-      --dw:min(calc(100vw - 140px), calc(var(--dh) * 1.3), 1080px);
-      border:12px solid #0b0c0b; border-radius:34px / 40px;
-      box-shadow:inset 0 0 0 2px #000, inset 0 0 80px 10px rgba(0,0,0,.85); scrollbar-color:#2a5c43 transparent; }
-    html[data-dev="crt"] body::after { display:none; }
-    html[data-dev="crt"] .device .chin, html[data-dev="crt"] .device .cam { display:none; }
-    html[data-dev="crt"] .shell { display:block; position:fixed; z-index:-1; left:50%; transform:translateX(-50%);
-      top:calc(var(--top) - 34px); width:calc(var(--dw) + 76px); height:calc(var(--dh) + 34px + 74px);
-      border-radius:26px 26px 34px 34px;
-      background:linear-gradient(165deg,#efe9da 0%,#ddd5c1 38%,#cfc6ae 70%,#bdb399 100%);
-      box-shadow:inset 3px 3px 0 rgba(255,255,255,.65), inset -4px -6px 0 rgba(0,0,0,.13), inset 0 -18px 30px rgba(0,0,0,.08),
-        0 3px 0 #a99f86, 0 40px 80px rgba(0,0,0,.35); }
-    html[data-dev="crt"] .shell::before { content:""; position:absolute; left:20px; right:20px; top:20px; height:calc(var(--dh) + 28px);
-      border-radius:32px / 38px; background:linear-gradient(170deg,#b8ae96,#e4dcc9);
-      box-shadow:inset 0 3px 8px rgba(0,0,0,.35), 0 1px 0 rgba(255,255,255,.6); }
-    html[data-dev="crt"] .shell::after { content:""; position:absolute; left:50%; bottom:20px; transform:translateX(-50%); width:180px; height:22px;
-      background:repeating-linear-gradient(90deg, rgba(0,0,0,.28) 0 3px, transparent 3px 9px); border-radius:3px; opacity:.6; }
-    .shell > * { display:none; }
-    html[data-dev="crt"] .shell > * { display:block; }
-    html[data-dev="crt"] .shell .knobs { display:flex; }
-    .shell .plate { position:absolute; left:42px; bottom:24px; font:700 12px/1 "Avenir Next",system-ui,sans-serif; letter-spacing:.2em;
-      color:#8e846d; text-shadow:0 1px 0 rgba(255,255,255,.7); }
-    .shell .plate small { display:block; font-weight:500; font-size:9px; letter-spacing:.16em; margin-top:4px; }
-    .shell .knobs { position:absolute; right:150px; bottom:22px; display:flex; gap:12px; }
-    .shell .knobs i { width:18px; height:18px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#f4efe3,#b4aa92 70%);
-      box-shadow:0 1px 2px rgba(0,0,0,.35), inset 0 -1px 0 rgba(0,0,0,.15); }
-    .shell .pwr { position:absolute; right:42px; bottom:18px; width:56px; height:26px; border-radius:6px;
-      background:linear-gradient(#e6dfcd,#c3b99f); box-shadow:inset 0 1px 0 rgba(255,255,255,.7), 0 1px 2px rgba(0,0,0,.35); }
-    .shell .pwr i { position:absolute; right:-14px; top:9px; width:7px; height:7px; border-radius:50%; background:#3dff8a;
-      box-shadow:0 0 6px #3dff8a, 0 0 12px rgba(61,255,138,.6); }
-    html[data-dev="crt"] .glare { display:block; position:fixed; z-index:8; pointer-events:none; left:50%; transform:translateX(-50%);
-      top:calc(var(--top) + 12px); width:calc(var(--dw) - 24px); height:calc(var(--dh) - 24px); border-radius:24px / 30px;
-      background:radial-gradient(120% 70% at 22% 8%, rgba(255,255,255,.10), transparent 45%),
-                 radial-gradient(140% 120% at 50% 50%, transparent 60%, rgba(0,0,0,.35) 100%); }
-    html[data-dev="crt"] .statusbar { display:flex; position:sticky; bottom:0; z-index:6; justify-content:space-between; padding:8px 24px;
-      background:#62f5a5; font:700 12px/1 "SF Mono",Menlo,monospace; letter-spacing:.08em; }
-    html[data-dev="crt"] .statusbar * { color:#02140c !important; text-shadow:none !important; }
-
-    /* shared: the lid/edge behind the screen, glass reflection, desk shadow */
-    html[data-dev="laptop17"] .shell, html[data-dev="monitor"] .shell, html[data-dev="laptop22"] .shell, html[data-dev="phone"] .shell {
-      display:block; position:fixed; z-index:-1; left:50%; transform:translateX(-50%);
-      top:calc(var(--top) - var(--rim)); width:calc(var(--dw) + 2 * var(--rim)); height:calc(var(--dh) + var(--rim) + var(--rimb, 0px)); }
-    html[data-dev="laptop17"] .glare, html[data-dev="monitor"] .glare, html[data-dev="laptop22"] .glare {
-      display:block; position:fixed; z-index:8; pointer-events:none; left:50%; transform:translateX(-50%);
-      top:var(--top); width:var(--dw); height:calc(var(--dh) - var(--chin)); border-radius:inherit;
-      background:linear-gradient(118deg, rgba(255,255,255,.075) 0%, rgba(255,255,255,.025) 34%, transparent 34.3%); }
-    .device .led { display:none !important; }
-
-
-    /* stands: the wrapper is unclipped and carries the desk shadow; ::before is the neck or deck, ::after the foot or notch */
-    .device .stand { position:relative; margin:0 auto; filter:drop-shadow(0 16px 14px rgba(0,0,0,.22)); }
-    .device .stand::before, .device .stand::after { content:""; position:absolute; left:50%; transform:translateX(-50%); }
-    html[data-dev="crt"] .device .stand { width:380px; height:58px; }
-    html[data-dev="crt"] .device .stand::before { top:0; width:200px; height:38px;
-      background:linear-gradient(90deg,#a99f86,#ddd5c1 45%,#c7bea6 70%,#9f957b); clip-path:polygon(14% 0,86% 0,100% 100%,0 100%); }
-    html[data-dev="crt"] .device .stand::after { top:36px; width:380px; height:22px; border-radius:50% / 60% 60% 40% 40%;
-      background:linear-gradient(#e4ddca,#b3a990); }
-    html[data-dev="laptop17"] .device .stand { width:calc(var(--dw) + 240px); height:34px; left:0; margin-left:-120px; }
-    html[data-dev="laptop17"] .device .stand::before { top:0; width:100%;  height:34px;
-      background:linear-gradient(#9d9ea1 0, #9d9ea1 3px, #f4f5f7 4px, #dfe0e3 50%, #b6b7ba 82%, #8e8f92 100%);
-      clip-path:polygon(4.5% 0, 95.5% 0, 100% 62%, 99.6% 100%, .4% 100%, 0 62%); }
-    html[data-dev="laptop17"] .device .stand::after { top:4px; width:150px; height:9px; border-radius:0 0 10px 10px; background:linear-gradient(#a8a9ac,#cfd0d3); }
-    html[data-dev="monitor"] .device .stand { width:340px; height:92px; margin-top:3px; }
-    html[data-dev="monitor"] .device .stand::before { top:0; width:96px; height:76px;
-      background:linear-gradient(90deg,#1d1e21 0%,#4a4d52 30%,#5c6066 50%,#3f4247 70%,#1d1e21 100%); clip-path:polygon(14% 0,86% 0,100% 100%,0 100%); }
-    html[data-dev="monitor"] .device .stand::after { top:74px; width:340px; height:17px; border-radius:12px 12px 6px 6px;
-      background:linear-gradient(#61656b 0,#383b3f 30%,#1d1f22 100%); }
-    html[data-dev="laptop22"] .device .stand { width:calc(var(--dw) + 170px); height:20px; left:0; margin-left:-85px; }
-    html[data-dev="laptop22"] .device .stand::before { top:0; width:100%; height:20px;
-      background:linear-gradient(#1c1d20 0, #1c1d20 3px, #8d9098 4px, #62656c 45%, #393b40 100%);
-      clip-path:polygon(3% 0, 97% 0, 100% 55%, 99.5% 100%, .5% 100%, 0 55%); }
-    html[data-dev="laptop22"] .device .stand::after { top:3px; width:130px; height:6px; border-radius:0 0 8px 8px; background:linear-gradient(#45474d,#6a6d74); }
-
-    /* 2017: a thick silver laptop */
-    html[data-dev="laptop17"] body { --chin:22px; --rim:7px; --dh:min(calc(100dvh - 30px - 34px - 112px), 800px);
-      --dw:min(calc(100vw - 260px), calc(var(--dh) * 1.6), 1280px); --top:30px;
-      border:20px solid #0e0e10; border-bottom-width:var(--chin); border-radius:16px 16px 0 0;
-      box-shadow:inset 0 0 0 1px #000; }
-    html[data-dev="laptop17"] .shell { border-radius:24px 24px 4px 4px;
-      background:linear-gradient(180deg,#f2f3f5 0%,#d9dadd 40%,#c4c5c8 100%);
-      box-shadow:inset 0 1px 0 #fff, inset 0 -1px 0 rgba(0,0,0,.2), 0 0 0 1px #a3a4a7, 0 24px 60px rgba(0,0,0,.25); }
-    html[data-dev="laptop17"] .device .cam { display:block; top:calc(var(--chin) - var(--dh) + 7px); }
-
-    /* 2020: a desktop monitor on a stand */
-    html[data-dev="monitor"] body { --chin:30px; --rim:3px; --rimb:3px; --top:26px; --dh:min(calc(100dvh - 26px - 92px - 112px), 820px);
-      --dw:min(calc(100vw - 140px), calc(var(--dh) * 1.7), 1400px);
-      border:13px solid #0b0b0c; border-bottom-width:var(--chin); border-radius:10px; box-shadow:inset 0 0 0 1px #000; }
-    html[data-dev="monitor"] .shell { border-radius:13px; background:linear-gradient(180deg,#3a3c40,#1b1c1f 30%,#121315);
-      box-shadow:inset 0 1px 0 rgba(255,255,255,.18), 0 28px 60px rgba(0,0,0,.3); }
-    html[data-dev="monitor"] .device .chin { justify-content:center; color:#4d5257; text-shadow:0 1px 0 rgba(255,255,255,.06); }
-    html[data-dev="monitor"] .device .led { display:inline-flex !important; position:absolute; right:22px; }
-    html[data-dev="monitor"] .device .led::after { width:5px; height:5px; background:#e8f3ff; box-shadow:0 0 6px #bcdcff; }
-
-    /* 2022: a slim space-grey laptop */
-    html[data-dev="laptop22"] body { --chin:14px; --rim:4px; --top:30px; --dh:min(calc(100dvh - 30px - 22px - 112px), 840px);
-      --dw:min(calc(100vw - 220px), calc(var(--dh) * 1.6), 1440px);
-      border:11px solid #050506; border-bottom-width:var(--chin); border-radius:16px 16px 0 0; box-shadow:inset 0 0 0 1px #000; }
-    html[data-dev="laptop22"] .shell { border-radius:20px 20px 3px 3px;
-      background:linear-gradient(180deg,#6d7078,#45474e 40%,#33353a);
-      box-shadow:inset 0 1px 0 rgba(255,255,255,.25), 0 0 0 1px #24262a, 0 26px 60px rgba(0,0,0,.35); }
-    html[data-dev="laptop22"] .device .cam { display:block; top:calc(var(--chin) - var(--dh) + 3px); width:5px; height:5px; }
-    html[data-dev="laptop22"] .urlbar { background:#202124; border-color:#2e3036; color:#9aa0a6; }
-    html[data-dev="laptop22"] .urlbar span { background:#2e3036; }
-
-    /* 2025: a phone, titanium frame, side buttons, camera island, home indicator */
-    html[data-dev="phone"] body { --chin:11px; --rim:3px; --rimb:3px; --top:30px; --dh:min(calc(100dvh - 30px - 112px), 860px); --dw:400px;
-      border:11px solid #060707; border-radius:52px; scrollbar-width:none; font-size:15px; }
-    html[data-dev="phone"] .shell { border-radius:55px;
-      background:linear-gradient(90deg,#5d6267 0%,#c8cdd1 9%,#8b9095 22%,#a7acb0 50%,#8b9095 78%,#c8cdd1 91%,#5d6267 100%);
-      box-shadow:0 0 0 1px #3d4145, 0 30px 70px rgba(11,61,53,.35); }
-    html[data-dev="phone"] .shell::before { content:""; position:absolute; left:-4px; top:150px; width:4px; height:120px; border-radius:3px 0 0 3px;
-      background:linear-gradient(#80858a,#5d6267); box-shadow:0 -40px 0 0 transparent; }
-    html[data-dev="phone"] .shell::after { content:""; position:absolute; right:-4px; top:190px; width:4px; height:90px; border-radius:0 3px 3px 0;
-      background:linear-gradient(#80858a,#5d6267); }
-    html[data-dev="phone"] .island { display:block; position:fixed; z-index:12; left:50%; transform:translateX(-50%);
-      top:calc(var(--top) + 21px); width:100px; height:30px; border-radius:20px; background:#000; }
-    html[data-dev="phone"] .appbar { height:auto; padding:46px 16px 10px; }
-    html[data-dev="phone"] .tabbar::after { content:""; position:absolute; left:50%; bottom:6px; transform:translateX(-50%);
-      width:124px; height:5px; border-radius:3px; background:#111; }
-    html[data-dev="phone"] .tabbar { padding-bottom:20px; }
-    html[data-dev="phone"] body::-webkit-scrollbar { display:none; }
-    html[data-dev="phone"] .built { padding-bottom:28px; }
-    html[data-dev="phone"] .hero::before { content:none; }
-    html[data-dev="phone"][data-era] .tabbar { position:sticky; }
-    html[data-dev="phone"][data-era] body { padding-bottom:0; }
-    html[data-dev="phone"][data-era] .eras { bottom:18px; }
-  }
-  @media (prefers-reduced-motion: no-preference) {
-    html.booting[data-dev] body > :not(.eras):not(.agent-toast):not(.device):not(.shell):not(.glare):not(.island) { animation:boot .7s ease both; }
-    html.booting[data-dev="crt"] body > :not(.eras):not(.agent-toast):not(.device):not(.shell):not(.glare):not(.island) { animation:crt 1s ease both; }
-    @keyframes boot { from { opacity:0; filter:blur(6px) brightness(1.5); } to { opacity:1; filter:none; } }
-    @keyframes crt { 0% { clip-path:inset(50% 0 50% 0); filter:brightness(4); } 30% { clip-path:inset(49.5% 0 49.5% 0); filter:brightness(4); }
-      65% { clip-path:inset(0 0 0 0); filter:brightness(1.8); } 100% { clip-path:inset(0 0 0 0); filter:none; } }
-    html.booting[data-dev] .device .led::after, html.booting .shell .pwr i { animation:led .9s steps(2) 2; }
-    @keyframes led { 50% { opacity:.2; } }
-  }
-  html[data-era="v6"] .hero .wrap, html[data-era="v6"] .cases, html[data-era="v6"] .bgrid,
-  html[data-era="v6"] .built .wrap { grid-template-columns:1fr; }
-  html[data-era="v6"] .changes li, html[data-era="v6"] .edu li { grid-template-columns:1fr; gap:4px; }
-  html[data-era="v6"] .changes::before { display:none; }
-  html[data-era="v6"] .wrap { padding:0 18px; }
-  html[data-era="v6"] h1 { font-size:40px; }
-  html[data-era="v6"] h2 { font-size:27px; }
-  html[data-era="v6"] .lead { font-size:17px; }
-  html[data-era="v6"] .gmap .gblock { min-width:84px; }
-  html[data-era="v6"] .tabbar { position:sticky; bottom:0; margin-top:-1px; z-index:5; justify-content:space-around;
-    background:rgba(255,255,255,.94); backdrop-filter:blur(8px); border-top:1px solid #dfe7e4; padding:10px 0 14px; }
-  html[data-era="v6"] .tabbar a { text-decoration:none; color:var(--muted); font-size:12px; font-weight:600; display:grid; justify-items:center; gap:3px; }
-  html[data-era="v6"] .tabbar a { padding:4px 10px; border-radius:12px; }
-  html[data-era="v6"] .tabbar a:first-child { color:var(--accent); background:var(--soft); }
-
-
-  /* ---- 2025: the page becomes an app, on any screen ---- */
-  html[data-era="v6"] body { background:#f2f3f5; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,system-ui,sans-serif; color:#111; }
-  html[data-era="v6"] .appbar { display:flex; position:sticky; top:0; z-index:9; align-items:center; justify-content:space-between;
-    height:52px; padding:0 16px; background:rgba(242,243,245,.85); backdrop-filter:saturate(1.6) blur(14px); -webkit-backdrop-filter:saturate(1.6) blur(14px);
-    border-bottom:.5px solid rgba(0,0,0,.12); font-weight:600; font-size:17px; }
-  .appbar img { width:30px; height:30px; border-radius:50%; object-fit:cover; }
-  .appbar a { color:var(--accent); font-size:15px; font-weight:600; text-decoration:none; }
-  html[data-era="v6"] .aurora, html[data-era="v6"] .hero::after, html[data-era="v6"] .ring::before,
-  html[data-era="v6"] .ticket::before, html[data-era="v6"] .ticket::after { display:none; }
-  html[data-era="v6"] .hero { background:#f2f3f5; color:#111; padding:20px 0 8px; }
-  html[data-era="v6"] .hero .wrap { grid-template-columns:1fr; gap:22px; }
-  html[data-era="v6"] .who { flex-direction:column; text-align:center; gap:10px; margin-bottom:6px; }
-  html[data-era="v6"] .who p { color:#6b7280; font-size:14px; }
-  html[data-era="v6"] .ring { width:104px; height:104px; }
-  html[data-era="v6"] .ring img { width:96px !important; height:96px !important; border:0 !important; }
-  html[data-era="v6"] .hero h1 { text-align:center; font-size:30px; color:#111; letter-spacing:-.01em; }
-  html[data-era="v6"] .hero h1::before { content:none; }
-  html[data-era="v6"] .hero .role { text-align:center; color:#4b5563; font-size:15px; font-weight:400; margin:8px 0 18px; }
-  html[data-era="v6"] .links { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
-  html[data-era="v6"] .links .btn { justify-content:center; border-radius:12px; border:0; background:#fff; color:var(--accent);
-    font-size:14px; padding:12px 6px; box-shadow:0 1px 2px rgba(0,0,0,.06); }
-  html[data-era="v6"] .links .btn.primary { grid-column:1 / -1; background:var(--accent); color:#fff; font-size:16px; padding:14px; }
-  html[data-era="v6"] .links .btn[href*="teialoom"] { display:none; }
-  html[data-era="v6"] .ticket { font-family:inherit; border-radius:14px; box-shadow:none; padding:4px 16px; }
-  html[data-era="v6"] .ticket header { border:0; padding:12px 0 6px; margin:0; }
-  html[data-era="v6"] .ticket header b { font-size:13px; letter-spacing:.04em; }
-  html[data-era="v6"] .ticket dl { grid-template-columns:auto 1fr; gap:0; }
-  html[data-era="v6"] .ticket dt, html[data-era="v6"] .ticket dd { padding:11px 0; border-top:.5px solid #e5e7eb; }
-  html[data-era="v6"] .ticket dt { font-size:15px; text-transform:none; letter-spacing:0; color:#111; }
-  html[data-era="v6"] .ticket dd { text-align:right; color:#6b7280; font-weight:400; font-size:15px; }
-  html[data-era="v6"] .ticket footer { border-top:.5px solid #e5e7eb; padding:12px 0; margin:0; font-size:14px; }
-  html[data-era="v6"] .ticker { background:transparent; border:0; font-family:inherit; }
-  html[data-era="v6"] .ticker ul { animation:none !important; width:auto; overflow-x:auto; scroll-snap-type:x mandatory; gap:10px; padding:8px 16px 4px;
-    scrollbar-width:none; }
-  html[data-era="v6"] .ticker li[aria-hidden] { display:none; }
-  html[data-era="v6"] .ticker li { scroll-snap-align:start; background:#fff; color:#111; border-radius:14px; padding:12px 14px;
-    font:600 15px/1.3 inherit; font-family:inherit; display:grid; min-width:150px; white-space:normal; box-shadow:0 1px 2px rgba(0,0,0,.05); }
-  html[data-era="v6"] .ticker li b { color:#6b7280; font-size:11px; letter-spacing:.06em; margin:0 0 4px; }
-  html[data-era="v6"] main section { padding-top:26px; }
-  html[data-era="v6"] .kicker { color:#6b7280; font-size:13px; letter-spacing:.04em; font-weight:500; margin:0 0 6px 4px; }
-  html[data-era="v6"] h2 { font-size:22px; margin:0 0 12px 4px; }
-  html[data-era="v6"] .lead { background:#fff; border-radius:14px; padding:14px 16px; font-size:16px; color:#1f2937; }
-  html[data-era="v6"] .changes, html[data-era="v6"] .edu, html[data-era="v6"] .timeline { background:#fff; border-radius:14px; padding:0 16px; border:0; }
-  html[data-era="v6"] .changes li, html[data-era="v6"] .edu li { grid-template-columns:1fr; gap:2px; padding:13px 0; border-top:.5px solid #e5e7eb; }
-  html[data-era="v6"] .changes li:first-child, html[data-era="v6"] .edu li:first-child { border-top:0; }
-  html[data-era="v6"] .changes .v, html[data-era="v6"] .edu .v { font-size:12px; }
-  html[data-era="v6"] .changes h3, html[data-era="v6"] .edu h3 { font-size:16px; }
-  html[data-era="v6"] .changes p, html[data-era="v6"] .edu p { font-size:14px; color:#4b5563; }
-  html[data-era="v6"] .changes::before { display:none; }
-  html[data-era="v6"] .timeline > li { padding:13px 0; border-top:.5px solid #e5e7eb; }
-  html[data-era="v6"] .timeline > li:first-child { border-top:0; }
-  html[data-era="v6"] .timeline > li::before { display:none; }
-  html[data-era="v6"] .t-head h3 { font-size:16px; }
-  html[data-era="v6"] .cases, html[data-era="v6"] .bgrid { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:12px;
-    margin:0 -18px; padding:0 18px 6px; scrollbar-width:none; }
-  html[data-era="v6"] .case, html[data-era="v6"] .bcard { flex:0 0 84%; scroll-snap-align:center; border:0; border-radius:16px;
-    box-shadow:0 1px 3px rgba(0,0,0,.06); }
-  html[data-era="v6"] .case:hover { transform:none; }
-  html[data-era="v6"] .tools, html[data-era="v6"] .game { background:#fff; border-radius:14px; padding:14px; border:0; }
-  html[data-era="v6"] .trow, html[data-era="v6"] .yrs { grid-template-columns:86px repeat(12,1fr); }
-  html[data-era="v6"] .trow b { font-size:12px; }
-  html[data-era="v6"] .yrs { font-size:9px; }
-  html[data-era="v6"] .beyond { background:#f2f3f5; margin-top:26px; padding:10px 0 30px; }
-  html[data-era="v6"] .built { background:#f2f3f5; color:#6b7280; margin:0; padding:10px 0 30px; }
-  html[data-era="v6"] .built h2 { color:#111; }
-  html[data-era="v6"] .built ul li { border-color:#d1d5db; }
-  html[data-era="v6"] .built a { color:var(--accent); }
-  html[data-era="v6"] .wrap { padding:0 16px; }
-  html[data-era="v6"] .tabbar { display:flex; position:fixed; left:0; right:0; bottom:0; z-index:10; justify-content:space-around;
-    background:rgba(250,250,251,.9); backdrop-filter:saturate(1.6) blur(14px); -webkit-backdrop-filter:saturate(1.6) blur(14px);
-    border-top:.5px solid rgba(0,0,0,.15); padding:8px 0 calc(10px + env(safe-area-inset-bottom)); }
-  html[data-era="v6"] .tabbar a { text-decoration:none; color:#8a8f98; font-size:11px; font-weight:600; display:grid; justify-items:center; gap:2px; padding:2px 10px; }
-  html[data-era="v6"] .tabbar a:first-child { color:var(--accent); background:none; }
-  html[data-era="v6"] body { padding-bottom:150px; }
-  html[data-era="v6"] .eras { bottom:calc(80px + env(safe-area-inset-bottom)); }
-  html[data-era="v6"] .eras .note { display:none; }
-  html[data-era="v6"] .progress { display:none; }
-
-  /* ---- v7 · now: rebuilt by an agent, checked by tests ---- */
-  .agent-toast { position:fixed; z-index:21; right:20px; top:20px; max-width:340px; display:none;
-    background:#0d1513; color:#d9efe8; border:1px solid #1fbf8f; border-radius:12px; padding:12px 16px;
-    font:13px/1.5 "SF Mono",Menlo,monospace; box-shadow:0 16px 40px rgba(0,0,0,.35); }
-  .agent-toast b { color:#7ee0b8; }
-  .streaming .agent-toast { display:none; }
-  @media (prefers-reduced-motion: no-preference) {
-    .streaming main > section, .streaming .beyond, .streaming .hero .wrap > div:first-child {
-      animation:stream 1.1s steps(18,end) both; }
-    .streaming main > section:nth-child(2) { animation-delay:.15s; }
-    .streaming main > section:nth-child(3) { animation-delay:.3s; }
-    .streaming main > section:nth-child(4) { animation-delay:.45s; }
-    .streaming main > section:nth-child(n+5), .streaming .beyond { animation-delay:.6s; }
-    @keyframes stream { from { clip-path:inset(0 0 100% 0); } to { clip-path:inset(0 0 0 0); } }
-    .streaming main > section { box-shadow:-14px 0 0 -10px #1fbf8f; }
-    .streaming .agent-toast { animation:toast 3s ease both; }
-    @keyframes toast { 0% { opacity:0; transform:translateY(-10px); } 10%,85% { opacity:1; transform:none; } 100% { opacity:0; } }
-    ::view-transition-old(root), ::view-transition-new(root) { animation-duration:.45s; }
-  }
-
-  /* ====================================================================
-     BUNDLE DIET, the mini-game
-     ==================================================================== */
-  .game { background:#fff; border:1px solid #e3ebe8; border-radius:18px; padding:22px; }
-  .ghud { display:flex; flex-wrap:wrap; align-items:center; gap:14px 22px; margin-bottom:16px; }
-  .gsize { font:700 34px/1 var(--mono); color:var(--accent); min-width:6.2ch; }
-  .gsize small { font-size:14px; color:var(--muted); font-weight:600; margin-left:6px; }
-  .gbar { flex:1 1 200px; height:12px; border-radius:99px; background:var(--soft); position:relative; overflow:hidden; }
-  .gbar i { position:absolute; inset:0 auto 0 0; background:linear-gradient(90deg,var(--accent),var(--mint)); border-radius:99px; transition:width .4s ease; }
-  .gbar b { position:absolute; top:-3px; bottom:-3px; width:2px; background:#8a5a00; left:51.4%; }
-  .gtime { font:700 18px var(--mono); color:var(--ink); min-width:4ch; }
-  .gbtn { font:600 15px/1 inherit; font-family:inherit; padding:10px 18px; border-radius:999px; border:1.5px solid var(--accent);
-    background:var(--accent); color:#fff; cursor:pointer; }
-  .gbtn.ghost { background:transparent; color:var(--accent); }
-  .gmap { display:grid; gap:8px; } .grow { display:flex; gap:8px; }
-  @media (max-width:560px) { .grow { flex-wrap:wrap; } }
-  .gblock { flex:var(--s) 1 0; min-width:58px; height:110px; border-radius:12px; border:1.5px solid #cfe2dc;
-    background:var(--soft); color:var(--deep); text-align:left; padding:10px 12px; cursor:pointer; font:inherit;
-    display:flex; flex-direction:column; justify-content:space-between; transition:flex-grow .5s ease, background .3s, border-color .3s; }
-  .gblock b { font-size:14px; line-height:1.25; }
-  .gblock span { font:700 15px var(--mono); }
-  .gblock:hover:not(:disabled) { border-color:var(--accent); }
-  .gblock[aria-expanded="true"] { border-color:var(--accent); box-shadow:0 0 0 3px rgba(14,107,88,.2); }
-  .gblock.done { background:#e3f6ee; border-color:#7ccfb0; }
-  .gblock.done b::before { content:"✓ "; color:var(--accent); }
-  .gblock.fail { background:#fde7e4; border-color:#d9534f; }
-  .gblock:disabled { cursor:default; opacity:.75; }
-  .gopts { margin-top:14px; display:flex; flex-wrap:wrap; gap:10px; align-items:center; min-height:44px; }
-  .gopts p { margin:0; font-weight:600; flex-basis:100%; }
-  .gopts button { font:inherit; font-size:15px; padding:10px 14px; border-radius:10px; border:1.5px solid var(--rule); background:#fff; cursor:pointer; color:var(--ink); }
-  .gopts button:hover { border-color:var(--accent); }
-  .glog { margin:12px 0 0; font:14px/1.6 var(--mono); color:var(--muted); min-height:1.6em; }
-  .glog.bad { color:#b03a2e; }
-  .glog.good { color:var(--accent); }
-  .gend { margin-top:14px; padding:16px 18px; border-radius:12px; background:var(--deep); color:#e8f5f1; }
-  .gend strong { color:var(--mint); }
-  .gnote { font-size:14px; color:var(--muted); margin:12px 0 0; }
-  @media (prefers-reduced-motion: reduce) { .gblock, .gbar i { transition:none; } }
-
-
-  /* ---- Compact dial: tucks to the current era while scrolling down ---- */
-  .eras { padding:4px 5px 4px 12px !important; gap:2px !important; border-radius:16px !important; font-size:12px !important; }
-  .eras button { padding:5px 8px !important; min-width:0 !important; gap:1px !important; border-radius:11px !important; }
-  .eras button b { font-size:12px !important; }
-  .eras button small { font-size:9px !important; }
-  .eras .lbl { font-size:11px; opacity:.8; }
-  .eras .note { font-size:11px !important; padding:2px 6px 3px !important; }
-  .eras { transition:transform .3s ease, opacity .3s ease; }
-  .eras.tucked .lbl, .eras.tucked .note, .eras.tucked button[aria-pressed="false"] { display:none; }
-  .eras.tucked { padding:4px !important; }
-  .eras.tucked button[aria-pressed="true"] { flex-direction:row; display:flex; align-items:center; gap:6px !important; padding:6px 12px !important; }
-  .eras.tucked button[aria-pressed="true"]::after { content:"⟲ change"; font-size:10px; opacity:.7; }
-
-  /* ---- Boot screens: two or three seconds of the machine starting ---- */
-  .boot { display:none; position:fixed; z-index:30; inset:0; overflow:hidden; cursor:pointer; }
-  .boot.on { display:block; }
-  .boot.out { animation:bootout .35s ease forwards; }
-  @keyframes bootout { to { opacity:0; } }
-  .boot p { margin:0; opacity:0; animation:ln .01s steps(1) forwards; animation-delay:calc(var(--i) * .3s + .15s); }
-  @keyframes ln { to { opacity:1; } }
-  .boot .skip { position:absolute; right:14px; bottom:10px; font:11px "SF Mono",Menlo,monospace; opacity:.5; }
-  @media (min-width:900px) and (min-height:600px) {
-    html[data-dev] .boot { inset:auto; left:50%; transform:translateX(-50%); top:calc(var(--top) + var(--bzt));
-      width:calc(var(--dw) - 2 * var(--bz)); height:calc(var(--dh) - var(--bzt) - var(--bzb)); border-radius:var(--br, 6px); }
-    html[data-dev="crt"] body { --bz:12px; --bzt:12px; --bzb:12px; --br:24px / 30px; }
-    html[data-dev="laptop17"] body { --bz:20px; --bzt:20px; --bzb:22px; --br:2px; }
-    html[data-dev="monitor"] body { --bz:13px; --bzt:13px; --bzb:30px; --br:2px; }
-    html[data-dev="laptop22"] body { --bz:11px; --bzt:11px; --bzb:14px; --br:6px 6px 0 0; }
-    html[data-dev="phone"] body { --bz:11px; --bzt:11px; --bzb:11px; --br:41px; }
-  }
-  .boot[data-b="v1"] { background:#02140c; color:#62f5a5; font:15px/1.7 "SF Mono",Menlo,monospace; padding:6% 7%; text-shadow:0 0 6px rgba(98,245,165,.5); }
-  .boot[data-b="v1"] p:last-of-type::after { content:"█"; animation:blink .6s steps(2) infinite; }
-  @keyframes blink { 50% { opacity:0; } }
-  .boot[data-b="v2"] { background:radial-gradient(circle at 50% 40%,#3d5a80,#1b263b); color:#fff; display:none; place-items:center;
-    font:15px "Helvetica Neue",Arial,sans-serif; }
-  .boot[data-b="v2"].on { display:grid; }
-  .boot[data-b="v2"] .login { display:grid; justify-items:center; gap:12px; }
-  .boot[data-b="v2"] img { width:84px; height:84px; border-radius:50%; border:3px solid rgba(255,255,255,.8); }
-  .boot[data-b="v2"] .pw { width:200px; height:30px; border-radius:6px; background:rgba(255,255,255,.2); display:flex; align-items:center; padding:0 10px; gap:5px; }
-  .boot[data-b="v2"] .pw i { width:8px; height:8px; border-radius:50%; background:#fff; opacity:0; animation:ln .01s steps(1) forwards; animation-delay:calc(var(--i) * .13s + .4s); }
-  .boot[data-b="v4"], .boot[data-b="v5"] { font:14px/1.8 "SF Mono",Menlo,monospace; padding:5% 6%; }
-  .boot[data-b="v4"] { background:#1e2a36; color:#d7e1ea; }
-  .boot[data-b="v5"] { background:#0d0d10; color:#d4d4d8; }
-  .boot .ok { background:#42b883; color:#fff; padding:0 6px; border-radius:3px; font-weight:700; }
-  .boot .vite { color:#bd34fe; font-weight:700; } .boot .g { color:#42b883; } .boot .c { color:#58c4dc; } .boot .d { opacity:.55; }
-  .boot[data-b="v6"] { background:linear-gradient(160deg,#0e5a4b,#0b3d35 45%,#062520); color:#fff; display:none; place-items:center; text-align:center;
-    font-family:-apple-system,"Segoe UI",system-ui,sans-serif; }
-  .boot[data-b="v6"].on { display:grid; }
-  .boot[data-b="v6"] .clock { font-size:72px; font-weight:300; letter-spacing:-.02em; line-height:1; }
-  .boot[data-b="v6"] .date { font-size:16px; opacity:.8; margin-top:6px; }
-  .boot[data-b="v6"] .swipe { position:absolute; left:0; right:0; bottom:9%; font-size:13px; opacity:.75; animation:nudge 1s ease-in-out infinite; }
-  @keyframes nudge { 50% { transform:translateY(-6px); } }
-  .boot[data-b="v6"].out { animation:unlock .45s cubic-bezier(.5,0,.75,0) forwards; }
-  @keyframes unlock { to { transform:translateY(-100%); } }
-  html[data-dev] .boot[data-b="v6"].out { animation:unlockd .45s cubic-bezier(.5,0,.75,0) forwards; }
-  @keyframes unlockd { to { transform:translate(-50%,-100%); opacity:0; } }
-  .boot[data-b="v7"] { background:rgba(6,20,17,.96); color:#d9efe8; display:none; place-items:center; font:15px/1.9 "SF Mono",Menlo,monospace; }
-  .boot[data-b="v7"].on { display:grid; }
-  .boot[data-b="v7"] .term { width:min(620px,88%); border:1px solid #1f6b57; border-radius:12px; padding:18px 22px; background:#0a1d19; }
-  .boot[data-b="v7"] .you { color:#9fe0cf; } .boot[data-b="v7"] .dot { color:#1fbf8f; } .boot[data-b="v7"] .add { color:#7ee0b8; }
-
-  @media print {
-    @page { size: A4; margin: 0; }
-    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; font-size: 14px; }
-    *, *::before, *::after { animation: none !important; }
-    .aurora, .progress, .hero::after, .eras, #play, .agent-toast, .tabbar { display:none !important; }
-    .count { font-size:inherit !important; } .count::after { content:none !important; }
-    .ticker ul { flex-wrap: wrap; width: auto; gap: 8px 28px; }
-    .ticker li[aria-hidden] { display: none; }
-    .hero { padding: 36px 0 40px; }
-    main section { padding-top: 32px; }
-    .case, .timeline > li, .card, .skill, .bcard, .edu li { break-inside: avoid; }
-    .built { margin-top: 32px; }
-  }
+/* ---------- Tablet ---------- */
+@media (max-width:1180px){
+  main{grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    grid-template-areas:"hero hero" "cases cases" "chart chart" "how how" "game game" "exp exp" "inst edu" "off ticket"}
+  main .p-ticket{position:static}
+  .how{grid-template-columns:repeat(2,1fr)}
+  .how li:nth-child(3n){border-right:1px solid var(--line)} .how li:nth-child(2n){border-right:0}
+  .how li:nth-last-child(-n+3){border-bottom:1px solid var(--line)}
+  .build{grid-template-columns:auto 1fr auto 1fr;gap:8px 16px} .build dt,.build dd{grid-row:auto}
+  .nav a{white-space:nowrap;padding:6px 7px}
+  .cs{grid-template-columns:1fr}
+  .cs article{border-right:0;border-bottom:1px solid var(--line)}
+  .cs article:last-child{border-bottom:0}
+  .p-hero{grid-template-columns:auto 1fr}
+  .cta{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;align-items:center}
+  .stats{justify-content:flex-start;margin:0 auto 0 0}
+  .stats div{text-align:left}
+  .btn-row{flex:1;min-width:280px}
+  .links{justify-content:flex-start}
+}
+/* ---------- Phone ---------- */
+@media (max-width:720px){
+  html{font-size:15px;scroll-padding-top:60px}
+  .bar-in{height:46px;padding:0 14px;gap:10px}
+  .nav,.bar-r .clk-l{display:none}
+  main{padding:10px 10px 90px;gap:10px;grid-template-columns:minmax(0,1fr);
+    grid-template-areas:"hero" "cases" "chart" "how" "game" "exp" "inst" "edu" "off" "ticket"}
+  .bar-hire{display:none}
+  .p-game .pb{display:block}
+  .build{grid-template-columns:auto 1fr;gap:6px 14px} .build dt{margin-top:0}
+  .cs dl{grid-template-columns:88px 1fr}
+  .how{grid-template-columns:1fr;grid-auto-rows:auto}
+  .how li{border-right:0}
+  .p-how .ph .tag,.p-cases .ph .tag{display:none}
+  .p-hero{grid-template-columns:auto 1fr;gap:14px;padding:16px}
+  .ava{width:60px;height:60px;border-radius:12px}
+  .pitch{grid-column:1/-1;margin-top:0}
+  .p-hero .who{display:contents}
+  .p-hero .who>div:first-child{align-self:center}
+  .cta{flex-direction:column;align-items:stretch}
+  .stats{justify-content:space-between;margin:2px 0 4px;width:100%}
+  .btn-row{min-width:0}
+  .links{justify-content:space-between}
+  .cards{grid-template-columns:1fr}
+  .card{border-right:0;border-bottom:1px solid var(--line)}
+  .card:last-child{border-bottom:0}
+  .quote .big{font-size:24px}
+  .sym span:nth-child(3){display:none}
+  .sym{font-size:11px;margin-bottom:2px}
+  .p-work .ph .tag{display:none}
+  .p-chart .ph{flex-wrap:wrap;row-gap:8px}
+  .p-chart .ph .tf{margin-left:0;width:100%;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+  .tf button{padding:8px 0;font-size:12.5px;border-color:var(--line)}
+  .chart{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:4px 0 0}
+  .chart::-webkit-scrollbar{display:none}
+  .chart svg{width:620px;max-width:none;margin:0 28px 0 4px}
+  .chart .ax text{font-size:13.5px}
+  .flag text{font-size:13.5px}
+  .chart .line{stroke-width:2.4}
+  .chart-hint{display:flex;justify-content:space-between;padding:4px 16px 0;font:500 12px var(--mono);color:var(--dim)}
+  .read{grid-template-columns:1fr;margin:6px 10px 12px}
+  .read p{grid-column:1}
+  .exp thead{display:none}
+  .exp tr{display:grid;grid-template-columns:1fr auto;padding:12px 14px;border-bottom:1px solid var(--line);gap:6px 10px}
+  .exp tr:last-child{border-bottom:0}
+  .exp td{padding:0;border:0}
+  .exp td:nth-child(3){grid-column:1/-1}
+  .blot thead{display:none}
+  .blot tr{display:grid;grid-template-columns:auto auto 1fr;gap:4px 10px;padding:12px 14px;border-bottom:1px solid var(--line)}
+  .blot td{padding:0;border:0}
+  .blot td.st{justify-self:end}
+  .blot td.d{grid-column:1/-1;min-width:0}
+  
+  .tabs{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(10,13,18,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line2);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+  .tabs a{display:flex;flex-direction:column;align-items:center;gap:3px;font:500 12px var(--mono);color:var(--mu);padding:5px 0;border-radius:8px;letter-spacing:.03em}
+  .tabs a:hover{text-decoration:none}
+  .tabs a svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .tabs a.on{color:var(--up)}
+  .tabs a.hire{color:#03140c;background:var(--up);margin:0 4px}
+  .status-in .r{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .tick{overflow-x:auto}
+}
+@media print{
+  .bar,.tick,.tabs,.p-game,.p-ticket,.status{display:none}
+  body{background:#fff;color:#000}
+}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<div class="appbar" aria-hidden="true"><img src="assets/profile.jpg" alt=""><span>Daniel Leite</span><a href="assets/Daniel-Leite-CV.pdf" download>CV</a></div>
-<div class="urlbar" aria-hidden="true"><i></i><i></i><i></i><span></span></div>
-<div class="progress" aria-hidden="true"></div>
-<header class="hero">
-  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
-  <div class="wrap">
-    <div>
-      <div class="who in" style="--d:.05s">
-        <span class="ring"><img src="assets/profile.jpg" alt="Daniel Leite" width="72" height="72"></span>
-        <p>Liverpool, UK<br>British and Portuguese</p>
-      </div>
-      <h1 class="in" style="--d:.15s">Daniel Leite</h1>
-      <p class="role in" style="--d:.3s">Senior frontend engineer. I have changed how I work four times in ten years, from electronics to the web, from Vue to React, from web to mobile, and now to AI agents. What stays the same is shipping products people use.</p>
-      <nav class="links in" style="--d:.45s" aria-label="Contact and links">
-        <a class="btn primary" href="assets/Daniel-Leite-CV.pdf" download>Download CV</a>
-        <a class="btn" href="mailto:daniel.f.m.leite@gmail.com">Email</a>
-        <a class="btn" href="https://www.linkedin.com/in/daniel-mota-leite">LinkedIn</a>
-        <a class="btn" href="https://github.com/Danielvermel">GitHub</a>
-      </nav>
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="#top" aria-label="Daniel Leite, top of page"><span class="mark" aria-hidden="true">DL</span>DLEITE <small>/ TERMINAL</small></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#cases">Cases</a><a href="#chart">Career</a><a href="#how">How I work</a><a href="#game">Play</a><a href="#experience">Experience</a>
+    </nav>
+    <div class="bar-r">
+      <span class="clk-l">LDN <span class="num" id="clock">--:--:--</span></span>
+      <span class="live"><i aria-hidden="true"></i>LIVE</span>
+      <a class="btn buy bar-hire" href="#ticket">Hire</a>
     </div>
-
-    <article data-c="BuildCard" class="ticket in" style="--d:.55s" aria-label="What I am working on now, styled as a release note">
-      <header><b>CURRENT BUILD · v7</b><span class="status"><i></i>DEC 2026</span></header>
-      <dl>
-        <dt>Shipping</dt><dd>A trading app at parity with web</dd>
-        <dt>Learning</dt><dd>Node.js APIs, LLM evals</dd>
-        <dt>Workflow</dt><dd>Claude Code agents, test gates</dd>
-        <dt>Building</dt><dd>Teialoom, 7 clients live</dd>
-        <dt>Domain</dt><dd>FX and payments, 4 years</dd>
-      </dl>
-      <footer><span><a href="#play">Play: halve the app ↓</a></span><span><a href="#changelog">Read the changelog ↓</a></span></footer>
-    </article>
   </div>
 </header>
 
-<div data-c="MetricsTicker" class="ticker" aria-label="Key numbers">
+<div class="tick" role="region" aria-label="Key numbers">
   <ul>
-    <li><b>APP BUNDLE</b>14 MB → 7.2 MB <span class="up">▼ 49%</span></li>
-    <li><b>MONTHLY USERS</b>3,000+ <span class="up">▲</span></li>
-    <li><b>TEST COVERAGE</b>~90% critical flows</li>
-    <li><b>RELEASE CYCLE</b>2 weeks → 4 days</li>
-    <li><b>NEW MARKETS</b>BR · MX</li>
-    <li><b>LANGUAGES IN APP</b>6</li>
-    <li><b>TEIALOOM CLIENTS</b>7 in 4 months <span class="up">▲</span></li>
-    <li aria-hidden="true"><b>APP BUNDLE</b>14 MB → 7.2 MB <span class="up">▼ 49%</span></li>
-    <li aria-hidden="true"><b>MONTHLY USERS</b>3,000+ <span class="up">▲</span></li>
-    <li aria-hidden="true"><b>TEST COVERAGE</b>~90% critical flows</li>
-    <li aria-hidden="true"><b>RELEASE CYCLE</b>2 weeks → 4 days</li>
-    <li aria-hidden="true"><b>NEW MARKETS</b>BR · MX</li>
-    <li aria-hidden="true"><b>LANGUAGES IN APP</b>6</li>
-    <li aria-hidden="true"><b>TEIALOOM CLIENTS</b>7 in 4 months <span class="up">▲</span></li>
+    <li><b>APP BUNDLE</b><span class="v num">14 MB → 7.2 MB</span><span class="up num">▼ 49%</span></li>
+    <li><b>MONTHLY USERS</b><span class="v num">3,000+</span><span class="up">▲</span></li>
+    <li><b>TEST COVERAGE</b><span class="v num">~90%</span><span class="mu">critical flows</span></li>
+    <li><b>RELEASE CYCLE</b><span class="v num">2 weeks → 4 days</span></li>
+    <li><b>NEW MARKETS</b><span class="v">BR · MX</span></li>
+    <li><b>LANGUAGES IN APP</b><span class="v num">6</span></li>
+    <li><b>TEIALOOM CLIENTS</b><span class="v num">7 in 4 months</span><span class="up">▲</span></li>
+    <li aria-hidden="true"><b>APP BUNDLE</b><span class="v num">14 MB → 7.2 MB</span><span class="up num">▼ 49%</span></li>
+    <li aria-hidden="true"><b>MONTHLY USERS</b><span class="v num">3,000+</span><span class="up">▲</span></li>
+    <li aria-hidden="true"><b>TEST COVERAGE</b><span class="v num">~90%</span><span class="mu">critical flows</span></li>
+    <li aria-hidden="true"><b>RELEASE CYCLE</b><span class="v num">2 weeks → 4 days</span></li>
+    <li aria-hidden="true"><b>NEW MARKETS</b><span class="v">BR · MX</span></li>
+    <li aria-hidden="true"><b>LANGUAGES IN APP</b><span class="v num">6</span></li>
+    <li aria-hidden="true"><b>TEIALOOM CLIENTS</b><span class="v num">7 in 4 months</span><span class="up">▲</span></li>
   </ul>
 </div>
 
-<main class="wrap">
+<main id="main">
 
-  <section id="about" class="reveal">
-    <p class="kicker">About</p>
-    <p class="lead">Seven years building web products, the last four in regulated FX and
-      international payments. I built Currency Solutions' client trading platform from the
-      ground up, then its first mobile app, and I now set the frontend architecture and the
-      API contract with the backend teams. Outside work I founded Teialoom, a web studio I
-      took from first commit to seven paying clients in four months.</p>
+  <!-- Instrument header -->
+  <section class="panel p-hero" id="top" aria-label="Summary">
+    <img class="ava" src="assets/profile.jpg" alt="Daniel Leite" width="76" height="76">
+    <div class="who">
+      <div>
+        <div class="sym"><span class="pair">DL / FE</span><span>Liverpool, UK</span><span>British and Portuguese</span></div>
+        <h1>Daniel Leite</h1>
+        <p class="role">Senior Frontend Engineer · FX and payments · AI-agent delivery</p>
+      </div>
+      <p class="pitch">A product engineer who ships with customers. I turn a messy business need into a shipped product, working directly with the people who will use it. Four years in regulated FX and payments: the client trading platform from scratch, then the first mobile app. Seven non-technical clients taken from first call to live site in four months. I run my engineering through AI agents inside written conventions and test gates.</p>
+    </div>
+    <div class="cta">
+      <div class="stats">
+        <div><b class="up" data-count>4 yrs</b><span>FX & payments</span></div>
+        <div><b data-count>3,000+</b><span>Monthly users</span></div>
+        <div><b class="up" data-count>−49%</b><span>App bundle</span></div>
+      </div>
+      <div class="btn-row">
+        <a class="btn" href="assets/Daniel-Leite-CV.pdf" download>↓ CV (PDF)</a>
+        <a class="btn buy" href="#ticket">Hire me</a>
+      </div>
+      <div class="links"><a href="mailto:daniel.f.m.leite@gmail.com">Email</a><a href="https://www.linkedin.com/in/daniel-mota-leite">LinkedIn</a><a href="https://github.com/Danielvermel">GitHub</a><a href="https://teialoom.com">Teialoom</a></div>
+    </div>
+    <dl class="build" aria-label="Current build, December 2026">
+      <dt class="bh">Current build v7</dt><dd class="bh">Dec 2026</dd>
+      <dt>Shipping</dt><dd>A trading app at parity with web</dd>
+      <dt>Learning</dt><dd>Node.js APIs, LLM evals</dd>
+      <dt>Workflow</dt><dd>Claude Code agents, test gates</dd>
+      <dt>Building</dt><dd>Teialoom, 7 clients live</dd>
+      <dt>Domain</dt><dd>FX and payments, 4 years</dd>
+    </dl>
   </section>
 
-  <section id="changelog">
-    <p class="kicker">Changelog</p>
-    <h2>Ten years of rewriting how I work</h2>
-    <p class="lead" style="margin-bottom:28px">Tools change every year now. What I bring is the habit of picking up the next one,
-      using it on real work within weeks, and keeping the standard where it was.</p>
-    <ol data-c="Changelog" class="changes">
-      <li class="reveal next"><span class="v">next</span><div><h3>Backend and AI features <em>in progress</em></h3>
-        <p>Node.js and TypeScript APIs on Postgres and AWS, and LLM features with proper evaluations, in a public project.</p></div></li>
-      <li class="reveal"><span class="v">v7 · 2026</span><div><h3>Agents and mobile</h3>
-        <p>Built Currency Solutions' first mobile app in React Native. Moved my engineering onto AI agents, with written conventions and test gates so the review bar held. Founded Teialoom and took it to seven clients. Courses on MCP and prompt engineering, used the same month.</p></div></li>
-      <li class="reveal"><span class="v">v6 · 2024</span><div><h3>From no-code to code, and teaching it</h3>
-        <p>Took HealGuid from a Softr prototype to a Next.js platform, automated its billing, and mentored a junior engineer through the rebuild.</p></div></li>
-      <li class="reveal"><span class="v">v5 · 2022</span><div><h3>React, TypeScript and a testing culture</h3>
-        <p>Built a trading platform from scratch for 3,000+ monthly users and brought in end-to-end tests to ~90% coverage on critical flows.</p></div></li>
-      <li class="reveal"><span class="v">v4 · 2020</span><div><h3>Payments, Python, Vue</h3>
-        <p>Chatbots in Python on Google Cloud, then Vue and Nuxt, then a payments portal redesign and its component library at BR-DGE.</p></div></li>
-      <li class="reveal"><span class="v">v3 · 2019</span><div><h3>A new country and a master's</h3>
-        <p>Moved to the UK for an MSc in Software Engineering at Cardiff, Distinction.</p></div></li>
-      <li class="reveal"><span class="v">v2 · 2017</span><div><h3>Into the web</h3>
-        <p>PHP and PostgreSQL internships, then React and Java Spring Boot as a consultant at Altran.</p></div></li>
-      <li class="reveal"><span class="v">v1 · 2015</span><div><h3>Electronics</h3>
-        <p>An engineering degree in Porto and an embedded-systems minor in The Hague. Where I learned to program.</p></div></li>
+  <!-- Case studies -->
+  <section class="panel p-cases" id="cases" aria-labelledby="cases-h">
+    <div class="ph"><h2 id="cases-h">Case studies</h2><span class="tag">problem → people → shipped → result</span></div>
+    <div class="cs">
+      <article>
+        <div class="cs-hd"><span class="k">01 · Platform + mobile</span><span class="r">3,000+ users</span></div>
+        <h3>A trading platform from scratch, then its first app</h3>
+        <dl>
+          <dt>Problem</dt><dd>Clients could trade on the web only, with no app. Backend and frontend teams were blocked on unclear API behaviour.</dd>
+          <dt>For</dt><dd>Currency Solutions' clients, its sales team and the backend teams.</dd>
+          <dt>Shipped</dt><dd>The client trading platform in React and TypeScript, then the app in React Native and Expo: 2FA sign-in, trade booking, payments, beneficiaries, KYC upload, push. A shared log of open questions and an agreed OpenAPI contract. A guided demo mode so sales could pitch without exposing client data.</dd>
+          <dt>Result</dt><dd><b>3,000+ monthly users</b>, ~90% end-to-end coverage on critical flows, an app at parity with web in six languages, delivery unblocked.</dd>
+        </dl>
+        <ul class="chips"><li>Regulated FX</li><li>Stakeholders</li><li>Web + mobile</li></ul>
+      </article>
+      <article>
+        <div class="cs-hd"><span class="k">02 · Teialoom</span><span class="r">0 → 7 clients</span></div>
+        <h3>Seven business owners, from first call to live site</h3>
+        <dl>
+          <dt>Problem</dt><dd>Small-business owners in the UK and Portugal, none technical, needing a website they could keep up to date themselves.</dd>
+          <dt>For</dt><dd>Seven owners. I ran the first conversation with each, scoped the site, built it, and now host and support it.</dd>
+          <dt>Shipped</dt><dd>A self-hosted CMS so clients edit their own sites. The studio's own site built agent-first with Claude Code: an instructions file and decision log steer the agent, and fourteen build checks fail the deploy on accessibility, structured-data, link and pricing errors.</dd>
+          <dt>Result</dt><dd><b>Seven paying clients live in four months</b>; ~450 pages in three locales on Cloudflare.</dd>
+        </dl>
+        <div class="cs-ft"><span>Why I started it: to help small businesses be visible online.</span></div>
+      </article>
+      <article>
+        <div class="cs-hd"><span class="k">03 · Performance</span><span class="r">14 MB → 7.2 MB</span></div>
+        <h3>Halving a trading app without removing a feature</h3>
+        <dl>
+          <dt>Problem</dt><dd>The mobile app shipped a <b>14 MB</b> bundle.</dd>
+          <dt>For</dt><dd>Clients installing the app.</dd>
+          <dt>Shipped</dt><dd>Changed how the app imported its icon and font packages, instead of cutting anything: 2FA, payments, KYC upload and six languages all stayed.</dd>
+          <dt>Result</dt><dd><b>7.2 MB, −49%</b>, same features.</dd>
+        </dl>
+        <div class="cs-ft"><span>The same problem as a 30-second game · <a href="#game">play it</a></span></div>
+      </article>
+    </div>
+  </section>
+
+
+
+  <!-- Career chart -->
+  <section class="panel p-chart" id="chart" aria-labelledby="chart-h">
+    <div class="ph"><h2 id="chart-h">Career · History</h2>
+      <div class="tf g-live" role="group" aria-label="Pick an era">
+        <button type="button" data-era="v1">2015</button><button type="button" data-era="v2">2017</button><button type="button" data-era="v3">2019</button><button type="button" data-era="v4">2020</button><button type="button" data-era="v5">2022</button><button type="button" data-era="v6">2024</button><button type="button" data-era="v7" aria-pressed="true">2026</button><button type="button" data-era="next">Next</button>
+      </div>
+    </div>
+    <p class="blot-intro">Tools change every year now. <b>What carries over is the habit of picking up the next one, using it on real work within weeks, and keeping the standard where it was.</b></p>
+    <div class="quote">
+      <span class="big" data-count>7</span><span class="chg up">▲ eras since 2015</span><span class="lbl">pick a year on the chart or a row below</span>
+    </div>
+    <div class="chart" id="chartbox">
+      <svg viewBox="0 0 720 250" role="img" aria-label="Career line from 2015 to 2026, one flag per era: electronics in 2015, the web in 2017, an MSc in 2019, payments in 2020, React and TypeScript in 2022, no-code to code in 2024, agents and mobile in 2026, then backend and AI features next.">
+        <defs>
+          <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2bd48c" stop-opacity=".28"/><stop offset="1" stop-color="#2bd48c" stop-opacity="0"/></linearGradient>
+        </defs>
+        <g class="grid">
+          <line x1="36" x2="704" y1="212" y2="212"/><line x1="36" x2="704" y1="116" y2="116"/><line x1="36" x2="704" y1="20" y2="20"/>
+        </g>
+        <g class="ax">
+          
+          <text x="36" y="236" text-anchor="middle">2015</text><text x="147" y="236" text-anchor="middle">2017</text><text x="259" y="236" text-anchor="middle">2019</text><text x="370" y="236" text-anchor="middle">2021</text><text x="481" y="236" text-anchor="middle">2023</text><text x="593" y="236" text-anchor="middle">2025</text><text x="704" y="236" text-anchor="middle">2027</text>
+        </g>
+        <path class="area" d="M36 212 H147.3 V192.8 H203 V154.4 H314.3 V116 H425.7 V77.6 H648.3 V20 H690 V212 Z"/>
+        <path class="line" d="M36 212 H147.3 V192.8 H203 V154.4 H314.3 V116 H425.7 V77.6 H648.3 V20 H690"/>
+        <path class="proj" d="M690 20 L704 8"/>
+        <g class="flags">
+          <g class="flag" data-era="v1" tabindex="0" role="button" aria-label="Era 2015, electronics"><line x1="36" x2="36" y1="212" y2="40"/><circle cx="36" cy="212" r="4.5"/><text x="40" y="36">v1</text></g>
+          <g class="flag" data-era="v2" tabindex="0" role="button" aria-label="Era 2017, into the web"><line x1="147.3" x2="147.3" y1="192.8" y2="40"/><circle cx="147.3" cy="192.8" r="4.5"/><text x="151" y="36">v2</text></g>
+          <g class="flag" data-era="v3" tabindex="0" role="button" aria-label="Era 2019, MSc in Cardiff"><line x1="258.7" x2="258.7" y1="154.4" y2="40"/><circle cx="258.7" cy="154.4" r="4.5"/><text x="262" y="36">v3</text></g>
+          <g class="flag" data-era="v4" tabindex="0" role="button" aria-label="Era 2020, payments, Python, Vue"><line x1="314.3" x2="314.3" y1="116" y2="40"/><circle cx="314.3" cy="116" r="4.5"/><text x="318" y="36">v4</text></g>
+          <g class="flag" data-era="v5" tabindex="0" role="button" aria-label="Era 2022, React and TypeScript"><line x1="425.7" x2="425.7" y1="77.6" y2="40"/><circle cx="425.7" cy="77.6" r="4.5"/><text x="429" y="36">v5</text></g>
+          <g class="flag" data-era="v6" tabindex="0" role="button" aria-label="Era 2024, no-code to code"><line x1="537" x2="537" y1="77.6" y2="40"/><circle cx="537" cy="77.6" r="4.5"/><text x="541" y="36">v6</text></g>
+          <g class="flag on" data-era="v7" tabindex="0" role="button" aria-label="Era 2026, agents and mobile"><line x1="648.3" x2="648.3" y1="20" y2="20"/><circle cx="648.3" cy="20" r="4.5"/><text x="614" y="14">v7</text></g>
+          <g class="flag next" data-era="next" tabindex="0" role="button" aria-label="Era next, backend and AI features"><circle cx="704" cy="8" r="4.5"/><text x="672" y="4" class="amb">next</text></g>
+        </g>
+        <g class="xh" aria-hidden="true"><line y1="12" y2="212"/><circle r="4"/><rect width="150" height="38" rx="5"/><text class="t1"></text><text class="t2"></text></g>
+        <rect class="hit" x="36" y="0" width="668" height="220" fill="transparent"/>
+      </svg>
+    </div>
+    <p class="chart-hint g-live" aria-hidden="true"><span>← swipe the chart</span><span>tap a year for detail</span></p>
+    <div class="read" id="readout" aria-live="polite">
+      <span class="k">v7 · 2026</span><h3>Agents and mobile</h3>
+      <p>Built Currency Solutions' first mobile app in React Native. Moved my engineering onto AI agents, with written conventions and test gates so the review bar held. Founded Teialoom and took it to seven clients. Courses on MCP and prompt engineering, used the same month.</p>
+    </div>
+    <p class="eras-link"><a id="eralink" href="eras/">See this CV rebuilt on the machine of each era: 2015 CRT, 2017 laptop, 2025 phone →</a></p>
+    <div class="blot-wrap" id="blotter">
+      <table class="tbl blot">
+        <thead><tr><th>Time</th><th>Ref</th><th>Detail</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr data-era="next"><td class="t">next</td><td class="ref">—</td><td class="d"><b>Backend and AI features</b>Node.js and TypeScript APIs on Postgres and AWS, and LLM features with proper evaluations, in a public project.</td><td class="st"><span class="pill w">Working</span></td></tr>
+          <tr data-era="v7"><td class="t">2026</td><td class="ref">v7</td><td class="d"><b>Agents and mobile</b>Built Currency Solutions' first mobile app in React Native. Moved my engineering onto AI agents, with written conventions and test gates so the review bar held. Founded Teialoom and took it to seven clients. Courses on MCP and prompt engineering, used the same month.</td><td class="st"><span class="pill f">Filled</span></td></tr>
+          <tr data-era="v6"><td class="t">2024</td><td class="ref">v6</td><td class="d"><b>From no-code to code, and teaching it</b>Took HealGuid from a Softr prototype to a Next.js platform, automated its billing, and mentored a junior engineer through the rebuild.</td><td class="st"><span class="pill f">Filled</span></td></tr>
+          <tr data-era="v5"><td class="t">2022</td><td class="ref">v5</td><td class="d"><b>React, TypeScript and a testing culture</b>Built a trading platform from scratch for 3,000+ monthly users and brought in end-to-end tests to ~90% coverage on critical flows.</td><td class="st"><span class="pill f">Filled</span></td></tr>
+          <tr data-era="v4"><td class="t">2020</td><td class="ref">v4</td><td class="d"><b>Payments, Python, Vue</b>Chatbots in Python on Google Cloud, then Vue and Nuxt, then a payments portal redesign and its component library at BR-DGE.</td><td class="st"><span class="pill f">Filled</span></td></tr>
+          <tr data-era="v3"><td class="t">2019</td><td class="ref">v3</td><td class="d"><b>A new country and a master's</b>Moved to the UK for an MSc in Software Engineering at Cardiff, Distinction.</td><td class="st"><span class="pill f">Filled</span></td></tr>
+          <tr data-era="v2"><td class="t">2017</td><td class="ref">v2</td><td class="d"><b>Into the web</b>PHP and PostgreSQL internships, then React and Java Spring Boot as a consultant at Altran.</td><td class="st"><span class="pill f">Filled</span></td></tr>
+          <tr data-era="v1"><td class="t">2015</td><td class="ref">v1</td><td class="d"><b>Electronics</b>An engineering degree in Porto and an embedded-systems minor in The Hague. Where I learned to program.</td><td class="st"><span class="pill f">Filled</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+
+
+
+  <!-- How I work -->
+  <section class="panel p-how" id="how" aria-labelledby="how-h">
+    <div class="ph"><h2 id="how-h">How I work</h2><span class="tag">the part that doesn't change with the tools</span></div>
+    <ol class="how">
+      <li><span class="n">01</span><h3>Start with the people who will use it</h3><p>At Teialoom I run the first conversation with each owner and scope the site before building. At Currency Solutions the demo mode came from sales needing to pitch without exposing client data.</p></li>
+      <li><span class="n">02</span><h3>Write the unknowns down</h3><p>When backend and frontend teams were blocked on unclear API behaviour, a shared log of open questions and an agreed OpenAPI contract with typed clients unblocked delivery.</p></li>
+      <li><span class="n">03</span><h3>Direct agents inside written rules</h3><p>An instructions file, a decision log and enforced conventions steer the agent. I introduced the same workflow for the Currency Solutions frontend team.</p></li>
+      <li><span class="n">04</span><h3>Gate the output, don't trust it</h3><p>Test gates hold agent-written code to the same review bar as mine. On Teialoom, fourteen build checks fail the deploy before a client finds the error.</p></li>
+      <li><span class="n">05</span><h3>Hand it over so it keeps working</h3><p>Clients edit their own sites. HealGuid's onboarding and billing were automated to cut manual operations work, and I mentored a junior engineer through that rebuild.</p></li>
+      <li class="w"><span class="n">06</span><h3>Measure it <span class="pill w">Working</span></h3><p>Learning now: LLM features with eval sets that run in CI, in a public project.</p></li>
     </ol>
   </section>
 
-  <section id="work">
-    <p class="kicker">Selected work</p>
-    <h2>Three things I'd talk about in an interview</h2>
-    <div class="cases">
-      <article data-c="CaseStudy" class="case reveal">
-        <div class="big">Web → Mobile<small>first app, at parity, six languages</small></div>
-        <h3>A trading app that matches the web platform</h3>
-        <p>Currency Solutions had a web platform and no app. I built it in React Native and Expo: sign-in with 2FA, trade booking, payments, beneficiaries, KYC upload and push notifications.</p>
-        <p>Then hardened auth across both: step-up verification for sensitive actions, server sign-out, expiry-based refresh.</p>
-        <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">2FA</span><span class="tag">KYC</span></div>
-      </article>
-      <article data-c="CaseStudy" class="case reveal">
-        <div class="big">−<span class="count" style="--to:49">49</span>%<small>app bundle, 14 MB to 7.2 MB</small></div>
-        <h3>Halving the app without removing a feature</h3>
-        <p>Changing how the app imported its icon and font packages cut the bundle from 14&nbsp;MB to 7.2&nbsp;MB.</p>
-        <p>The same habit runs through the web work: ~90% test coverage on critical flows, and marketing releases cut from two weeks to four days.</p>
-        <div class="tags"><span class="tag">Performance</span><span class="tag">Bundling</span><span class="tag">Testing</span></div>
-      </article>
-      <article data-c="CaseStudy" class="case reveal">
-        <div class="big">0 → <span class="count" style="--to:7">7</span><small>paying clients in four months</small></div>
-        <h3>Teialoom: a studio built agent-first</h3>
-        <p>I founded a pay-monthly web studio in the UK and Portugal and built its site with Claude Code: three locales, ~450 pages on Cloudflare, an instructions file and decision log as guardrails.</p>
-        <p>Fourteen custom build checks fail the deploy on accessibility, structured-data, link and pricing errors.</p>
-        <div class="tags"><span class="tag">Claude Code</span><span class="tag">Astro</span><span class="tag">Cloudflare</span><a class="tag" href="https://teialoom.com">teialoom.com</a></div>
-      </article>
-    </div>
-  </section>
-
-  <section id="play">
-    <p class="kicker">Play</p>
-    <h2>Halve the app in 30 seconds</h2>
-    <p class="lead" style="margin-bottom:24px">My actual job, as a game. A 14&nbsp;MB trading app: get it under 7.2&nbsp;MB without breaking a test. Pick a block, then pick what to do with it. Wrong calls fail a test and cost you time.</p>
-    <div class="game" id="game" data-c="BundleDiet">
-      <div class="ghud">
-        <span class="gsize" aria-label="Current app size">14.0<small>MB</small></span>
-        <span class="gbar" aria-hidden="true"><i style="width:100%"></i><b title="Target 7.2 MB"></b></span>
-        <span class="gtime" aria-label="Seconds left">30s</span>
-        <button type="button" class="gbtn" data-act="start">Start</button>
+  <!-- Game -->
+  <section class="panel p-game" id="game" aria-labelledby="game-h">
+    <div class="ph"><h2 id="game-h">Play · Execution sim</h2><span class="tag">30 s</span></div>
+    <div class="pb">
+      <p class="g-intro">My actual job, as a game. A 14 MB trading app: get it under 7.2 MB without breaking a test. Pick a block, then pick what to do with it. Wrong calls fail a test and cost you time.</p>
+      <div class="g-live">
+        <div class="g-top">
+          <div><div class="g-size num" id="gsize" aria-live="off">14.0<small>MB</small></div></div>
+          <div class="g-tgt">target 7.2 MB<br><span class="g-time num" id="gtime">30s</span></div>
+        </div>
+        <div class="g-bar" aria-hidden="true"><i id="gbar" style="width:100%"></i></div>
+        <div class="g-book" id="gbook"></div>
+        <div class="g-opts" id="gopts"></div>
+        <p class="g-log" id="glog" aria-live="polite"></p>
+        <div class="g-end" id="gend" hidden aria-live="polite"></div>
+        <button class="btn buy" type="button" id="gstart" data-act="start" style="width:100%">Start</button>
       </div>
-      <div class="gmap" role="group" aria-label="The app bundle, block by block"></div>
-      <div class="gopts" aria-live="polite"></div>
-      <p class="glog" aria-live="polite"></p>
-      <div class="gend" aria-live="polite" hidden></div>
+      <p class="g-fine">The breakdown is simplified for the game. The real fix was the two biggest blocks.</p>
     </div>
-    <p class="gnote">The breakdown is simplified for the game. The real fix was the two biggest blocks.</p>
   </section>
 
-  <section id="experience">
-    <p class="kicker">Experience</p>
-    <h2>Where I've worked</h2>
-    <ol data-c="JobTimeline" class="timeline">
-      <li class="now reveal">
-        <div class="t-head"><h3>Currency Solutions <span>· Senior Frontend Engineer, FX and payments</span></h3><span class="when">2022 – now</span></div>
-        <ul>
-          <li>Built the client trading platform from scratch in React, TypeScript and Vite, then the first mobile app.</li>
-          <li>Led the app-wide redesign on shared design-system components; shipped Pix and SPEI payment links for Brazil and Mexico.</li>
-          <li>Moved all account, balance and trade reads onto the new ledger; set the OpenAPI contract with backend teams.</li>
-        </ul>
-        <details><summary>More from this role</summary>
-          <ul>
+  <!-- Order ticket -->
+  <section class="panel p-ticket" id="ticket" aria-labelledby="ticket-h">
+    <div class="ph"><h2 id="ticket-h">Hire · Order ticket</h2><span class="tag">opens your email</span></div>
+    <div class="pb">
+      <form class="ticket-form" id="tform">
+        <fieldset class="side" style="border:0;margin:0 0 12px;min-width:0">
+          <legend class="sr">Type of role</legend>
+          <label><input type="radio" name="type" value="Permanent role" checked>PERMANENT</label>
+          <label><input type="radio" name="type" value="Contract">CONTRACT</label>
+        </fieldset>
+        <label class="fld"><span>Role</span>
+          <select name="role">
+            <option>Senior Frontend Engineer</option>
+            <option>Product Engineer</option>
+            <option>Forward deployed / AI deployment engineer</option>
+            <option>Senior React Native Engineer</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label class="fld"><span>Your company</span><input name="company" autocomplete="organization" placeholder="Company name"></label>
+        <label class="fld"><span>Note (optional)</span><textarea name="note" placeholder="A line about the team or the role"></textarea></label>
+        <div class="sumry"><span>Route</span><b>daniel.f.m.leite@gmail.com</b></div>
+        <div class="ticket-ft">
+          <button class="btn buy" type="submit">Place order → email</button>
+          <p class="ticket-note">Nothing is sent from this page. It drafts an email in your mail app.</p>
+        </div>
+      </form>
+      <div class="nojs-mail"><a class="btn buy" style="width:100%" href="mailto:daniel.f.m.leite@gmail.com">Email daniel.f.m.leite@gmail.com</a></div>
+      <div class="ticket-ft">
+        <div class="btn-row"><a class="btn" href="https://www.linkedin.com/in/daniel-mota-leite">LinkedIn</a><a class="btn" href="assets/Daniel-Leite-CV.pdf" download>↓ CV</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="panel p-exp" id="experience" aria-labelledby="exp-h">
+    <div class="ph"><h2 id="exp-h">Experience · Desks</h2><span class="tag">2017 → now</span></div>
+    <table class="tbl exp">
+      <thead><tr><th>Company · role</th><th>Period</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td><span class="co">Currency Solutions</span><span class="rl">Senior Frontend Engineer, FX and payments</span></td><td class="when">2022 – now</td>
+          <td><ul>
+            <li>Built the client trading platform from scratch in React, TypeScript and Vite, then the first mobile app.</li>
+            <li>Led the app-wide redesign on shared design-system components; shipped Pix and SPEI payment links for Brazil and Mexico.</li>
+            <li>Moved all account, balance and trade reads onto the new ledger; set the OpenAPI contract with backend teams.</li>
+          </ul>
+          <details><summary>More from this role</summary><ul>
             <li>Customisable dashboard: drag-and-drop widgets, resize, undo/redo, saved to the server; guided demo mode for sales.</li>
             <li>AI-agent engineering workflow: instruction files, enforced conventions, test guardrails.</li>
             <li>20+ Bitrix24 CRM extensions for trading, KYC and payments.</li>
-          </ul>
-        </details>
-      </li>
-      <li class="now reveal">
-        <div class="t-head"><h3>Teialoom <span>· Founder, web studio</span></h3><span class="when">2026 – now</span></div>
-        <ul><li>Seven client sites live in the UK and Portugal; a self-hosted Next.js and PostgreSQL CMS so clients edit their own.</li></ul>
-      </li>
-      <li class="reveal">
-        <div class="t-head"><h3>HealGuid <span>· Founding Technical Consultant, part-time</span></h3><span class="when">2024 – 2026</span></div>
-        <ul><li>No-code prototype to a Next.js and TypeScript platform; Stripe billing automation; mentored a junior engineer.</li></ul>
-      </li>
-      <li class="reveal">
-        <div class="t-head"><h3>BR-DGE <span>· Frontend Developer, payments</span></h3><span class="when">2022</span></div>
-        <ul><li>Led the customer-portal redesign in Vue.js and TypeScript; introduced its component library.</li></ul>
-      </li>
-      <li class="reveal">
-        <div class="t-head"><h3>Earlier <span>· Nexus Point, Envolve Tech, Altran, internships</span></h3><span class="when">2017 – 2022</span></div>
-        <ul><li>Vue and Nuxt, Python and Google Cloud, React and Java Spring Boot.</li></ul>
-      </li>
-    </ol>
+          </ul></details></td></tr>
+        <tr><td><span class="co">Teialoom</span><span class="rl">Founder, web studio</span></td><td class="when">2026 – now</td>
+          <td><ul><li>Seven client sites live in the UK and Portugal; a self-hosted Next.js and PostgreSQL CMS so clients edit their own.</li></ul></td></tr>
+        <tr><td><span class="co">HealGuid</span><span class="rl">Founding Technical Consultant, part-time</span></td><td class="when">2024 – 2026</td>
+          <td><ul><li>No-code prototype to a Next.js and TypeScript platform; Stripe billing automation; mentored a junior engineer.</li></ul></td></tr>
+        <tr><td><span class="co">BR-DGE</span><span class="rl">Frontend Developer, payments</span></td><td class="when">2022</td>
+          <td><ul><li>Led the customer-portal redesign in Vue.js and TypeScript; introduced its component library.</li></ul></td></tr>
+        <tr><td><span class="co">Earlier</span><span class="rl">Nexus Point, Envolve Tech, Altran, internships</span></td><td class="when">2017 – 2022</td>
+          <td><ul><li>Vue and Nuxt, Python and Google Cloud, React and Java Spring Boot.</li></ul></td></tr>
+      </tbody>
+    </table>
   </section>
 
-  <section id="skills" class="reveal">
-    <p class="kicker">Tools come and go</p>
-    <h2>Ten tools, ten years</h2>
-    <div class="tools" role="img" aria-label="Tools by year: PHP 2017 to 2018, Java 2018 to 2019, React 2018 to 2019 and 2022 to now, Python 2020 to 2021, Vue 2020 to 2022, TypeScript 2022 to now, Next.js 2022 and 2024 to now, React Native, Astro and Claude Code 2026 to now.">
-      <div class="trow"><b>PHP</b><span class="seg" style="grid-column:4/6"></span></div>
-      <div class="trow"><b>Java</b><span class="seg" style="grid-column:5/7"></span></div>
-      <div class="trow"><b>React</b><span class="seg" style="grid-column:5/7"></span><span class="seg now" style="grid-column:9/14"></span></div>
-      <div class="trow"><b>Python</b><span class="seg" style="grid-column:7/9"></span></div>
-      <div class="trow"><b>Vue.js</b><span class="seg" style="grid-column:7/10"></span></div>
-      <div class="trow"><b>TypeScript</b><span class="seg now" style="grid-column:9/14"></span></div>
-      <div class="trow"><b>Next.js</b><span class="seg" style="grid-column:9/10"></span><span class="seg now" style="grid-column:11/14"></span></div>
-      <div class="trow"><b>React Native</b><span class="seg now" style="grid-column:13/14"></span></div>
-      <div class="trow"><b>Astro</b><span class="seg now" style="grid-column:13/14"></span></div>
-      <div class="trow"><b>Claude Code</b><span class="seg now" style="grid-column:13/14"></span></div>
-      <div class="yrs"><span>2015</span><span></span><span>2017</span><span></span><span>2019</span><span></span><span>2021</span><span></span><span>2023</span><span></span><span>2025</span><span>2026</span></div>
+  <!-- Instruments -->
+  <section class="panel p-inst" id="instruments" aria-labelledby="inst-h">
+    <div class="ph"><h2 id="inst-h">Tools · Instruments</h2><span class="tag">last, on purpose</span></div>
+    <div class="inst">
+      <ul class="chips"><li>React</li><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Next.js</li><li>Astro</li><li>Vue.js</li><li>Jest</li><li>Cypress</li><li>GitLab CI</li><li>OpenAPI</li><li>Cloudflare Workers</li><li>PostgreSQL</li><li>Stripe</li><li>Claude Code</li><li>MCP</li></ul>
+      <p>Earlier: PHP, Java Spring Boot, Python on Google Cloud. This list will be different next year; the way of working above is what carries over.</p>
     </div>
-    <p class="kicker" style="margin-top:8px">Using right now · December 2026</p>
-    <p class="nowtools">React · React Native · Expo · TypeScript · Next.js · Astro · Vue.js · Jest · Cypress · GitLab CI · OpenAPI · Cloudflare Workers · PostgreSQL · Stripe · Claude Code · MCP</p>
-    <p class="note">This list will be different next year. That is the point.</p>
   </section>
 
-<section id="education" class="reveal">
-    <p class="kicker">Education</p>
-    <ol class="edu">
-      <li><span class="v">2019 – 2020</span><div><h3>MSc Computer Software Engineering, <em>Distinction</em></h3>
-        <p>Cardiff University. Postgraduate academic representative; shortlisted for Student Academic Rep of the Year.</p></div></li>
-      <li><span class="v">2015 – 2018</span><div><h3>Engineering degree, Electrical and Electronic Engineering</h3>
-        <p>ISEP, Porto, with an embedded-systems minor at The Hague University of Applied Sciences.</p></div></li>
-    </ol>
-  </section>
-
+  <div class="p-side">
+    <section class="panel p-edu" aria-labelledby="edu-h">
+      <div class="ph"><h2 id="edu-h">Education · Fundamentals</h2></div>
+      <ul class="edu">
+        <li><span class="y">2019 – 2020</span><h3>MSc Computer Software Engineering, Distinction</h3><p>Cardiff University. Postgraduate academic representative; shortlisted for Student Academic Rep of the Year.</p></li>
+        <li><span class="y">2015 – 2018</span><h3>Engineering degree, Electrical and Electronic Engineering</h3><p>ISEP, Porto, with an embedded-systems minor at The Hague University of Applied Sciences.</p></li>
+      </ul>
+    </section>
+    <section class="panel p-off" aria-labelledby="off-h">
+      <div class="ph"><h2 id="off-h">Beyond code · Off-book</h2></div>
+      <ul class="off">
+        <li><b>3</b><div><h3>Languages</h3><p>English at full professional level, Portuguese native, Spanish professional working.</p></div></li>
+        <li><b>4 yrs</b><div><h3>Volunteering with CASA</h3><p>A homeless support charity in Porto, 2015 to 2019. I managed food deliveries to families in extreme poverty and kept isolated elderly people company.</p></div></li>
+        <li><b>Weekly</b><div><h3>Explaining tech to non-engineers</h3><p>I run Teialoom's blog and LinkedIn for small business owners: plain-English guides to domains, Google profiles, pricing and what to check before paying anyone.</p></div></li>
+      </ul>
+    </section>
+  </div>
 </main>
 
-<section id="beyond" class="beyond" aria-labelledby="beyond-h">
-  <div class="wrap">
-    <p class="kicker">Beyond code</p>
-    <h2 id="beyond-h">The parts that don't fit in a job title</h2>
-    <div class="bgrid">
-      <article data-c="BeyondCard" class="bcard reveal">
-        <div class="big">3</div>
-        <h3>Languages</h3>
-        <p>English at full professional level, Portuguese native, Spanish professional working.</p>
-      </article>
-      <article data-c="BeyondCard" class="bcard reveal">
-        <div class="big">4 yrs</div>
-        <h3>Volunteering with CASA</h3>
-        <p>A homeless support charity in Porto, 2015 to 2019. I managed food deliveries to families in extreme poverty and kept isolated elderly people company.</p>
-      </article>
-      <article data-c="BeyondCard" class="bcard reveal">
-        <div class="big">Weekly</div>
-        <h3>Explaining tech to non-engineers</h3>
-        <p>I run Teialoom's blog and LinkedIn for small business owners: plain-English guides to domains, Google profiles, pricing and what to check before paying anyone.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<footer class="built">
-  <div class="wrap">
-    <div>
-      <h2>How this page is built</h2>
-      <ul>
-        <li>One HTML file</li><li>12 KB of JavaScript, all optional</li><li>No framework</li><li>No tracking</li>
-        <li>schema.org Person data</li><li>Motion respects reduced-motion</li><li>Count-ups and scroll effects in CSS</li><li>View Transitions between eras</li>
-      </ul>
-    </div>
-    <p><a href="https://github.com/Danielvermel/resume">Source on GitHub</a> · daniel.f.m.leite@gmail.com</p>
+<footer class="status">
+  <div class="status-in">
+    <span>One HTML file</span><span>No framework</span><span>No tracking, fonts self-hosted</span><span>Small, optional JavaScript</span><span>Respects reduced motion</span>
+    <a class="r" href="https://github.com/Danielvermel/resume">Source on GitHub</a>
   </div>
 </footer>
 
-<div class="statusbar" aria-hidden="true"><span>READY.</span><span>PORTO · 2015 · 14.0 MB FREE</span></div>
-<div class="shell" aria-hidden="true"><span class="plate">DL-15<small>COLOUR MONITOR</small></span><span class="knobs"><i></i><i></i><i></i></span><span class="pwr"><i></i></span></div>
-<i class="glare" aria-hidden="true"></i>
-<i class="island" aria-hidden="true"></i>
-<div class="boot" aria-hidden="true"></div>
-<div class="device" aria-hidden="true"><div class="chin"><span class="lbl"></span><span class="led"></span></div><div class="stand"></div><i class="cam"></i></div>
-<div class="tabbar" aria-hidden="true"><a href="#about"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg>CV</a><a href="#changelog"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M12 8.5v7"/></svg>Changelog</a><a href="#work"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 13h18"/></svg>Work</a><a href="#play"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="11" rx="5"/><path d="M7 12.5h4M9 10.5v4"/><circle cx="16" cy="11.5" r="1"/><circle cx="18" cy="14" r="1"/></svg>Play</a></div>
-<div class="agent-toast" role="status"><b>agent</b> rebuilt this page for now<br>diff reviewed by Daniel ✓</div>
-<nav class="eras" aria-label="Rebuild this page as I would have built it in">
-  <span class="lbl">Rebuild as:</span>
-  <button type="button" data-era="v1" aria-pressed="false"><b>2015</b><small>Circuits</small></button>
-  <button type="button" data-era="v2" aria-pressed="false"><b>2017</b><small>Bootstrap</small></button>
-  <button type="button" data-era="v4" aria-pressed="false"><b>2020</b><small>Vue</small></button>
-  <button type="button" data-era="v5" aria-pressed="false"><b>2022</b><small>React</small></button>
-  <button type="button" data-era="v6" aria-pressed="false"><b>2025</b><small>Mobile</small></button>
-  <button type="button" data-era="v7" aria-pressed="true"><b>Now</b><small>Agents</small></button>
-  <p class="note" aria-live="polite"></p>
+<nav class="tabs" aria-label="Quick sections">
+  <a href="#top" data-t="top"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Me</a>
+  <a href="#cases" data-t="cases"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>Cases</a>
+  <a href="#chart" data-t="chart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M5 16l4-5 4 3 6-8"/></svg>Career</a>
+  <a href="#game" data-t="game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><rect x="2" y="6" width="20" height="12" rx="6"/></svg>Play</a>
+  <a href="#ticket" data-t="ticket" class="hire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z" opacity="0"/><path d="M3 7l9 6 9-6M3 7v10h18V7"/></svg>Hire</a>
 </nav>
+
 <script>
 (() => {
-  const root = document.documentElement;
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const root = document.documentElement;
+  if (!calm.matches) { root.classList.add('boot'); setTimeout(() => root.classList.remove('boot'), 550); }
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-  /* ---------- Era dial ---------- */
-  const notes = {
-    v1: '2015 · electronics: the page on an oscilloscope',
-    v2: '2017 · into the web: Bootstrap 3, like everyone',
-    v4: '2020 · Vue: every block a component',
-    v5: '2022 · React and TypeScript: typed, and dark mode',
-    v6: '2024 to 2026 · mobile: the page becomes the app',
-    v7: 'Now · rebuilt by an agent, checked by tests'
-  };
-  const DEVICES = { v1: 'crt', v2: 'laptop17', v4: 'monitor', v5: 'laptop22', v6: 'phone' };
-  const dial = document.querySelector('.eras');
-  const note = dial.querySelector('.note');
-  const buttons = [...dial.querySelectorAll('button[data-era]')];
-  let toastTimer, noteTimer;
+  /* Clock (London) */
+  const clock = $('#clock');
+  const fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
+  const tickClock = () => { clock.textContent = fmt.format(new Date()); };
+  tickClock(); setInterval(tickClock, 1000);
 
-  function apply(era, announce) {
-    root.dataset.era = era;
-    const dev = DEVICES[era];
-    if (dev) root.dataset.dev = dev; else delete root.dataset.dev;
+  /* Sparklines: 12 cells, 2015..2026 */
+  $$('.spark').forEach(el => {
+    const ranges = el.dataset.y.split(',').map(r => r.split('-').map(Number));
+    let html = '';
+    for (let y = 2015; y <= 2026; y++) {
+      const held = ranges.some(([a, b]) => y >= a && y <= b);
+      const cur = held && ranges.some(([, b]) => b === 2026);
+      html += '<i class="' + (held ? (cur ? 'on' : 'past') : '') + '"></i>';
+    }
+    el.innerHTML = html;
+    el.setAttribute('aria-hidden', 'true');
+  });
 
-    if (announce) { scrollTo(0, 0); document.body.scrollTop = 0; }
-    buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.era === era)));
-    note.textContent = announce ? notes[era] : '';
-    dial.classList.toggle('open', announce);
-    if (announce) { runBoot(era); clearTimeout(noteTimer); noteTimer = setTimeout(() => { note.textContent = ''; dial.classList.remove('open'); }, 3500); }
+  /* Career chart: eras, readout, crosshair */
+  const ERAS = {};
+  $$('.blot tbody tr').forEach(tr => {
+    const d = $('.d', tr);
+    ERAS[tr.dataset.era] = { k: (tr.dataset.era === 'next' ? 'next' : tr.dataset.era + ' · ' + $('.t', tr).textContent), h: $('b', d).textContent, p: d.lastChild.textContent.trim(), row: tr };
+  });
+  const readout = $('#readout');
+  const tf = $$('.tf button');
+  function pick(era, fromRow) {
+    const e = ERAS[era]; if (!e) return;
+    readout.className = 'read' + (era === 'next' ? ' next' : '');
+    if (!calm.matches) { void readout.offsetWidth; readout.classList.add('swap'); }
+    readout.innerHTML = '<span class="k"></span><h3></h3><p></p>';
+    $('.k', readout).textContent = e.k; $('h3', readout).textContent = e.h; $('p', readout).textContent = e.p;
+    tf.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.era === era)));
+    $$('.flag').forEach(f => f.classList.toggle('on', f.dataset.era === era));
+    $$('.blot tbody tr').forEach(r => r.classList.toggle('sel', r.dataset.era === era));
+  }
+  tf.forEach(b => b.addEventListener('click', () => pick(b.dataset.era)));
+  $$('.flag').forEach(f => {
+    f.addEventListener('click', () => pick(f.dataset.era));
+    f.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(f.dataset.era); } });
+  });
+  $$('.blot tbody tr').forEach(r => { r.style.cursor = 'pointer'; r.addEventListener('click', () => pick(r.dataset.era, true)); });
+
+  const ORDER = [['v1', 2015], ['v2', 2017], ['v3', 2019], ['v4', 2020], ['v5', 2022], ['v6', 2024], ['v7', 2026]];
+  const eraAt = y => ORDER.filter(o => o[1] <= y).pop()[0];
+  const LVL = [[2015, 0], [2017, 1], [2018, 3], [2020, 5], [2022, 7], [2026, 10]];
+  const lvlAt = y => LVL.filter(l => l[0] <= y).pop()[1];
+  const svg = $('#chartbox svg'), box = $('#chartbox'), xh = $('.xh', svg);
+  const X0 = 36, XW = 668, Y0 = 2015, YS = 12;
+  function move(ev) {
+    const pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY;
+    const p = pt.matrixTransform(svg.getScreenCTM().inverse());
+    const year = Math.max(2015, Math.min(2026, Math.floor(Y0 + (p.x - X0) / XW * YS)));
+    const cum = lvlAt(year), era = ERAS[eraAt(year)];
+    const x = X0 + (year + 0.5 - Y0) / YS * XW;
+    const ly = 212 - cum * 19.2;
+    $('line', xh).setAttribute('x1', x); $('line', xh).setAttribute('x2', x);
+    const dot = $('circle', xh); dot.setAttribute('cx', x); dot.setAttribute('cy', ly);
+    const t2 = era ? era.h : '';
+    const w = Math.max(130, Math.min(280, t2.length * 6.5 + 20));
+    const inv = svg.getScreenCTM().inverse(), bb = box.getBoundingClientRect(), q = svg.createSVGPoint();
+    q.x = bb.left; q.y = bb.top; const visL = Math.max(0, q.matrixTransform(inv).x + 4);
+    q.x = bb.right; const visR = Math.min(716, q.matrixTransform(inv).x - 4);
+    let rx = x + 12; if (rx + w > visR) rx = x - w - 12; rx = Math.max(visL, Math.min(rx, visR - w));
+    let ry = ly < 120 ? ly + 18 : ly - 56; ry = Math.max(4, Math.min(170, ry));
+    const r = $('rect', xh); r.setAttribute('x', rx); r.setAttribute('y', ry); r.setAttribute('width', w);
+    const a = $('.t1', xh), b = $('.t2', xh);
+    a.setAttribute('x', rx + 10); a.setAttribute('y', ry + 15); a.textContent = year + ' · ' + eraAt(year);
+    b.setAttribute('x', rx + 10); b.setAttribute('y', ry + 30); b.textContent = t2;
+    box.classList.add('hover');
+  }
+  const hit = $('.hit', svg);
+  hit.addEventListener('pointermove', move);
+  hit.addEventListener('pointerleave', () => box.classList.remove('hover'));
+  hit.addEventListener('click', ev => {
+    const pt = svg.createSVGPoint(); pt.x = ev.clientX; pt.y = ev.clientY;
+    const year = Y0 + (pt.matrixTransform(svg.getScreenCTM().inverse()).x - X0) / XW * YS;
+    const order = [['v1', 2015], ['v2', 2017], ['v3', 2019], ['v4', 2020], ['v5', 2022], ['v6', 2024], ['v7', 2026], ['next', 2027]];
+    let best = order[0]; order.forEach(o => { if (Math.abs(o[1] + 0.3 - year) < Math.abs(best[1] + 0.3 - year)) best = o; });
+    pick(best[0]);
+  });
+  // flags sit under the hit rect; make them reachable by pointer too
+  hit.style.pointerEvents = 'all';
+
+  /* Phone: start the chart on the latest years */
+  if (box.scrollWidth > box.clientWidth) box.scrollLeft = box.scrollWidth;
+
+  /* Number tick-up on load */
+  if (!calm.matches) $$('[data-count]').forEach(el => {
+    const full = el.textContent, m = full.match(/[\d,.]+/); if (!m) return;
+    const target = parseFloat(m[0].replace(/,/g, '')), comma = m[0].includes(','), t0 = performance.now(), D = 700;
+    const step = now => {
+      const k = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - k, 3);
+      let v = Math.round(target * e); v = comma ? v.toLocaleString('en-GB') : String(v);
+      el.textContent = k < 1 ? full.replace(m[0], v) : full;
+      if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  });
+
+  /* Panels ease in as they scroll into view (never above the fold) */
+  if (!calm.matches && 'IntersectionObserver' in window) {
+    const fold = innerHeight;
+    const rio = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); rio.unobserve(en.target); } }), { rootMargin: '0px 0px -8% 0px' });
+    $$('main .panel').forEach(p => { if (p.getBoundingClientRect().top > fold) { p.classList.add('rv'); rio.observe(p); } });
   }
 
-  /* ---------- Boot screens ---------- */
-  const boot = document.querySelector('.boot');
-  const L = (arr) => arr.map((t, i) => '<p style="--i:' + i + '">' + t + '</p>').join('');
-  const now = new Date();
-  const BOOTS = {
-    v1: () => L(['DL-15 BIOS v1.5 &nbsp;(C) 2015 Porto', 'CPU: curiosity @ 2.0 GHz ........ OK', 'Memory test: 640K ............... OK',
-      'Loading ELECTRONICS.SYS', 'Mounting /ISEP/PORTO', '&nbsp;', 'READY. ']),
-    v2: () => '<div class="login"><img src="assets/profile.jpg" alt=""><p style="--i:0">Daniel Leite</p><div class="pw">' +
-      Array.from({ length: 9 }, (_, i) => '<i style="--i:' + i + '"></i>').join('') + '</div><p style="--i:6" class="d">Logging in…</p></div>',
-    v4: () => L(['<span class="d">~/cv</span> $ npm run serve', '<span class="d">&gt; vue-cli-service serve</span>', '&nbsp;',
-      '<span class="ok">DONE</span> Compiled successfully in 2304ms', '&nbsp;', '  App running at:', '  - Local: &nbsp;<span class="g">http://localhost:8080/</span>']),
-    v5: () => L(['<span class="d">~/cv</span> $ npm run dev', '&nbsp;', '  <span class="vite">VITE</span> v3.0.0 &nbsp;<span class="d">ready in</span> 312 ms', '&nbsp;',
-      '  <span class="g">➜</span> &nbsp;Local: &nbsp;&nbsp;<span class="c">http://localhost:5173/</span>', '  <span class="d">➜ &nbsp;press h to show help</span>']),
-    v6: () => '<div><div class="clock">' + now.toTimeString().slice(0, 5) + '</div><div class="date">' +
-      now.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }) + '</div></div><div class="swipe">↑ Opening Daniel\'s CV</div>',
-    v7: () => '<div class="term">' + L(['<span class="you">›</span> rebuild this CV for how I work now', '<span class="dot">●</span> Reading the 2025 version',
-      '<span class="dot">●</span> Writing index.html <span class="add">+ changelog, case studies, game</span>', '<span class="dot">●</span> Checking headings, links, contrast, reduced motion',
-      '<span class="add">✓</span> Done. Waiting for Daniel\'s review.']) + '</div>'
-  };
-  let bootTimer, bootOut;
-  function endBoot() {
-    if (!boot.classList.contains('on')) return;
-    clearTimeout(bootTimer);
-    boot.classList.add('out');
-    bootOut = setTimeout(() => { boot.className = 'boot'; boot.innerHTML = ''; if (root.dataset.era === 'v7') stream(); }, 400);
-  }
-  function runBoot(era) {
-    if (calm.matches || !BOOTS[era]) { if (era === 'v7') stream(); return; }
-    clearTimeout(bootTimer); clearTimeout(bootOut);
-    boot.dataset.b = era; boot.innerHTML = BOOTS[era]() + '<span class="skip">click to skip</span>';
-    boot.className = 'boot on';
-    bootTimer = setTimeout(endBoot, era === 'v6' ? 1900 : 2500);
-  }
-  boot.addEventListener('click', endBoot);
-  addEventListener('keydown', e => { if (e.key === 'Escape') endBoot(); });
-  function stream() {
-    root.classList.remove('streaming'); void root.offsetWidth; root.classList.add('streaming');
-    clearTimeout(toastTimer); toastTimer = setTimeout(() => root.classList.remove('streaming'), 2200);
-  }
+  /* Link to the era machines follows the selected era */
+  const eralink = $('#eralink'), MACH = { v1: '2015', v2: '2017', v4: '2020', v5: '2022', v6: '2025', v7: 'now' };
+  $('#chart').addEventListener('click', e => {
+    if (!eralink) return;
+    setTimeout(() => {
+    const on = $('.flag.on'), era = on && on.dataset.era, m = MACH[era];
+    eralink.href = m ? 'eras/?era=' + era : 'eras/';
+    eralink.textContent = m && m !== 'now' ? 'See this CV as I would have built it in ' + m + ' →' : 'See this CV rebuilt on the machine of each era: 2015 CRT, 2017 laptop, 2025 phone →';
+    }, 0);
+  });
 
-  /* ---------- Tuck the dial while scrolling down ---------- */
-  let lastY = 0;
-  function onScroll(e) {
-    const y = e.target === document ? scrollY : e.target.scrollTop;
-    if (Math.abs(y - lastY) < 30) return;
-    dial.classList.toggle('tucked', y > lastY && y > 200);
-    if (y > lastY) { note.textContent = ''; dial.classList.remove('open'); }
-    lastY = y;
-  }
-  addEventListener('scroll', onScroll, { passive: true });
-  document.body.addEventListener('scroll', onScroll, { passive: true });
-  dial.addEventListener('mouseenter', () => dial.classList.remove('tucked'));
-  dial.addEventListener('focusin', () => dial.classList.remove('tucked'));
-  dial.addEventListener('click', e => { if (dial.classList.contains('tucked')) { e.stopPropagation(); dial.classList.remove('tucked'); } }, true);
+  /* Order ticket -> mailto */
+  $('#tform').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const co = (f.get('company') || '').trim();
+    const subj = f.get('role') + ' · ' + f.get('type') + (co ? ' · ' + co : '');
+    const body = 'Hi Daniel,\n\n' + (f.get('note') || '').trim() + '\n\nRole: ' + f.get('role') + '\nType: ' + f.get('type') + (co ? '\nCompany: ' + co : '') + '\n';
+    location.href = 'mailto:daniel.f.m.leite@gmail.com?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
+  });
 
-  buttons.forEach(b => b.addEventListener('click', () => {
-    const era = b.dataset.era;
-    if (era === root.dataset.era) return;
-    if (document.startViewTransition && !calm.matches) document.startViewTransition(() => apply(era, true));
-    else apply(era, true);
-  }));
-  apply('v7', false);
+  /* Mobile tabs: highlight current section */
+  const tabs = $$('.tabs a'), nav = $$('.nav a');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(en => {
+      if (!en.isIntersecting) return;
+      const id = en.target.id;
+      tabs.forEach(a => a.classList.toggle('on', a.dataset.t === id));
+      nav.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + id));
+    }), { rootMargin: '-45% 0px -50% 0px' });
+    ['top', 'cases', 'how', 'chart', 'blotter', 'experience', 'game', 'instruments', 'ticket'].forEach(id => { const el = document.getElementById(id); if (el) io.observe(el); });
+  }
 
   /* ---------- Bundle diet ---------- */
   const TARGET = 7.2, START = 14.0, TIME = 30;
-  // [label, MB, [good option, MB after, log], [bad option, kind, log]]
   const BLOCKS = [
     ['Icon pack', 4.6, ['Import only the icons the app uses', 0.3, 'Tree-shaken the icon pack'], ['Delete the icon pack', 'fail', 'ui-snapshot.spec failed: 212 icons missing']],
     ['Fonts', 2.9, ['Subset to the two weights in use', 0.4, 'Subset the fonts'], ['Drop the brand font', 'fail', 'brand-snapshot.spec failed: wrong typeface']],
@@ -1181,36 +960,28 @@
     ['Debug tools', 0.4, ['Strip from release builds', 0, 'Stripped dev-only tools'], ['Keep, just in case', 'waste', 'Kept. Nothing saved.']],
     ['Six languages', 0.3, ['Keep all six', null, 'Kept. Correct.'], ['Ship English only', 'fail', 'i18n.spec failed: pt-BR and es-MX missing']]
   ];
-  const game = document.getElementById('game');
-  const map = game.querySelector('.gmap'), opts = game.querySelector('.gopts'), log = game.querySelector('.glog');
-  const sizeEl = game.querySelector('.gsize'), bar = game.querySelector('.gbar i'), timeEl = game.querySelector('.gtime');
-  const startBtn = game.querySelector('[data-act="start"]'), end = game.querySelector('.gend');
+  const book = $('#gbook'), opts = $('#gopts'), log = $('#glog'), sizeEl = $('#gsize'), bar = $('#gbar'), timeEl = $('#gtime'), startBtn = $('#gstart'), end = $('#gend');
   let state, tick;
-
-  function size() { return state.blocks.reduce((t, b) => t + b.mb, 0); }
+  const size = () => state.blocks.reduce((t, b) => t + b.mb, 0);
   function render() {
     const s = size();
     sizeEl.innerHTML = s.toFixed(1) + '<small>MB</small>';
     bar.style.width = (s / START * 100) + '%';
     timeEl.textContent = Math.max(0, Math.ceil(state.left)) + 's';
-    state.blocks.forEach(b => {
-      b.el.style.setProperty('--s', Math.max(b.mb, 0.25));
-      b.el.querySelector('span').textContent = b.mb.toFixed(1) + ' MB';
-    });
+    state.blocks.forEach(b => { b.el.style.setProperty('--s', b.mb); b.el.querySelector('span').textContent = b.mb.toFixed(1) + ' MB'; });
   }
-  function say(text, tone) { log.textContent = text; log.className = 'glog' + (tone ? ' ' + tone : ''); }
-
+  const say = (text, tone) => { log.textContent = text; log.className = 'g-log' + (tone ? ' ' + tone : ''); };
   function build() {
-    map.innerHTML = '<div class="grow"></div><div class="grow"></div>';
-    const rows = map.querySelectorAll('.grow');
+    book.innerHTML = '';
     state = { left: TIME, running: false, paused: false, blocks: BLOCKS.map(d => ({ d, mb: d[1], done: false })) };
     state.blocks.forEach((b, i) => {
       const el = document.createElement('button');
-      el.type = 'button'; el.className = 'gblock'; el.disabled = true;
+      el.type = 'button'; el.className = 'g-row'; el.disabled = true;
       el.setAttribute('aria-expanded', 'false');
-      el.innerHTML = '<b>' + b.d[0] + '</b><span></span>';
+      el.innerHTML = '<b></b><span class="num"></span>';
+      el.querySelector('b').textContent = b.d[0];
       el.addEventListener('click', () => choose(i));
-      b.el = el; rows[i < 3 ? 0 : 1].appendChild(el);
+      b.el = el; book.appendChild(el);
     });
     opts.innerHTML = ''; end.hidden = true;
     say('Press start. The clock runs for 30 seconds.');
@@ -1220,7 +991,8 @@
     const b = state.blocks[i];
     if (!state.running || state.paused || b.done) return;
     state.blocks.forEach(x => x.el.setAttribute('aria-expanded', String(x === b)));
-    opts.innerHTML = '<p>' + b.d[0] + ', ' + b.mb.toFixed(1) + ' MB. What do you do?</p>';
+    opts.innerHTML = '<p></p>';
+    opts.querySelector('p').textContent = b.d[0] + ', ' + b.mb.toFixed(1) + ' MB. What do you do?';
     const choices = [['good', b.d[2]], ['bad', b.d[3]]];
     if (Math.random() < .5) choices.reverse();
     choices.forEach(([kind, o]) => {
@@ -1249,8 +1021,8 @@
       say('· ' + o[2] + ' −2 s.', 'bad');
     }
     render();
-    const next = state.blocks.find(x => !x.done);
     if (size() <= TARGET + 1e-9) return finish(true);
+    const next = state.blocks.find(x => !x.done);
     if (next) next.el.focus();
   }
   function finish(won) {
@@ -1263,7 +1035,7 @@
       ? '<strong>' + size().toFixed(1) + ' MB in ' + used + ' seconds, and every test still green.</strong> At Currency Solutions the real version took 14 MB to 7.2 MB by changing how icon and font packages were imported. Did you go for the same two?'
       : '<strong>Time is up at ' + size().toFixed(1) + ' MB.</strong> Hint: the two biggest blocks hold almost all of it. That is where the real 14 MB to 7.2 MB came from.';
     startBtn.textContent = 'Play again'; startBtn.dataset.act = 'start';
-    startBtn.focus();
+    startBtn.focus({ preventScroll: true });
   }
   startBtn.addEventListener('click', () => {
     if (startBtn.dataset.act === 'start') {
@@ -1278,7 +1050,7 @@
         state.left -= 0.1; render();
         if (state.left <= 0) finish(false);
       }, 100);
-      state.blocks[0].el.focus();
+      state.blocks[0].el.focus({ preventScroll: true });
     } else {
       state.paused = !state.paused;
       startBtn.textContent = state.paused ? 'Resume' : 'Pause';
